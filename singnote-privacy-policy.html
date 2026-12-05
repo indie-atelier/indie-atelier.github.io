@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité / Privacy Policy — SingNote (com.indieatelier.singnote)</title>
+  <style>
+    :root {
+      --bg: #FAF2E4;
+      --card: #EFE4D2;
+      --text: #2B1D14;
+      --muted: #7A6352;
+      --accent: #B84A27;
+      --ochre: #C87D1A;
+      --border: #DFCEB5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    header {
+      margin-bottom: 24px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 16px;
+    }
+    h1 { margin: 0 0 6px; color: var(--accent); font-size: 1.75rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .lang-nav { display: flex; gap: 10px; margin-top: 12px; }
+    .lang-nav a {
+      text-decoration: none;
+      background: var(--card);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+    }
+    h2 { margin: 0 0 12px; color: var(--accent); font-size: 1.25rem; }
+    h3 { margin: 16px 0 6px; color: var(--ochre); font-size: 1rem; }
+    ul { margin: 6px 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>SingNote — Politique de confidentialité / Privacy Policy</h1>
+      <div class="meta">
+        Application : <code>com.indieatelier.singnote</code> (Indie Atelier)<br />
+        Dernière mise à jour / Last updated: 01/12/2026
+      </div>
+      <nav class="lang-nav">
+        <a href="#fr">Français</a>
+        <a href="#en">English</a>
+        <a href="#ko">한국어</a>
+      </nav>
+    </header>
+
+    <section id="fr">
+      <h2>Français</h2>
+      <p>
+        La présente politique de confidentialité s'applique à l'application Android <strong>SingNote</strong>
+        (identifiant : <code>com.indieatelier.singnote</code>), publiée par <strong>Indie Atelier</strong>.
+        L'application fonctionne principalement <strong>hors ligne</strong> et respecte votre vie privée :
+        elle ne nécessite aucun compte utilisateur et ne collecte, ne vend ni ne partage aucune donnée personnelle
+        à des fins publicitaires, analytiques ou de suivi.
+      </p>
+
+      <h3>1. Données traitées et stockées localement sur votre appareil</h3>
+      <ul>
+        <li>Les fichiers audio sélectionnés par vos soins (via le sélecteur de fichiers Android), paroles (<code>.lrc</code>), préférences d'affichage (langue, thème, décalage paroles) et journaux techniques (<em>Logs</em>) restent uniquement sur votre appareil.</li>
+        <li>La séparation voix/musique locale et la transcription Whisper locale s'exécutent <strong>entièrement sur votre appareil</strong> : vos fichiers audio ne quittent pas votre téléphone.</li>
+        <li>Si vous utilisez le bouton <strong>Micro</strong>, vos enregistrements vocaux (<code>.m4a</code>) sont enregistrés localement sur votre téléphone et ne sont jamais envoyés à un serveur.</li>
+      </ul>
+
+      <h3>2. Autorisations Android</h3>
+      <ul>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>)</strong> : utilisée uniquement lorsque vous appuyez sur <em>Micro</em> pour enregistrer vos propres prises karaoké en local.</li>
+        <li><strong>Internet (<code>INTERNET</code>)</strong> : utilisée uniquement si vous déclenchez manuellement une recherche de paroles synchronisées, le téléchargement optionnel du modèle Whisper local, ou un traitement <em>Studio Cloud</em>.</li>
+      </ul>
+
+      <h3>3. Services tiers optionnels</h3>
+      <ul>
+        <li><strong>LRCLIB / NetEase</strong> : lorsque vous recherchez des paroles <code>.lrc</code> en ligne, seuls le titre, l'artiste et la durée de la chanson sont envoyés pour trouver des paroles synchronisées.</li>
+        <li><strong>Hugging Face (téléchargement optionnel du modèle Whisper local)</strong> : uniquement après votre confirmation explicite, le modèle de transcription hors ligne est téléchargé sur votre appareil. Aucun fichier audio n'est envoyé à Hugging Face.</li>
+        <li><strong>Studio Cloud (optionnel, hébergé sur Modal.com)</strong> : uniquement si vous choisissez le mode <em>Studio Cloud</em>, le fichier audio sélectionné est temporairement envoyé à notre serveur GPU (Modal.com) pour la séparation et/ou la transcription, puis supprimé immédiatement après le traitement. Un identifiant d'appareil anonymisé (haché en SHA-256) est utilisé uniquement pour compter les 3 essais gratuits offerts.</li>
+      </ul>
+
+      <h3>4. Conservation et suppression des données</h3>
+      <p>
+        Le développeur ne conserve aucun fichier audio ni aucune donnée personnelle sur des serveurs externes (seul un compteur anonyme de quota Studio Cloud est conservé si vous utilisez ce mode). Toutes vos données (préférences, modèles locaux, journaux et prises vocales) sont stockées localement sur votre appareil.
+        Vous pouvez supprimer vos fichiers et prises directement depuis l'application, effacer les données de l'application dans les paramètres Android ou désinstaller l'application pour tout supprimer définitivement.
+      </p>
+
+      <h3>5. Confidentialité des enfants</h3>
+      <p>
+        L'application ne collecte sciemment aucune donnée personnelle auprès d'enfants de moins de 13 ans (ou de moins de 16 ans dans l'Espace économique européen).
+      </p>
+
+      <h3>6. Modifications de cette politique</h3>
+      <p>
+        Cette politique de confidentialité peut être mise à jour occasionnellement. Toute modification sera publiée sur cette page avec une date de mise à jour révisée.
+      </p>
+
+      <h3>7. Contact</h3>
+      <p>Pour toute question concernant cette politique de confidentialité : <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a></p>
+    </section>
+
+    <section id="en">
+      <h2>English</h2>
+      <p>
+        This privacy policy applies to the Android application <strong>SingNote</strong>
+        (package name: <code>com.indieatelier.singnote</code>), published by <strong>Indie Atelier</strong>.
+        The app is designed as an <strong>offline-first</strong> karaoke player and respects your privacy:
+        it requires no user account and does not collect, sell, or share personal data for advertising, analytics, or tracking.
+      </p>
+
+      <h3>1. Data processed and stored locally on your device</h3>
+      <ul>
+        <li>Audio files you select (via Android's system file picker), synced lyrics (<code>.lrc</code>), app preferences (language, theme, lyrics offset), and diagnostic logs stay strictly on your device.</li>
+        <li>On-device vocal/music separation and local Whisper transcription run <strong>entirely on your device</strong>: your audio files never leave your phone.</li>
+        <li>When you use the <strong>Rec</strong> button, your vocal recordings (<code>.m4a</code>) are saved locally on your device and are never uploaded.</li>
+      </ul>
+
+      <h3>2. Android Permissions</h3>
+      <ul>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>)</strong>: used only when you tap <em>Rec</em> to record your own karaoke takes locally.</li>
+        <li><strong>Internet (<code>INTERNET</code>)</strong>: used only when you explicitly trigger online lyrics search, the optional local Whisper model download, or <em>Studio Cloud</em> processing.</li>
+      </ul>
+
+      <h3>3. Optional third-party services</h3>
+      <ul>
+        <li><strong>LRCLIB / NetEase</strong>: when searching for <code>.lrc</code> lyrics online, only the song title, artist, and duration are sent to look up synced lyrics.</li>
+        <li><strong>Hugging Face (optional local Whisper download)</strong>: only after your explicit confirmation, the offline transcription model is downloaded to your device. No audio is uploaded to Hugging Face.</li>
+        <li><strong>Studio Cloud (optional, hosted on Modal.com)</strong>: only if you explicitly select <em>Studio Cloud</em> mode, the selected audio file is temporarily processed on our GPU server (Modal.com) for stem separation and/or transcription, and is deleted immediately after processing. An anonymized (SHA-256 hashed) device identifier is used solely to track the 3 included free Studio Cloud songs.</li>
+      </ul>
+
+      <h3>4. Data retention and deletion</h3>
+      <p>
+        The developer does not retain any audio files or personal data on external servers (only an anonymous Studio Cloud quota counter is stored if you use that mode). All data (preferences, local models, diagnostic logs, and vocal recordings) is stored locally on your device.
+        You can delete songs and recordings directly within the app, clear app data in Android Settings, or uninstall the app to permanently remove all locally stored data.
+      </p>
+
+      <h3>5. Children's privacy</h3>
+      <p>
+        The app does not knowingly collect any personal information from children under the age of 13 (or under 16 in the European Economic Area).
+      </p>
+
+      <h3>6. Changes to this policy</h3>
+      <p>
+        This privacy policy may be updated from time to time. Any changes will be posted on this page with an updated revision date.
+      </p>
+
+      <h3>7. Contact</h3>
+      <p>For any questions regarding this privacy policy: <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a></p>
+    </section>
+
+    <section id="ko">
+      <h2>한국어</h2>
+      <p>
+        본 개인정보 처리방침은 <strong>Indie Atelier</strong>가 제공하는 Android 애플리케이션
+        <strong>SingNote</strong>(패키지명: <code>com.indieatelier.singnote</code>)에 적용됩니다.
+        본 앱은 <strong>오프라인 우선</strong>으로 설계되었으며 사용자의 개인정보를 존중합니다.
+        계정 생성이 필요하지 않으며, 광고·분석·추적 목적으로 개인정보를 수집, 판매 또는 공유하지 않습니다.
+      </p>
+
+      <h3>1. 기기 내에 로컬로 처리 및 저장되는 데이터</h3>
+      <ul>
+        <li>사용자가 선택한 오디오 파일(Android 시스템 파일 선택기 사용), 싱크 가사(<code>.lrc</code>), 앱 설정(언어, 테마, 가사 오프셋) 및 진단 로그(<em>Logs</em>)는 사용자의 기기에만 저장됩니다.</li>
+        <li>로컬 보컬/반주 분리 및 로컬 Whisper 가사 생성은 <strong>전적으로 기기 내에서 실행</strong>되며, 오디오 파일이 외부로 전송되지 않습니다.</li>
+        <li><strong>녹음(Rec)</strong> 기능을 사용할 때 녹음된 음성 파일(<code>.m4a</code>)은 기기에 로컬로 저장되며 서버로 전송되지 않습니다.</li>
+      </ul>
+
+      <h3>2. Android 권한</h3>
+      <ul>
+        <li><strong>마이크(<code>RECORD_AUDIO</code>)</strong>: 사용자가 노래 녹음을 위해 <em>녹음</em> 버튼을 눌렀을 때만 로컬 녹음 용도로 사용됩니다.</li>
+        <li><strong>인터넷(<code>INTERNET</code>)</strong>: 사용자가 직접 온라인 가사 검색, 선택적 로컬 Whisper 모델 다운로드, 또는 <em>Studio Cloud</em> 처리를 실행할 때만 사용됩니다.</li>
+      </ul>
+
+      <h3>3. 선택적 외부 서비스</h3>
+      <ul>
+        <li><strong>LRCLIB / NetEase</strong>: 온라인에서 <code>.lrc</code> 가사를 검색할 때 싱크 가사를 찾기 위해 곡 제목, 아티스트, 재생 시간만 전송됩니다.</li>
+        <li><strong>Hugging Face(로컬 Whisper 모델 선택적 다운로드)</strong>: 사용자의 명시적 동의 후에만 오프라인 음성 인식 모델을 기기로 다운로드합니다. 오디오 파일은 Hugging Face로 전송되지 않습니다.</li>
+        <li><strong>Studio Cloud(선택 사항, Modal.com 호스팅)</strong>: 사용자가 <em>Studio Cloud</em> 모드를 직접 선택한 경우에만, 선택한 오디오 파일이 반주 분리 및/또는 가사 생성을 위해 GPU 서버(Modal.com)에서 일시적으로 처리되며 완료 즉시 삭제됩니다. 무료 체험 3회 횟수 확인을 위해 익명화된(SHA-256 해시) 기기 식별자만 사용됩니다.</li>
+      </ul>
+
+      <h3>4. 데이터 보관 및 삭제</h3>
+      <p>
+        개발자는 외부 서버에 오디오 파일이나 개인정보를 보관하지 않습니다(Studio Cloud 사용 시 익명 사용 횟수 카운터만 보관). 모든 데이터(설정, 로컬 모델, 로그, 녹음 파일)는 사용자의 기기에 로컬로 저장됩니다.
+        앱 내에서 노래 및 녹음을 직접 삭제하거나, Android 설정에서 앱 데이터를 지우거나, 앱을 삭제하면 모든 로컬 데이터가 영구적으로 삭제됩니다.
+      </p>
+
+      <h3>5. 아동 개인정보 보호</h3>
+      <p>
+        본 앱은 만 13세 미만(유럽경제지역의 경우 만 16세 미만) 아동의 개인정보를 고의로 수집하지 않습니다.
+      </p>
+
+      <h3>6. 개인정보 처리방침 변경</h3>
+      <p>
+        본 개인정보 처리방침은 필요에 따라 업데이트될 수 있으며, 변경 시 수정된 날짜와 함께 본 페이지에 게시됩니다.
+      </p>
+
+      <h3>7. 문의</h3>
+      <p>개인정보 처리방침에 대한 문의: <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a></p>
+    </section>
+
+    <footer>
+      SingNote (<code>com.indieatelier.singnote</code>) — Indie Atelier
+    </footer>
+  </main>
+</body>
+</html>

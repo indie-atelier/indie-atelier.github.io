@@ -1,0 +1,839 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indie Atelier — Aji, SingNote, Tiradia</title>
+  <meta name="description" content="Indie Atelier — Trois outils conçus pour le jeu de go (Aji), le karaoké (SingNote) et la répétition théâtrale (Tiradia) sur Android, Windows et Linux." />
+  <link rel="icon" type="image/svg+xml" href="assets/indie-atelier-icon.svg" />
+  <style>
+    :root {
+      --bg: #F7F3EB;
+      --surface: #FFFFFF;
+      --elevated: #EFEAE0;
+      --text: #1E1914;
+      --muted: #665C50;
+      --border: #E5DEC9;
+      --border-strong: #D6CCB5;
+      --terracotta: #B84A27;
+      --ochre: #C87D1A;
+      --teal: #1B6462;
+      --shadow: 0 8px 28px rgba(30, 25, 20, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    /* Sticky Topbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .brand img { width: 32px; height: 32px; border-radius: 9px; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      max-width: 100%;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    #langSelect { max-width: 100%; min-width: 0; }
+    nav a { text-decoration: none; transition: color 0.15s; }
+    nav a:hover { color: var(--terracotta); }
+
+    .lang-switch {
+      display: inline-flex;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      overflow: hidden;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .lang-btn.active { background: var(--terracotta); color: #FFFFFF; }
+
+    /* Hero */
+    .hero {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    .hero-pill {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--elevated);
+      color: var(--terracotta);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(24px, 3.6vw, 34px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      font-size: 15.5px;
+      color: var(--muted);
+    }
+
+    /* Main App Showcase */
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 28px;
+      align-items: center;
+      scroll-margin-top: 84px;
+    }
+    .app-card.reverse { grid-template-columns: 1.6fr 1fr; }
+    .app-card.reverse .app-info { order: 2; }
+    .app-card.reverse .app-media { order: 1; }
+
+    .app-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .app-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .app-head h2 { font-size: 22px; font-weight: 700; line-height: 1.15; }
+    .app-tag { font-size: 13px; font-weight: 600; margin-top: 3px; }
+    .tag-teal { color: var(--teal); }
+    .tag-terracotta { color: var(--terracotta); }
+    .tag-ochre { color: var(--ochre); }
+
+    .features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .features li {
+      padding-left: 16px;
+      position: relative;
+    }
+    .features li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+    .app-card.aji .features li::before { color: var(--teal); }
+    .app-card.tiradia .features li::before { color: var(--ochre); }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.1s ease, opacity 0.15s ease, border-color 0.15s ease;
+      cursor: pointer;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn:active { transform: scale(0.985); }
+    .btn-terracotta { background: var(--terracotta); color: #FFFFFF; }
+    .btn-ochre { background: var(--ochre); color: #FFFFFF; }
+    .btn-teal { background: var(--teal); color: #FFFFFF; }
+    .btn-disabled {
+      background: var(--elevated);
+      color: var(--muted);
+      border: 1px dashed var(--border-strong);
+      cursor: default;
+    }
+    .btn-disabled:hover { opacity: 1; }
+    .btn-outline {
+      background: var(--elevated);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+    .btn-outline:hover { border-color: var(--terracotta); }
+
+    .meta-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .meta-links a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Screenshots */
+    .app-media {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .shot-toggle {
+      display: inline-flex;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      padding: 2px;
+      gap: 2px;
+    }
+    .shot-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 4px 11px;
+      border-radius: 7px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .shot-toggle button.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    .shot-frame {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 10px;
+      cursor: zoom-in;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .shot-frame:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(30, 25, 20, 0.10);
+    }
+    .shot-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+    }
+    .shot-frame.phone {
+      max-width: 240px;
+      padding: 8px;
+      border-radius: 22px;
+      background: #231C18;
+      border: 2px solid #3A302A;
+    }
+    .shot-frame.phone img { border-radius: 15px; }
+
+    /* Tester Callout */
+    .tester-box {
+      background: var(--elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 22px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .tester-box h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+    .tester-box p { font-size: 13.5px; color: var(--muted); max-width: 680px; }
+    .btn-dark { background: var(--text); color: #FAF2E4; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 22px 24px;
+    }
+    .footer-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-links { display: flex; gap: 18px; }
+    .footer-links a { text-decoration: none; }
+    .footer-links a:hover { color: var(--terracotta); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(16, 12, 10, 0.85);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 100;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 90vh;
+      border-radius: 14px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 br { display: none; }
+      .app-card { scroll-margin-top: 135px; }
+      #langSelect { font-size: 12px !important; padding: 4px 8px !important; }
+    }
+    @media (max-width: 820px) {
+      .app-card,
+      .app-card.reverse {
+        grid-template-columns: 1fr;
+        padding: 22px;
+      }
+      .app-card.reverse .app-info { order: 1; }
+      .app-card.reverse .app-media { order: 2; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="#">
+        <img src="assets/indie-atelier-icon.svg" alt="Indie Atelier" />
+        <span>Indie Atelier</span>
+      </a>
+      <nav>
+        <a href="#aji">Aji</a>
+        <a href="#singnote">SingNote</a>
+        <a href="#tiradia">Tiradia</a>
+        <select id="langSelect" class="lang-btn" aria-label="Language" onchange="setLang(this.value)" style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:6px 10px;font-size:12.5px;font-weight:600;cursor:pointer;"></select>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-pill">Android · Windows · Linux</div>
+    <h1 data-i18n-html="heroTitle">Trois outils conçus pour le jeu de go,<br>le karaoké et la répétition théâtrale</h1>
+    <p data-i18n="heroSub">Disponibles sur Windows, Linux et en test interne sur Google Play.</p>
+  </section>
+
+  <main class="container">
+
+    <!-- AJI -->
+    <article id="aji" class="app-card aji">
+      <div class="app-info">
+        <div class="app-head">
+          <img class="app-icon" src="assets/icons/aji.png" alt="Aji" />
+          <div>
+            <h2>Aji</h2>
+            <div class="app-tag tag-teal" data-i18n="ajiTag">Jeu de go · Analyse &amp; Entraînement</div>
+          </div>
+        </div>
+        <ul class="features">
+          <li data-i18n="ajiF1">Parties contre KataGo intégré ou un autre joueur</li>
+          <li data-i18n="ajiF2">Analyse de parties SGF, graphique de probabilité et exploration de variations</li>
+          <li data-i18n="ajiF3">Problèmes de vie et mort (Tsumego) et bibliothèque de parties professionnelles</li>
+          <li data-i18n="ajiF4">Fonctionne hors ligne sur Android, Windows et Linux</li>
+        </ul>
+        <div class="actions">
+          <a id="dl-aji" class="btn btn-teal" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/Aji-Setup.exe">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Télécharger Windows (.exe · 268 Mo)</span>
+          </a>
+          <a class="btn btn-outline" id="mail-aji" href="#" data-i18n="androidAsk">Android · Demander l'accès testeur</a>
+        </div>
+        <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:12px; color:var(--muted); margin:4px 0 8px;">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
+        <div id="linuxbox-aji" style="display:none; margin:2px 0 10px; font-size:12.5px; color:var(--muted);">
+          <div data-i18n="debHint">Installation (Debian, Ubuntu, Mint) :</div>
+          <code id="cmd-aji" style="display:block; background:var(--elevated); border:1px solid var(--border); border-radius:8px; padding:6px 10px; margin:4px 0; color:var(--text); user-select:all; overflow-x:auto;"></code>
+          <a id="tar-aji" href="#" style="text-decoration:underline; text-underline-offset:3px;"></a>
+        </div>
+        <div class="meta-links">
+          <a id="alt-dl-aji" href="#" style="display:none"></a>
+          <span id="alt-sep-aji" style="display:none">·</span>
+          <a href="aji-privacy-policy.html" data-i18n="privacy">Politique de confidentialité</a>
+        </div>
+      </div>
+      <div class="app-media">
+        <div id="frame-aji" class="shot-frame" onclick="openLightboxFor('aji')">
+          <img id="img-aji" src="assets/screenshots/aji_pc_fr.jpg" alt="Aji" loading="lazy" />
+        </div>
+        <div class="shot-toggle">
+          <button id="plat-aji-pc" onclick="setPlatform('aji', 'pc')">PC</button>
+          <button id="plat-aji-android" onclick="setPlatform('aji', 'android')">Android</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- SINGNOTE -->
+    <article id="singnote" class="app-card reverse singnote">
+      <div class="app-info">
+        <div class="app-head">
+          <img class="app-icon" src="assets/icons/singnote.png" alt="SingNote" />
+          <div>
+            <h2>SingNote</h2>
+            <div class="app-tag tag-terracotta" data-i18n="snTag">Karaoké hors ligne · Séparation vocale &amp; Paroles .lrc</div>
+          </div>
+        </div>
+        <ul class="features">
+          <li data-i18n="snF1">Transforme n'importe quel MP3, WAV, M4A ou FLAC en karaoké directement sur votre appareil</li>
+          <li data-i18n="snF2">Paroles synchronisées ligne par ligne (recherche LRCLIB / NetEase ou génération locale)</li>
+          <li data-i18n="snF3">4 modes audio en un clic (Karaoké, Guide, Complet, Voix) + décalage des paroles en direct</li>
+          <li data-i18n="snF4">Enregistreur micro intégré, 3 thèmes (Ivory, Cream, Sombre), FR / EN / 한국어</li>
+        </ul>
+        <div class="actions">
+          <a id="dl-singnote" class="btn btn-terracotta" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/SingNote-Setup.exe">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Télécharger Windows (.exe · 566 Mo)</span>
+          </a>
+          <a class="btn btn-outline" id="mail-singnote" href="#" data-i18n="androidAsk">Android · Demander l'accès testeur</a>
+        </div>
+        <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:12px; color:var(--muted); margin:4px 0 8px;">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
+        <div id="linuxbox-singnote" style="display:none; margin:2px 0 10px; font-size:12.5px; color:var(--muted);">
+          <div data-i18n="debHint">Installation (Debian, Ubuntu, Mint) :</div>
+          <code id="cmd-singnote" style="display:block; background:var(--elevated); border:1px solid var(--border); border-radius:8px; padding:6px 10px; margin:4px 0; color:var(--text); user-select:all; overflow-x:auto;"></code>
+          <a id="tar-singnote" href="#" style="text-decoration:underline; text-underline-offset:3px;"></a>
+        </div>
+        <div class="meta-links">
+          <a id="alt-dl-singnote" href="#" style="display:none"></a>
+          <span id="alt-sep-singnote" style="display:none">·</span>
+          <a href="singnote-privacy-policy.html" data-i18n="privacy">Politique de confidentialité</a>
+        </div>
+      </div>
+      <div class="app-media">
+        <div id="frame-singnote" class="shot-frame" onclick="openLightboxFor('singnote')">
+          <img id="img-singnote" src="assets/screenshots/singnote_pc_fr.jpg" alt="SingNote" loading="lazy" />
+        </div>
+        <div class="shot-toggle">
+          <button id="plat-singnote-pc" onclick="setPlatform('singnote', 'pc')">PC</button>
+          <button id="plat-singnote-android" onclick="setPlatform('singnote', 'android')">Android</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- TIRADIA -->
+    <article id="tiradia" class="app-card tiradia">
+      <div class="app-info">
+        <div class="app-head">
+          <img class="app-icon" src="assets/icons/tiradia.png" alt="Tiradia" />
+          <div>
+            <h2>Tiradia</h2>
+            <div class="app-tag tag-ochre" data-i18n="tiTag">Répétition théâtre · Apprentissage de répliques</div>
+          </div>
+        </div>
+        <ul class="features">
+          <li data-i18n="tiF1">Importez vos textes et pièces (PDF, fichiers texte, photos, appareil photo), puis choisissez votre rôle</li>
+          <li data-i18n="tiF2">Mode italienne : les répliques de vos partenaires sont lues à voix haute</li>
+          <li data-i18n="tiF3">Mode souffleur et masquage des répliques pour mémoriser rapidement</li>
+          <li data-i18n="tiF4">Disponible sur Android, Windows et Linux, utilisable hors ligne</li>
+        </ul>
+        <div class="actions">
+          <a id="dl-tiradia" class="btn btn-ochre" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/Tiradia-Setup.exe">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Télécharger Windows (.exe · 77 Mo)</span>
+          </a>
+          <a class="btn btn-outline" id="mail-tiradia" href="#" data-i18n="androidAsk">Android · Demander l'accès testeur</a>
+        </div>
+        <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:12px; color:var(--muted); margin:4px 0 8px;">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
+        <div id="linuxbox-tiradia" style="display:none; margin:2px 0 10px; font-size:12.5px; color:var(--muted);">
+          <div data-i18n="debHint">Installation (Debian, Ubuntu, Mint) :</div>
+          <code id="cmd-tiradia" style="display:block; background:var(--elevated); border:1px solid var(--border); border-radius:8px; padding:6px 10px; margin:4px 0; color:var(--text); user-select:all; overflow-x:auto;"></code>
+          <a id="tar-tiradia" href="#" style="text-decoration:underline; text-underline-offset:3px;"></a>
+        </div>
+        <div class="meta-links">
+          <a id="alt-dl-tiradia" href="#" style="display:none"></a>
+          <span id="alt-sep-tiradia" style="display:none">·</span>
+          <a href="tiradia-privacy-policy.html" data-i18n="privacy">Politique de confidentialité</a>
+        </div>
+      </div>
+      <div class="app-media">
+        <div id="frame-tiradia" class="shot-frame" onclick="openLightboxFor('tiradia')">
+          <img id="img-tiradia" src="assets/screenshots/tiradia_pc_fr.jpg" alt="Tiradia" loading="lazy" />
+        </div>
+        <div class="shot-toggle">
+          <button id="plat-tiradia-pc" onclick="setPlatform('tiradia', 'pc')">PC</button>
+          <button id="plat-tiradia-android" onclick="setPlatform('tiradia', 'android')">Android</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ANDROID INTERNAL TESTING CALLOUT -->
+    <section class="tester-box">
+      <div>
+        <h3 data-i18n="testerTitle">Accès aux versions Android (test interne Google Play)</h3>
+        <p data-i18n="testerDesc">
+          Pour le moment, les versions Android sont en test interne sur Google Play. Écrivez-moi simplement l'adresse mail liée à votre compte Google Play Store : dès que je vous aurai ajouté à la liste des testeurs, je vous enverrai le lien d'installation.
+        </p>
+      </div>
+      <a class="btn btn-dark" id="mail-general" href="#" data-i18n="contactBtn">
+        Écrire à Indie Atelier
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© Indie Atelier</span>
+      <div class="footer-links">
+        <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a>
+        <a href="https://github.com/indie-atelier" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-size Screenshot Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script>
+    const DOWNLOADS = {
+      aji: {
+        win: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/Aji-Setup.exe", ext: ".exe", sizeMb: 268 },
+        linux: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Aji-linux-x64.deb", ext: ".deb", sizeMb: 277, cmd: "sudo apt install ./Aji-linux-x64.deb",
+                 tar: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Aji-linux-x64.tar.gz", sizeMb: 278 } }
+      },
+      singnote: {
+        win: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/SingNote-Setup.exe", ext: ".exe", sizeMb: 548 },
+        linux: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/SingNote-linux-x64.deb", ext: ".deb", sizeMb: 631, cmd: "sudo apt install ./SingNote-linux-x64.deb",
+                 tar: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/SingNote-Linux-x64.tar.gz", sizeMb: 631 } }
+      },
+      tiradia: {
+        win: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/Tiradia-Setup.exe", ext: ".exe", sizeMb: 77 },
+        linux: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Tiradia-linux-x64.deb", ext: ".deb", sizeMb: 190, cmd: "sudo apt install ./Tiradia-linux-x64.deb",
+                 tar: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Tiradia-linux-x64.tar.gz", sizeMb: 191 } }
+      }
+    };
+
+    const OS_LABEL = { win: "Windows", linux: "Linux" };
+
+    function detectDesktopOs() {
+      const osParam = new URLSearchParams(window.location.search).get("os");
+      if (osParam === "linux" || osParam === "win") return osParam;
+      const uaDataPlat = (navigator.userAgentData && navigator.userAgentData.platform || "").toLowerCase();
+      const ua = (navigator.userAgent || "").toLowerCase();
+      const plat = (navigator.platform || "").toLowerCase();
+      const isAndroid = ua.includes("android") || uaDataPlat === "android";
+      const isLinux = !isAndroid && (uaDataPlat === "linux" || plat.includes("linux") || ua.includes("linux"));
+      return isLinux ? "linux" : "win";
+    }
+
+    const visitorDesktopOs = detectDesktopOs();
+
+
+    const I18N = {
+      en: {
+  "heroTitle": "Three focused apps for the game of go,<br>karaoke, and theater rehearsal",
+  "heroSub": "Available for Windows, Linux, and in internal testing on Google Play.",
+  "ajiTag": "Game of go · Play, Analysis & Tsumego",
+  "ajiF1": "Play against built-in KataGo AI or pass-and-play on one screen",
+  "ajiF2": "SGF game review with winrate graph and variation explorer",
+  "ajiF3": "Life-and-death puzzles (Tsumego) and curated pro game library",
+  "ajiF4": "Works offline on Android, Windows, and Linux",
+  "snTag": "Offline Karaoke · Vocal Separation & Synced .lrc",
+  "snF1": "Turn any MP3, WAV, M4A, or FLAC into a karaoke track right on your device",
+  "snF2": "Strict line-by-line synced lyrics (LRCLIB / NetEase lookup or local generation)",
+  "snF3": "4 one-tap audio modes (Karaoke, Guide, Full, Vocals) + live lyrics sync offset",
+  "snF4": "Built-in mic recorder, 3 themes (Ivory, Cream, Dark), EN / FR / 한국어",
+  "tiTag": "Theater Rehearsal · Cue & Line Memorization",
+  "tiF1": "Import scripts and plays (TXT, PDF, DOCX), then pick your character",
+  "tiF2": "Run-through mode: partner cues are read aloud automatically",
+  "tiF3": "Prompter mode and hidden lines to memorize your role faster",
+  "tiF4": "Available on Android, Windows, and Linux, works offline",
+  "dlPrimary": "Download {os} ({ext} · {size} MB)",
+  "dlAlt": "Also available for {os} ({ext} · {size} MB)",
+  "androidAsk": "Android · Request tester access",
+  "smartscreenNote": "Windows SmartScreen: click \"More info\" → \"Run anyway\".",
+  "privacy": "Privacy Policy",
+  "testerTitle": "How to access the Android apps (Google Play internal test)",
+  "testerDesc": "The Android apps are currently in Google Play internal testing. Just email me the email address linked to your Google Play Store account — once I add you to the tester list, I will send you the installation link.",
+  "contactBtn": "Email Indie Atelier",
+  "debHint": "Install (Debian, Ubuntu, Mint):",
+  "tarAlt": "Other distributions (.tar.gz · {size} MB)",
+  "linuxTitle": "Install on Linux",
+  "linuxDesc": "Linux builds are .tar.gz archives (not .deb packages): extract anywhere, then run the executable. SingNote also ships install.sh (installs GTK/WebKit and a menu shortcut).",
+  "mailSubApp": "Android Internal Test - {app}",
+  "mailBodyApp": "Hello,\n\nI would like to test {app} on Android.\nThe email address linked to my Google Play Store account is: ",
+  "mailSubGen": "Android Tester Access - Indie Atelier",
+  "mailBodyGen": "Hello,\n\nI would like to test your Android apps.\nThe email address linked to my Google Play Store account is: "
+}
+    };
+
+    function formatDlLabel(template, osKey, info) {
+      return template
+        .replace("{os}", OS_LABEL[osKey])
+        .replace("{ext}", info.ext)
+        .replace("{size}", info.sizeMb);
+    }
+
+    function updateDownloads(dict) {
+      ["aji", "singnote", "tiradia"].forEach(app => {
+        const cfg = DOWNLOADS[app];
+        const primaryOs = cfg[visitorDesktopOs] ? visitorDesktopOs : "win";
+        const secondaryOs = primaryOs === "linux" ? "win" : "linux";
+        const primary = cfg[primaryOs];
+        const secondary = cfg[secondaryOs];
+
+        const btn = document.getElementById("dl-" + app);
+        if (btn && primary) {
+          btn.href = primary.url;
+          const span = btn.querySelector("span");
+          if (span) span.textContent = formatDlLabel(dict.dlPrimary, primaryOs, primary);
+        }
+
+        const lbox = document.getElementById("linuxbox-" + app);
+        if (lbox) {
+          if (primaryOs === "linux" && primary && primary.cmd) {
+            lbox.style.display = "block";
+            document.getElementById("cmd-" + app).textContent = primary.cmd;
+            const tl = document.getElementById("tar-" + app);
+            tl.href = primary.tar.url;
+            tl.textContent = dict.tarAlt.replace("{size}", primary.tar.sizeMb);
+          } else {
+            lbox.style.display = "none";
+          }
+        }
+        const altLink = document.getElementById("alt-dl-" + app);
+        const altSep = document.getElementById("alt-sep-" + app);
+        if (altLink && altSep) {
+          if (secondary) {
+            altLink.href = secondary.url;
+            altLink.textContent = formatDlLabel(dict.dlAlt, secondaryOs, secondary);
+            altLink.style.display = "inline";
+            altSep.style.display = "inline";
+            let tarEl = document.getElementById("alt-tar-" + app);
+            if (secondaryOs === "linux") {
+              const tarName = app === "aji" ? "Aji-linux-x64.tar.gz" : (app === "singnote" ? "SingNote-Linux-x64.tar.gz" : "Tiradia-linux-x64.tar.gz");
+              if (!tarEl) {
+                tarEl = document.createElement("a");
+                tarEl.id = "alt-tar-" + app;
+                tarEl.style.marginLeft = "6px";
+                altLink.insertAdjacentElement("afterend", tarEl);
+              }
+              tarEl.href = "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/" + tarName;
+              tarEl.textContent = "(.tar.gz)";
+              tarEl.style.display = "inline";
+            } else if (tarEl) {
+              tarEl.style.display = "none";
+            }
+          } else {
+            altLink.style.display = "none";
+            altSep.style.display = "none";
+          }
+        }
+      });
+    }
+
+    function buildMailto(subject, body) {
+      return "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    }
+
+    let currentLang = "fr";
+    const isMobileViewport = () => window.matchMedia("(max-width: 820px)").matches;
+    const platformPref = {
+      aji: isMobileViewport() ? "android" : "pc",
+      singnote: isMobileViewport() ? "android" : "pc",
+      tiradia: isMobileViewport() ? "android" : "pc"
+    };
+
+    function shotSrc(app) {
+      const plat = platformPref[app] || "pc";
+      return `assets/screenshots/${app}_${plat}_${currentLang}.jpg`;
+    }
+
+    function updateScreenshots() {
+      ["aji", "singnote", "tiradia"].forEach(app => {
+        const plat = platformPref[app];
+        const frame = document.getElementById("frame-" + app);
+        const img = document.getElementById("img-" + app);
+        if (frame) frame.classList.toggle("phone", plat === "android");
+        if (img) img.src = shotSrc(app);
+        const btnPc = document.getElementById("plat-" + app + "-pc");
+        const btnAnd = document.getElementById("plat-" + app + "-android");
+        if (btnPc) btnPc.classList.toggle("active", plat === "pc");
+        if (btnAnd) btnAnd.classList.toggle("active", plat === "android");
+      });
+    }
+
+    function setPlatform(app, plat) {
+      platformPref[app] = plat;
+      updateScreenshots();
+    }
+
+    function openLightboxFor(app) {
+      openLightbox(shotSrc(app), app);
+    }
+
+    let SITE_LANGS = [{code:"en",name:"English"},{code:"fr",name:"Français"},{code:"ko",name:"한국어"}];
+
+    function normalizeSiteLang(tag) {
+      const l = String(tag || "").toLowerCase().replace("_", "-");
+      if (!l) return "en";
+      if (l.startsWith("zh")) return /(hant|-tw|-hk|-mo)/.test(l) ? "zh-Hant" : "zh-Hans";
+      if (l === "tl" || l.startsWith("tl-")) return "fil";
+      const codes = SITE_LANGS.map(x => x.code);
+      if (codes.includes(l)) return l;
+      const base = l.split("-")[0];
+      return codes.includes(base) ? base : "en";
+    }
+
+    async function setLang(lang) {
+      const code = normalizeSiteLang(lang);
+      if (!I18N[code]) {
+        try {
+          const res = await fetch("locales/" + encodeURIComponent(code) + ".json");
+          if (res.ok) I18N[code] = await res.json();
+        } catch {}
+      }
+      currentLang = code;
+      document.documentElement.lang = code;
+      const sel = document.getElementById("langSelect");
+      if (sel) sel.value = code;
+      const dict = I18N[code] || I18N.en;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (!dict[key]) return;
+        const span = el.querySelector("span");
+        if (span) span.textContent = dict[key];
+        else el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach(el => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+
+      const TESTER_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSc1Q74elBACJ5spxte0ABkrWlMEANgcJM1ilcf75kKjjzga5w/viewform";
+      ["mail-aji", "mail-singnote", "mail-tiradia", "mail-general"].forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.href = TESTER_FORM_URL;
+        el.target = "_blank";
+        el.rel = "noopener";
+      });
+
+      updateDownloads(dict);
+      updateScreenshots();
+    }
+
+    function openLightbox(src, alt) {
+      const lb = document.getElementById("lightbox");
+      const img = document.getElementById("lightboxImg");
+      img.src = src;
+      img.alt = alt;
+      lb.classList.add("open");
+    }
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+    window.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
+
+    (async function initSite() {
+      try {
+        const r = await fetch("locales/languages.json");
+        if (r.ok) {
+          const list = await r.json();
+          if (Array.isArray(list) && list.length) SITE_LANGS = list;
+        }
+      } catch {}
+      const sel = document.getElementById("langSelect");
+      if (sel) {
+        sel.innerHTML = "";
+        SITE_LANGS.forEach(l => {
+          const o = document.createElement("option");
+          o.value = l.code;
+          o.textContent = l.name;
+          sel.appendChild(o);
+        });
+      }
+      const langParam = new URLSearchParams(window.location.search).get("lang");
+      const rawLang = langParam || (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+      await setLang(rawLang);
+    })();
+  </script>
+</body>
+</html>
