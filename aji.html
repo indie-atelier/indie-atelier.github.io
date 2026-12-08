@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aji for Android — Game of Go · Play, KataGo Analysis &amp; Tsumego</title>
-  <meta name="description" content="Aji for Android — Play against built-in KataGo AI, review SGF games with winrate graphs, solve Tsumego, and study pro games offline. Join the Android closed test." />
+  <title>Aji — Game of Go · Play, KataGo Analysis &amp; Tsumego</title>
+  <meta name="description" content="Aji — Play against built-in KataGo AI, review SGF games with an interactive 2D game tree and winrate graphs, solve Tsumego, and study pro games offline. Available on Android (closed test), Windows, and Linux." />
   <link rel="icon" type="image/svg+xml" href="assets/indie-atelier-icon.svg" />
   <style>
     :root {
@@ -314,7 +314,9 @@
     }
     .footer-links { display: flex; gap: 18px; }
 
+    section[id] { scroll-margin-top: 84px; }
     @media (max-width: 860px) {
+      section[id] { scroll-margin-top: 120px; }
       .hero-grid { grid-template-columns: 1fr; }
       .gallery-grid { grid-template-columns: 1fr; }
       .features-list { grid-template-columns: 1fr; }
@@ -330,10 +332,12 @@
         <span>Indie Atelier</span>
       </a>
       <nav>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#included">What's Included</a>
-        <a href="#feedback">Feedback</a>
-        <a href="aji-privacy-policy.html">Privacy Policy</a>
+        <a href="index.html" data-i18n="navAllApps">← All apps</a>
+        <a href="#screenshots" data-i18n="navScreenshots">Screenshots</a>
+        <a href="#included" data-i18n="navIncluded">What's Included</a>
+        <a href="#feedback" data-i18n="navFeedback">Feedback</a>
+        <a href="aji-privacy-policy.html" data-i18n="navPrivacy">Privacy Policy</a>
+        <select id="langSelect" aria-label="Language" onchange="setLang(this.value)" style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:5px 9px;font-size:12.5px;font-weight:600;cursor:pointer;"></select>
       </nav>
     </div>
   </header>
@@ -344,92 +348,178 @@
         <div class="app-head">
           <img class="app-icon" src="assets/icons/aji.png" alt="Aji" />
           <div>
-            <div class="app-tag">Android Closed Test · Game of Go</div>
+            <div class="app-tag" data-i18n="appTag">Android · Windows · Linux · Game of Go</div>
             <h1>Aji</h1>
           </div>
         </div>
-        <p class="hero-tagline">
+        <p class="hero-tagline" data-i18n="heroTagline">
           Play against built-in KataGo AI, review games with AI analysis, and solve Tsumego — free, ad-free, and works offline.
         </p>
 
         <div class="actions">
-          <a class="btn btn-teal" href="mailto:indieatelier1@gmail.com?subject=Android%20Internal%20Test%20-%20Aji&body=Hello%2C%0A%0AI%20would%20like%20to%20test%20Aji%20on%20Android.%0AThe%20email%20address%20linked%20to%20my%20Google%20Play%20Store%20account%20is%3A%20">
-            Android · Join Closed Test
+          <a id="btn-android" class="btn btn-outline" data-i18n="btnAndroid" href="mailto:indieatelier1@gmail.com?subject=Android%20Closed%20Test%20-%20Aji&body=Hello%2C%0A%0AI%20would%20like%20to%20test%20Aji%20on%20Android.%0AThe%20email%20address%20linked%20to%20my%20Google%20Play%20Store%20account%20is%3A%20">
+            Android · Closed Test
+          </a>
+          <a id="btn-win" class="btn btn-teal" data-i18n="btnWin" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/Aji-Setup.exe">
+            Windows (.exe · 268 MB)
+          </a>
+          <a id="btn-linux-deb" class="btn btn-outline" data-i18n="btnLinuxDeb" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Aji-linux-x64.deb">
+            Linux (.deb · 277 MB)
+          </a>
+          <a id="btn-linux-tar" class="btn btn-outline" data-i18n="btnLinuxTar" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Aji-linux-x64.tar.gz">
+            Linux (.tar.gz · 278 MB)
           </a>
         </div>
 
-        <div class="step-note">
-          <strong>2-Step Android Access:</strong> 1. Email me the address linked to your Google Play Store account → 2. I add you to the tester list and send your Play Store install link.
+        <div class="step-note" data-i18n-html="stepNote">
+          <strong>Android (Closed Test):</strong> Email me the address linked to your Google Play Store account → I add you to the tester list and send your Play Store install link.<br />
+          <strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br />
+          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Aji-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive anywhere and run the executable.
         </div>
-        <p class="desktop-hint">
-          Looking for Windows or Linux? <a href="index.html#aji">See the main Indie Atelier page →</a>
-        </p>
       </div>
 
       <div class="hero-shot">
-        <img src="assets/screenshots/aji_android_en.jpg" alt="Aji on Android" />
+        <img id="hero-shot-img" src="assets/screenshots/aji_pc_en.jpg" alt="Aji" />
       </div>
     </section>
 
     <section id="screenshots" class="card">
-      <h2 class="section-title">Screenshots</h2>
+      <h2 class="section-title" data-i18n="secScreenshots">Screenshots</h2>
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
             <img src="assets/screenshots/aji_play_en.jpg" alt="Aji Play mode with live clock against KataGo" loading="lazy" />
           </div>
-          <div class="gallery-caption">1. Play (created game) with clock</div>
+          <div class="gallery-caption" data-i18n="cap1">1. Play (created game) with clock</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
             <img src="assets/screenshots/aji_pro_en.jpg" alt="Aji Pro Games library" loading="lazy" />
           </div>
-          <div class="gallery-caption">2. Pro Games library</div>
+          <div class="gallery-caption" data-i18n="cap2">2. Pro Games library</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
             <img src="assets/screenshots/aji_tsumego_en.jpg" alt="Aji Tsumego life-and-death puzzles" loading="lazy" />
           </div>
-          <div class="gallery-caption">3. Tsumego puzzles</div>
+          <div class="gallery-caption" data-i18n="cap3">3. Tsumego puzzles</div>
         </div>
       </div>
     </section>
 
     <section id="included" class="card">
-      <h2 class="section-title">What's Included</h2>
+      <h2 class="section-title" data-i18n="secIncluded">What's Included</h2>
       <ul class="features-list">
-        <li>Game review with KataGo AI analysis and variation explorer</li>
-        <li>Pro games library: updated every day, plus famous title games</li>
-        <li>Play against built-in KataGo AI or another player (9×9, 13×13, 19×19, handicap &amp; komi)</li>
-        <li>Online Go servers (IGS, OGS, Fox, KGS): play, watch live games, and retrieve games</li>
-        <li>Life-and-death puzzles (Tsumego) for offline study</li>
-        <li>Smart KataGo setup: benchmarks your phone to pick the best engine (GPU or CPU) and auto-tunes Rapid, Deep, and Ultra presets (customizable in settings), with exportable logs for troubleshooting (<a href="katago.html">KataGo details →</a>)</li>
+        <li data-i18n="inc1">Game review with KataGo AI analysis, interactive 2D game tree, variation controls, board markups, and inline SGF comments</li>
+        <li data-i18n="inc2">Pro games library: updated every day, plus famous title games</li>
+        <li data-i18n="inc3">Play against built-in KataGo AI or another player (9×9, 13×13, 19×19, handicap &amp; komi)</li>
+        <li data-i18n="inc4">Online Go servers (IGS, OGS, Fox, KGS): play, watch live games, and retrieve games</li>
+        <li data-i18n="inc5">Life-and-death puzzles (Tsumego) for offline study</li>
+        <li data-i18n-html="inc6">Smart KataGo setup: benchmarks your device to pick the best engine (GPU or CPU) and auto-tunes Rapid, Deep, and Ultra presets (customizable in settings), with exportable logs for troubleshooting (<a href="katago.html">KataGo details →</a>)</li>
       </ul>
     </section>
 
     <section id="feedback" class="feedback-box">
       <div>
-        <h3>Looking for blunt, honest feedback</h3>
-        <p>
-          If you're coming from <strong>r/baduk</strong> or the <strong>KataGo forum</strong>: what confused you? What felt slow or awkward on your phone? Reply on the forum thread or email me directly.
+        <h3 data-i18n="fbTitle">Feedback</h3>
+        <p data-i18n="fbBody">
+          How did the KataGo AI analysis and playing against the AI feel? Was anything slow, confusing, or awkward? Reply on the thread or email me directly.
         </p>
       </div>
       <div class="actions" style="margin-bottom:0;">
-        <a class="btn btn-dark" href="mailto:indieatelier1@gmail.com?subject=Feedback%20on%20Aji%20(Android)">Email Feedback</a>
+        <a id="btn-feedback" class="btn btn-dark" data-i18n="fbBtn" href="mailto:indieatelier1@gmail.com?subject=Feedback%20on%20Aji">Email Feedback</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="footer-inner">
-      <span>© Indie Atelier</span>
+      <span>© <span id="year">2026</span> Indie Atelier. <span data-i18n="rights">All rights reserved.</span></span>
       <div class="footer-links">
-        <a href="aji-privacy-policy.html">Privacy Policy</a>
+        <a href="aji-privacy-policy.html" data-i18n="navPrivacy">Privacy Policy</a>
         <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a>
       </div>
     </div>
   </footer>
+  <script src="locales/aji-i18n.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const _ua = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || navigator.platform || "").toLowerCase();
+    const _isAndroid = _ua.includes("android");
+    const _isLinux = !_isAndroid && _ua.includes("linux");
+    (function () {
+      const accent = "btn-teal";
+      const ids = ["btn-android", "btn-win", "btn-linux-deb", "btn-linux-tar"];
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.classList.remove(accent); el.classList.add("btn-outline"); }
+      });
+      const active = _isAndroid ? ["btn-android"] : _isLinux ? ["btn-linux-deb", "btn-linux-tar"] : ["btn-win"];
+      active.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.classList.remove("btn-outline"); el.classList.add(accent); }
+      });
+    })();
+
+    function normalizeLang(tag) {
+      const l = String(tag || "").toLowerCase().replace("_", "-");
+      if (!l) return "en";
+      if (l.startsWith("zh")) return "zh";
+      const codes = (window.AJI_LANGS || []).map(x => x.code);
+      if (codes.includes(l)) return l;
+      const base = l.split("-")[0];
+      return codes.includes(base) ? base : "en";
+    }
+
+    function setLang(lang) {
+      const code = normalizeLang(lang);
+      try { localStorage.setItem("indie_atelier_lang", code); } catch {}
+      document.documentElement.lang = code;
+      const sel = document.getElementById("langSelect");
+      if (sel) sel.value = code;
+      const dict = (window.AJI_I18N && window.AJI_I18N[code]) || (window.AJI_I18N && window.AJI_I18N.en) || {};
+      if (dict.pageTitle) document.title = dict.pageTitle;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const k = el.getAttribute("data-i18n");
+        if (dict[k]) el.textContent = dict[k];
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach(el => {
+        const k = el.getAttribute("data-i18n-html");
+        if (dict[k]) el.innerHTML = dict[k];
+      });
+      const btnAnd = document.getElementById("btn-android");
+      if (btnAnd && dict.androidMailSub) {
+        btnAnd.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.androidMailSub) + "&body=" + encodeURIComponent(dict.androidMailBody || "");
+      }
+      const btnFb = document.getElementById("btn-feedback");
+      if (btnFb && dict.fbMailSub) {
+        btnFb.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.fbMailSub);
+      }
+      const img = document.getElementById("hero-shot-img");
+      if (img) {
+        const shotLang = ["en", "fr", "ko"].includes(code) ? code : "en";
+        img.src = _isAndroid ? `assets/screenshots/aji_android_${shotLang}.jpg` : `assets/screenshots/aji_pc_${shotLang}.jpg`;
+      }
+    }
+
+    (function initI18n() {
+      const sel = document.getElementById("langSelect");
+      if (sel && Array.isArray(window.AJI_LANGS)) {
+        sel.innerHTML = "";
+        window.AJI_LANGS.forEach(l => {
+          const o = document.createElement("option");
+          o.value = l.code;
+          o.textContent = l.name;
+          sel.appendChild(o);
+        });
+      }
+      const langParam = new URLSearchParams(window.location.search).get("lang");
+      let savedLang = null;
+      try { savedLang = localStorage.getItem("indie_atelier_lang"); } catch {}
+      setLang(langParam || savedLang || (navigator.languages && navigator.languages[0]) || navigator.language || "en");
+    })();
+  </script>
 </body>
 </html>

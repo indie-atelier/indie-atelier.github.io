@@ -1,27 +1,7 @@
 [
   {
-    "code": "en",
-    "name": "English",
-    "machine": false
-  },
-  {
-    "code": "fr",
-    "name": "Français",
-    "machine": false
-  },
-  {
-    "code": "ko",
-    "name": "한국어",
-    "machine": false
-  },
-  {
-    "code": "es",
-    "name": "Español",
-    "machine": true
-  },
-  {
-    "code": "pt",
-    "name": "Português (Brasil)",
+    "code": "id",
+    "name": "Bahasa Indonesia",
     "machine": true
   },
   {
@@ -30,14 +10,74 @@
     "machine": true
   },
   {
+    "code": "en",
+    "name": "English",
+    "machine": false
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "machine": true
+  },
+  {
+    "code": "fil",
+    "name": "Filipino",
+    "machine": true
+  },
+  {
+    "code": "fr",
+    "name": "Français",
+    "machine": false
+  },
+  {
     "code": "it",
     "name": "Italiano",
+    "machine": true
+  },
+  {
+    "code": "nl",
+    "name": "Nederlands",
+    "machine": true
+  },
+  {
+    "code": "pl",
+    "name": "Polski",
+    "machine": true
+  },
+  {
+    "code": "pt",
+    "name": "Português (Brasil)",
+    "machine": true
+  },
+  {
+    "code": "vi",
+    "name": "Tiếng Việt",
+    "machine": true
+  },
+  {
+    "code": "tr",
+    "name": "Türkçe",
     "machine": true
   },
   {
     "code": "ru",
     "name": "Русский",
     "machine": true
+  },
+  {
+    "code": "hi",
+    "name": "हिन्दी",
+    "machine": true
+  },
+  {
+    "code": "th",
+    "name": "ไทย",
+    "machine": true
+  },
+  {
+    "code": "ko",
+    "name": "한국어",
+    "machine": false
   },
   {
     "code": "ja",
@@ -52,46 +92,6 @@
   {
     "code": "zh-Hant",
     "name": "繁體中文",
-    "machine": true
-  },
-  {
-    "code": "hi",
-    "name": "हिन्दी",
-    "machine": true
-  },
-  {
-    "code": "id",
-    "name": "Bahasa Indonesia",
-    "machine": true
-  },
-  {
-    "code": "vi",
-    "name": "Tiếng Việt",
-    "machine": true
-  },
-  {
-    "code": "th",
-    "name": "ไทย",
-    "machine": true
-  },
-  {
-    "code": "fil",
-    "name": "Filipino",
-    "machine": true
-  },
-  {
-    "code": "tr",
-    "name": "Türkçe",
-    "machine": true
-  },
-  {
-    "code": "pl",
-    "name": "Polski",
-    "machine": true
-  },
-  {
-    "code": "nl",
-    "name": "Nederlands",
     "machine": true
   }
 ]
