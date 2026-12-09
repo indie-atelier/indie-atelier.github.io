@@ -3,7 +3,7 @@
   "heroSub": "支持 Windows、Linux，并在 Google Play 进行封闭测试。",
   "ajiTag": "围棋 · 对弈、复盘分析与死活题",
   "ajiF1": "与自动调优的 KataGo AI、好友或在线对弈（IGS、OGS、Fox、KGS）",
-  "ajiF2": "KataGo AI 复盘分析、交互式 2D 变化树、变化控制、棋盘标记与行内注释",
+  "ajiF2": "KataGo AI 复盘分析、变化图、棋盘标记与 SGF 注释",
   "ajiF3": "每日更新的职业棋谱库 + KataGo 求解器死活题",
   "ajiF4": "免费、无广告，支持 Android、Windows 和 Linux 离线使用",
   "snTag": "离线卡拉OK · 人声分离与同步 .lrc 歌词",
