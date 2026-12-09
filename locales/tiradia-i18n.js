@@ -98,7 +98,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Local natural voices & character setup",
     secIncluded: "What's Included",
     inc1: "Import scripts from PDF, text files (TXT, DOCX, etc.), pictures, or your camera, then pick your character",
-    inc2: "Automatic voice & cue setup: downloads high-quality voice models and generates spoken <em>répliques</em> (cue lines) for each play",
+    inc2: "Automatic voice & cue setup (19 languages): downloads local Piper voice models on demand and generates spoken <em>répliques</em> (cue lines) for each play",
     inc3: "Run-through mode: partner cues are read aloud automatically",
     inc4: "Prompter mode and hidden lines to memorize your role faster",
     inc5: "Navigate by act, scene, or cue to rehearse specific passages",
@@ -108,7 +108,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback on Tiradia",
     androidMailSub: "Android Closed Test - Tiradia",
     androidMailBody: "Hello,\n\nI would like to test Tiradia on Android.\nThe email address linked to my Google Play Store account is: ",
-    appLangNote: "App interface and voices are currently available in English and French.",
     rights: "All rights reserved."
   },
   fr: {
@@ -131,7 +130,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Voix naturelles locales et configuration des rôles",
     secIncluded: "Ce qui est inclus",
     inc1: "Importez vos pièces depuis un PDF, un fichier texte (TXT, DOCX, etc.), des photos ou votre caméra, puis choisissez votre rôle",
-    inc2: "Configuration automatique des voix : télécharge des modèles vocaux de qualité et génère les répliques parlées pour chaque pièce",
+    inc2: "Configuration automatique des voix (19 langues) : télécharge à la demande des modèles vocaux locaux Piper et génère les répliques parlées pour chaque pièce",
     inc3: "Mode filage : les répliques de vos partenaires sont lues automatiquement à voix haute",
     inc4: "Mode souffleur et répliques masquées pour mémoriser votre texte plus vite",
     inc5: "Naviguez par acte, scène ou réplique pour travailler des passages précis",
@@ -141,7 +140,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Retour sur Tiradia",
     androidMailSub: "Test fermé Android - Tiradia",
     androidMailBody: "Bonjour,\n\nJe souhaite tester Tiradia sur Android.\nL'adresse email liée à mon compte Google Play Store est : ",
-    appLangNote: "L'interface de l'application et les voix sont actuellement disponibles en français et en anglais.",
     rights: "Tous droits réservés."
   },
   ko: {
@@ -164,7 +162,7 @@ window.TIRADIA_I18N = {
     cap3: "3. 로컬 자연 음성 및 배역 설정",
     secIncluded: "포함된 기능",
     inc1: "PDF, 텍스트 파일(TXT, DOCX 등), 사진 또는 카메라에서 대본을 가져와 내 배역 선택",
-    inc2: "자동 음성 및 대사 생성: 고품질 로컬 음성 모델을 다운로드해 각 작품의 상대 대사를 생성",
+    inc2: "자동 음성 및 대사 생성(19개 언어): 필요한 언어의 로컬 Piper 음성 모델을 다운로드해 각 작품의 상대 대사를 생성",
     inc3: "런스루 모드: 상대 배역의 대사를 자동으로 읽어줍니다",
     inc4: "프롬프터 모드 및 대사 숨기기로 빠르게 암기",
     inc5: "막, 장 또는 대사별로 이동하며 특정 구간 집중 연습",
@@ -174,7 +172,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradia 피드백",
     androidMailSub: "Android 비공개 테스트 - Tiradia",
     androidMailBody: "안녕하세요,\n\nAndroid에서 Tiradia를 테스트해보고 싶습니다.\nGoogle Play 스토어 계정에 연결된 이메일 주소는 다음과 같습니다: ",
-    appLangNote: "앱 인터페이스와 음성은 현재 영어와 프랑스어로 제공됩니다.",
     rights: "All rights reserved."
   },
   es: {
@@ -197,7 +194,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Voces naturales locales y ajuste de personajes",
     secIncluded: "Qué incluye",
     inc1: "Importa guiones desde PDF, archivos de texto (TXT, DOCX, etc.), fotos o cámara y elige tu personaje",
-    inc2: "Configuración automática de voces: descarga modelos de voz locales y genera los diálogos hablados de cada obra",
+    inc2: "Configuración automática de voces (19 idiomas): descarga modelos de voz locales Piper bajo demanda y genera los diálogos hablados de cada obra",
     inc3: "Modo ensayo: las líneas de tus compañeros se leen en voz alta automáticamente",
     inc4: "Modo apuntador y líneas ocultas para memorizar tu papel más rápido",
     inc5: "Navega por acto, escena o intervención para ensayar pasajes concretos",
@@ -207,7 +204,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Comentarios sobre Tiradia",
     androidMailSub: "Prueba cerrada Android - Tiradia",
     androidMailBody: "Hola,\n\nMe gustaría probar Tiradia en Android.\nEl correo electrónico vinculado a mi cuenta de Google Play Store es: ",
-    appLangNote: "La interfaz de la aplicación y las voces están disponibles actualmente en inglés y francés.",
     rights: "Todos los derechos reservados."
   },
   pt: {
@@ -230,7 +226,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Vozes naturais locais e configuração de papéis",
     secIncluded: "O que está incluído",
     inc1: "Importe roteiros de PDF, arquivos de texto (TXT, DOCX, etc.), fotos ou câmera e escolha seu personagem",
-    inc2: "Configuração automática de vozes: baixa modelos locais de alta qualidade e gera as falas de cada peça",
+    inc2: "Configuração automática de vozes (19 idiomas): baixa modelos locais Piper sob demanda e gera as falas de cada peça",
     inc3: "Modo ensaio corrido: as falas dos parceiros são lidas em voz alta automaticamente",
     inc4: "Modo ponto e falas ocultas para memorizar seu papel mais rápido",
     inc5: "Navegue por ato, cena ou fala para ensaiar trechos específicos",
@@ -240,7 +236,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback sobre o Tiradia",
     androidMailSub: "Teste Fechado Android - Tiradia",
     androidMailBody: "Olá,\n\nGostaria de testar o Tiradia no Android.\nO e-mail vinculado à minha conta da Google Play Store é: ",
-    appLangNote: "A interface do aplicativo e as vozes estão disponíveis atualmente em inglês e francês.",
     rights: "Todos os direitos reservados."
   },
   de: {
@@ -263,7 +258,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Lokale natürliche Stimmen & Rollen-Setup",
     secIncluded: "Was enthalten ist",
     inc1: "Importiere Skripte aus PDF, Textdateien (TXT, DOCX usw.), Fotos oder Kamera und wähle deine Rolle",
-    inc2: "Automatisches Stimmen-Setup: lädt hochwertige lokale Sprachmodelle und erzeugt gesprochene Einsätze für jedes Stück",
+    inc2: "Automatisches Stimmen-Setup (19 Sprachen): lädt lokale Piper-Sprachmodelle bei Bedarf herunter und erzeugt gesprochene Einsätze für jedes Stück",
     inc3: "Durchlaufmodus: Partner-Einsätze werden automatisch vorgelesen",
     inc4: "Souffleur-Modus und ausgeblendete Zeilen zum schnelleren Auswendiglernen",
     inc5: "Navigiere nach Akt, Szene oder Einsatz, um gezielt Stellen zu proben",
@@ -273,7 +268,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback zu Tiradia",
     androidMailSub: "Geschlossener Android-Test - Tiradia",
     androidMailBody: "Hallo,\n\nich möchte Tiradia auf Android testen.\nDie mit meinem Google-Play-Store-Konto verknüpfte E-Mail-Adresse lautet: ",
-    appLangNote: "Die App-Oberfläche und die Stimmen sind derzeit auf Englisch und Französisch verfügbar.",
     rights: "Alle Rechte vorbehalten."
   },
   it: {
@@ -296,7 +290,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Voci naturali locali e configurazione ruoli",
     secIncluded: "Cosa è incluso",
     inc1: "Importa copioni da PDF, file di testo (TXT, DOCX, ecc.), foto o fotocamera e scegli il tuo personaggio",
-    inc2: "Configurazione automatica delle voci: scarica modelli vocali locali e genera le battute parlate di ogni opera",
+    inc2: "Configurazione automatica delle voci (19 lingue): scarica modelli vocali locali Piper su richiesta e genera le battute parlate di ogni opera",
     inc3: "Modalità filata: le battute degli altri personaggi vengono lette ad alta voce automaticamente",
     inc4: "Modalità suggeritore e battute nascoste per memorizzare la parte più velocemente",
     inc5: "Naviga per atto, scena o battuta per provare passaggi specifici",
@@ -306,7 +300,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback su Tiradia",
     androidMailSub: "Test chiuso Android - Tiradia",
     androidMailBody: "Ciao,\n\nvorrei testare Tiradia su Android.\nL'indirizzo email collegato al mio account Google Play Store è: ",
-    appLangNote: "L'interfaccia dell'app e le voci sono attualmente disponibili in inglese e francese.",
     rights: "Tutti i diritti riservati."
   },
   ru: {
@@ -329,7 +322,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Локальные естественные голоса и настройка ролей",
     secIncluded: "Что включено",
     inc1: "Импорт сценариев из PDF, текстовых файлов (TXT, DOCX и др.), фото или камеры и выбор персонажа",
-    inc2: "Автоматическая озвучка: загружает локальные голосовые модели и генерирует реплики партнёров для каждой пьесы",
+    inc2: "Автоматическая озвучка (19 языков): загружает локальные голосовые модели Piper по запросу и генерирует реплики партнёров для каждой пьесы",
     inc3: "Режим прогона: реплики партнёров зачитываются вслух автоматически",
     inc4: "Режим суфлёра и скрытые строки для быстрого заучивания роли",
     inc5: "Навигация по актам, сценам и репликам для отработки нужных фрагментов",
@@ -339,7 +332,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Отзыв о Tiradia",
     androidMailSub: "Закрытое тестирование Android - Tiradia",
     androidMailBody: "Здравствуйте,\n\nЯ хотел(а) бы протестировать Tiradia на Android.\nEmail, привязанный к моему аккаунту Google Play Store: ",
-    appLangNote: "Интерфейс приложения и голоса в настоящее время доступны на английском и французском языках.",
     rights: "Все права защищены."
   },
   ja: {
@@ -362,7 +354,7 @@ window.TIRADIA_I18N = {
     cap3: "3. ローカル自然音声とキャラクター設定",
     secIncluded: "収録内容",
     inc1: "PDF、テキストファイル（TXT、DOCXなど）、写真、カメラから台本を取り込み、自分の役を選択",
-    inc2: "自動音声セットアップ：高品質な音声モデルをダウンロードし、各作品の相手役セリフを生成",
+    inc2: "自動音声セットアップ（19言語対応）：必要な言語のローカルPiper音声モデルをダウンロードし、各作品の相手役セリフを生成",
     inc3: "通し稽古モード：相手役のセリフを自動で読み上げ",
     inc4: "プロンプターモードとセリフ非表示で素早く暗記",
     inc5: "幕・場・セリフごとに移動して特定のシーンを集中練習",
@@ -372,7 +364,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradiaへのフィードバック",
     androidMailSub: "Android クローズドテスト - Tiradia",
     androidMailBody: "こんにちは。\n\nAndroidでTiradiaをテストしたいです。\nGoogle Playストアのアカウントに紐づくメールアドレスは以下の通りです：",
-    appLangNote: "アプリのインターフェースと音声は現在、英語とフランス語に対応しています。",
     rights: "All rights reserved."
   },
   "zh-Hans": {
@@ -395,7 +386,7 @@ window.TIRADIA_I18N = {
     cap3: "3. 本地自然语音与角色设置",
     secIncluded: "核心功能",
     inc1: "支持从 PDF、文本（TXT、DOCX 等）、照片或相机导入剧本并选择角色",
-    inc2: "自动语音与台词配置：下载高质量本地语音模型，为每部剧本生成搭档朗读台词",
+    inc2: "自动语音与台词配置（支持 19 种语言）：按需下载本地 Piper 语音模型，为每部剧本生成搭档朗读台词",
     inc3: "联排模式：自动朗读对手角色的提示台词",
     inc4: "提词器模式与隐藏台词，助您更快背熟角色",
     inc5: "按幕、场或台词快速跳转，针对性排练特定片段",
@@ -405,7 +396,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "关于 Tiradia 的反馈",
     androidMailSub: "Android 封闭测试 - Tiradia",
     androidMailBody: "您好，\n\n我希望在 Android 上测试 Tiradia。\n我绑定 Google Play 商店账号的邮箱是：",
-    appLangNote: "应用界面和语音目前支持英语和法语。",
     rights: "保留所有权利。"
   },
   "zh-Hant": {
@@ -428,7 +418,7 @@ window.TIRADIA_I18N = {
     cap3: "3. 本機自然語音與角色設定",
     secIncluded: "核心功能",
     inc1: "支援從 PDF、文字檔（TXT、DOCX 等）、照片或相機匯入劇本並選擇角色",
-    inc2: "自動語音設定：下載高品質本機語音模型，為每部劇本產生搭檔朗讀台詞",
+    inc2: "自動語音設定（支援 19 種語言）：依需求下載本機 Piper 語音模型，為每部劇本產生搭檔朗讀台詞",
     inc3: "聯排模式：自動朗讀對手角色的提示台詞",
     inc4: "提詞機模式與隱藏台詞，讓您更快背熟角色",
     inc5: "依幕、場或台詞快速跳轉，針對特定段落排練",
@@ -438,7 +428,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "關於 Tiradia 的回饋",
     androidMailSub: "Android 封閉測試 - Tiradia",
     androidMailBody: "您好，\n\n我希望在 Android 上測試 Tiradia。\n我綁定 Google Play 商店帳號的電子郵件是：",
-    appLangNote: "應用程式介面與語音目前支援英語與法語。",
     rights: "保留所有權利。"
   },
   hi: {
@@ -461,7 +450,7 @@ window.TIRADIA_I18N = {
     cap3: "3. लोकल प्राकृतिक आवाज़ें और किरदार सेटअप",
     secIncluded: "क्या शामिल है",
     inc1: "PDF, टेक्स्ट (TXT, DOCX आदि), फ़ोटो या कैमरे से स्क्रिप्ट इम्पोर्ट करें और अपना किरदार चुनें",
-    inc2: "ऑटोमैटिक वॉइस सेटअप: उच्च-गुणवत्ता वाले वॉइस मॉडल डाउनलोड कर प्रत्येक नाटक के संवाद तैयार करता है",
+    inc2: "ऑटोमैटिक वॉइस सेटअप (19 भाषाएँ): ज़रूरत के अनुसार लोकल Piper वॉइस मॉडल डाउनलोड कर प्रत्येक नाटक के संवाद तैयार करता है",
     inc3: "रन-थ्रू मोड: साथी कलाकारों के संवाद अपने आप पढ़े जाते हैं",
     inc4: "अपनी भूमिका तेज़ी से याद करने के लिए प्रॉम्प्टर मोड और छिपी हुई पंक्तियाँ",
     inc5: "खास हिस्सों के अभ्यास के लिए अंक, दृश्य या संवाद के अनुसार नेविगेट करें",
@@ -471,7 +460,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradia पर फ़ीडबैक",
     androidMailSub: "Android क्लोज्ड टेस्ट - Tiradia",
     androidMailBody: "नमस्ते,\n\nमैं Android पर Tiradia का परीक्षण करना चाहता हूँ।\nमेरे Google Play Store खाते से जुड़ा ईमेल पता है: ",
-    appLangNote: "ऐप इंटरफ़ेस और आवाज़ें वर्तमान में अंग्रेज़ी और फ़्रेंच में उपलब्ध हैं।",
     rights: "सर्वाधिकार सुरक्षित।"
   },
   id: {
@@ -494,7 +482,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Suara alami lokal & pengaturan karakter",
     secIncluded: "Yang termasuk",
     inc1: "Impor naskah dari PDF, file teks (TXT, DOCX, dll.), foto, atau kamera, lalu pilih karakter Anda",
-    inc2: "Pengaturan suara otomatis: mengunduh model suara berkualitas tinggi dan menghasilkan dialog lisan untuk setiap naskah",
+    inc2: "Pengaturan suara otomatis (19 bahasa): mengunduh model suara lokal Piper sesuai kebutuhan dan menghasilkan dialog lisan untuk setiap naskah",
     inc3: "Mode run-through: dialog lawan main dibacakan otomatis",
     inc4: "Mode prompter dan baris tersembunyi untuk menghafal peran lebih cepat",
     inc5: "Navigasi berdasarkan babak, adegan, atau dialog untuk melatih bagian tertentu",
@@ -504,7 +492,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Masukan untuk Tiradia",
     androidMailSub: "Uji Tertutup Android - Tiradia",
     androidMailBody: "Halo,\n\nSaya ingin mencoba Tiradia di Android.\nAlamat email yang terhubung ke akun Google Play Store saya adalah: ",
-    appLangNote: "Antarmuka aplikasi dan suara saat ini tersedia dalam bahasa Inggris dan Prancis.",
     rights: "Hak cipta dilindungi."
   },
   vi: {
@@ -527,7 +514,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Giọng đọc tự nhiên cục bộ & thiết lập vai diễn",
     secIncluded: "Tính năng bao gồm",
     inc1: "Nhập kịch bản từ PDF, tệp văn bản (TXT, DOCX, v.v.), ảnh hoặc máy ảnh, sau đó chọn nhân vật của bạn",
-    inc2: "Tự động thiết lập giọng nói: tải mô hình giọng chất lượng cao và tạo lời thoại đọc cho từng vở kịch",
+    inc2: "Tự động thiết lập giọng nói (19 ngôn ngữ): tải mô hình giọng Piper cục bộ theo nhu cầu và tạo lời thoại đọc cho từng vở kịch",
     inc3: "Chế độ chạy kịch bản: lời thoại của bạn diễn được đọc to tự động",
     inc4: "Chế độ nhắc thoại và ẩn lời để thuộc vai nhanh hơn",
     inc5: "Điều hướng theo hồi, cảnh hoặc câu thoại để tập từng đoạn cụ thể",
@@ -537,7 +524,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Phản hồi về Tiradia",
     androidMailSub: "Thử nghiệm kín Android - Tiradia",
     androidMailBody: "Xin chào,\n\nTôi muốn thử nghiệm Tiradia trên Android.\nĐịa chỉ email liên kết với tài khoản Google Play Store của tôi là: ",
-    appLangNote: "Giao diện ứng dụng và giọng đọc hiện có sẵn bằng tiếng Anh và tiếng Pháp.",
     rights: "Bảo lưu mọi quyền."
   },
   th: {
@@ -560,7 +546,7 @@ window.TIRADIA_I18N = {
     cap3: "3. เสียงธรรมชาติในเครื่องและตั้งค่าตัวละคร",
     secIncluded: "สิ่งที่รวมอยู่ด้วย",
     inc1: "นำเข้าบทจาก PDF, ไฟล์ข้อความ (TXT, DOCX ฯลฯ), รูปภาพ หรือกล้อง แล้วเลือกตัวละครของคุณ",
-    inc2: "ตั้งค่าเสียงอัตโนมัติ: ดาวน์โหลดโมเดลเสียงคุณภาพสูงและสร้างเสียงพูดบทโต้ตอบสำหรับแต่ละเรื่อง",
+    inc2: "ตั้งค่าเสียงอัตโนมัติ (19 ภาษา): ดาวน์โหลดโมเดลเสียง Piper ในเครื่องตามต้องการและสร้างเสียงพูดบทโต้ตอบสำหรับแต่ละเรื่อง",
     inc3: "โหมดรันทรู: อ่านบทคู่สนทนาออกเสียงให้อัตโนมัติ",
     inc4: "โหมดบอกบทและซ่อนบรรทัดเพื่อช่วยจำบทได้เร็วขึ้น",
     inc5: "เลือกข้ามตามองก์ ฉาก หรือคิว เพื่อซ้อมเฉพาะช่วงที่ต้องการ",
@@ -570,7 +556,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "ข้อเสนอแนะเกี่ยวกับ Tiradia",
     androidMailSub: "การทดสอบแบบปิด Android - Tiradia",
     androidMailBody: "สวัสดี,\n\nฉันต้องการทดสอบ Tiradia บน Android\nอีเมลที่เชื่อมกับบัญชี Google Play Store ของฉันคือ: ",
-    appLangNote: "อินเทอร์เฟซของแอปและเสียงพูดรองรับภาษาอังกฤษและภาษาฝรั่งเศสในขณะนี้",
     rights: "สงวนลิขสิทธิ์"
   },
   fil: {
@@ -593,7 +578,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Lokal na natural na boses at setup ng karakter",
     secIncluded: "Mga Kasama",
     inc1: "Mag-import ng script mula sa PDF, text file (TXT, DOCX, atbp.), larawan, o kamera, at piliin ang iyong karakter",
-    inc2: "Awtomatikong setup ng boses: nagda-download ng de-kalidad na voice model at gumagawa ng binabasang linya para sa bawat dula",
+    inc2: "Awtomatikong setup ng boses (19 wika): nagda-download ng lokal na Piper voice model kapag kailangan at gumagawa ng binabasang linya para sa bawat dula",
     inc3: "Run-through mode: awtomatikong binabasa nang malakas ang mga cue ng ka-eksena",
     inc4: "Prompter mode at nakatagong linya para mas mabilis maisaulo ang iyong papel",
     inc5: "Mag-navigate ayon sa act, scene, o cue para mag-ensayo ng partikular na bahagi",
@@ -603,7 +588,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback sa Tiradia",
     androidMailSub: "Android Closed Test - Tiradia",
     androidMailBody: "Kumusta,\n\nGusto kong subukan ang Tiradia sa Android.\nAng email address na naka-link sa aking Google Play Store account ay: ",
-    appLangNote: "Ang interface ng app at mga boses ay kasalukuyang available sa English at French.",
     rights: "Nakalaan ang lahat ng karapatan."
   },
   tr: {
@@ -626,7 +610,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Yerel doğal sesler ve karakter kurulumu",
     secIncluded: "Neler Dahil",
     inc1: "PDF, metin dosyaları (TXT, DOCX vb.), fotoğraflar veya kameradan senaryo aktarın ve karakterinizi seçin",
-    inc2: "Otomatik ses kurulumu: yüksek kaliteli ses modellerini indirir ve her oyun için sesli replikler üretir",
+    inc2: "Otomatik ses kurulumu (19 dil): yerel Piper ses modellerini isteğe bağlı indirir ve her oyun için sesli replikler üretir",
     inc3: "Akış modu: partner replikleri otomatik olarak sesli okunur",
     inc4: "Rolünüzü daha hızlı ezberlemek için suflör modu ve gizli satırlar",
     inc5: "Belirli bölümleri çalışmak için perde, sahne veya repliğe göre gezinin",
@@ -636,7 +620,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradia Geri Bildirimi",
     androidMailSub: "Android Kapalı Test - Tiradia",
     androidMailBody: "Merhaba,\n\nTiradia'yı Android'de test etmek istiyorum.\nGoogle Play Store hesabıma bağlı e-posta adresi: ",
-    appLangNote: "Uygulama arayüzü ve sesler şu anda İngilizce ve Fransızca olarak sunulmaktadır.",
     rights: "Tüm hakları saklıdır."
   },
   pl: {
@@ -659,7 +642,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Lokalne naturalne głosy i konfiguracja ról",
     secIncluded: "Co zawiera",
     inc1: "Importuj scenariusze z PDF, plików tekstowych (TXT, DOCX itd.), zdjęć lub aparatu, a następnie wybierz swoją postać",
-    inc2: "Automatyczna konfiguracja głosów: pobiera wysokiej jakości modele głosowe i generuje czytane kwestie dla każdej sztuki",
+    inc2: "Automatyczna konfiguracja głosów (19 języków): pobiera lokalne modele głosowe Piper na żądanie i generuje czytane kwestie dla każdej sztuki",
     inc3: "Tryb przebiegu: kwestie partnerów są odczytywane automatycznie na głos",
     inc4: "Tryb suflera i ukryte linijki do szybszej nauki roli",
     inc5: "Nawiguj według aktu, sceny lub kwestii, aby ćwiczyć wybrane fragmenty",
@@ -669,7 +652,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Opinia o Tiradia",
     androidMailSub: "Zamknięte testy Android - Tiradia",
     androidMailBody: "Cześć,\n\nChciałbym przetestować Tiradia na Androidzie.\nAdres e-mail powiązany z moim kontem Google Play Store to: ",
-    appLangNote: "Interfejs aplikacji i głosy są obecnie dostępne w języku angielskim i francuskim.",
     rights: "Wszelkie prawa zastrzeżone."
   },
   nl: {
@@ -692,7 +674,7 @@ window.TIRADIA_I18N = {
     cap3: "3. Lokale natuurlijke stemmen & rolinstellingen",
     secIncluded: "Wat is inbegrepen",
     inc1: "Importeer scripts uit PDF, tekstbestanden (TXT, DOCX, enz.), foto's of je camera en kies je personage",
-    inc2: "Automatische steminstelling: downloadt lokale stemmodellen van hoge kwaliteit en genereert gesproken replieken voor elk stuk",
+    inc2: "Automatische steminstelling (19 talen): downloadt lokale Piper-stemmodellen op aanvraag en genereert gesproken replieken voor elk stuk",
     inc3: "Doorloopmodus: de replieken van je tegenspelers worden automatisch voorgelezen",
     inc4: "Souffleurmodus en verborgen regels om je rol sneller uit het hoofd te leren",
     inc5: "Navigeer per akte, scène of repliek om specifieke passages te repeteren",
@@ -702,7 +684,6 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback over Tiradia",
     androidMailSub: "Android Gesloten Test - Tiradia",
     androidMailBody: "Hallo,\n\nIk wil graag Tiradia testen op Android.\nHet e-mailadres dat aan mijn Google Play Store-account is gekoppeld is: ",
-    appLangNote: "De app-interface en stemmen zijn momenteel beschikbaar in het Engels en Frans.",
     rights: "Alle rechten voorbehouden."
   }
 };
