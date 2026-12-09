@@ -3,7 +3,7 @@
   "heroSub": "Available for Windows, Linux, and in closed testing on Google Play.",
   "ajiTag": "Game of go · Play, Analysis & Tsumego",
   "ajiF1": "Play against auto-benchmarked KataGo AI, another player, or online (IGS, OGS, Fox, KGS)",
-  "ajiF2": "Game review with KataGo AI analysis, variations, board markups, and SGF comments",
+  "ajiF2": "Game review with KataGo AI analysis, interactive 2D game tree, markups, SGF comments & Kifu export (PNG/PDF)",
   "ajiF3": "Daily-updated pro games library + Tsumego puzzles with KataGo solver",
   "ajiF4": "Free, ad-free, and works offline on Android, Windows, and Linux",
   "snTag": "Offline Karaoke · Vocal Separation & Synced .lrc",
