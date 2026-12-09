@@ -3,7 +3,7 @@
   "heroSub": "Windows、Linux、およびGoogle Playのクローズドテストで利用可能です。",
   "ajiTag": "囲碁 · 対局、解析＆詰碁",
   "ajiF1": "自動最適化されたKataGo AI、対人戦、オンライン対局（IGS・OGS・Fox・KGS）に対応",
-  "ajiF2": "KataGo AI解析、インタラクティブ2D分岐ツリー、盤面マークアップ、SGFコメント＆棋譜出力（PNG/PDF）",
+  "ajiF2": "KataGo AI解析、インタラクティブ2D分岐ツリー、盤面マークアップ、SGFコメント＆棋譜出力（PNG、JPG、PDF）",
   "ajiF3": "毎日更新のプロ棋譜ライブラリ＋KataGoソルバー付き詰碁",
   "ajiF4": "無料・広告なし、Android / Windows / Linuxでオフライン動作",
   "snTag": "オフラインカラオケ · ボーカル分離＆同期 .lrc",
