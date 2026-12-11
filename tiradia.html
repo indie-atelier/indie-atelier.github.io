@@ -186,6 +186,7 @@
       height: auto;
       object-fit: contain;
       border-radius: 16px;
+      cursor: zoom-in;
     }
 
     .section-title {
@@ -314,6 +315,27 @@
     }
     .footer-links { display: flex; gap: 18px; }
 
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(16, 12, 10, 0.85);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 100;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 90vh;
+      border-radius: 14px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+
     section[id] { scroll-margin-top: 84px; }
     @media (max-width: 860px) {
       section[id] { scroll-margin-top: 120px; }
@@ -379,7 +401,7 @@
       </div>
 
       <div class="hero-shot">
-        <img id="hero-shot-img" src="assets/screenshots/tiradia_pc_en.jpg" alt="Tiradia" />
+        <img id="hero-shot-img" src="assets/screenshots/tiradia_pc_en.jpg" alt="Tiradia" onclick="openLightbox(this.src, this.alt)" />
       </div>
     </section>
 
@@ -442,6 +464,12 @@
       </div>
     </div>
   </footer>
+
+  <!-- Full-size Screenshot Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
   <script src="locales/tiradia-i18n.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
@@ -503,6 +531,18 @@
         img.src = _isAndroid ? `assets/screenshots/tiradia_android_${shotLang}.jpg` : `assets/screenshots/tiradia_pc_${shotLang}.jpg`;
       }
     }
+
+    function openLightbox(src, alt) {
+      const lb = document.getElementById("lightbox");
+      const img = document.getElementById("lightboxImg");
+      img.src = src;
+      img.alt = alt;
+      lb.classList.add("open");
+    }
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+    window.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
 
     (function initI18n() {
       const sel = document.getElementById("langSelect");
