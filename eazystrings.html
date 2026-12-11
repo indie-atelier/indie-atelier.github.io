@@ -138,16 +138,51 @@
     .meta-note { font-size: 12.5px; color: var(--muted); }
 
     .screenshot-frame {
+      position: relative;
       border-radius: 14px;
       overflow: hidden;
       border: 1px solid var(--border);
       box-shadow: 0 12px 32px rgba(30, 25, 20, 0.12);
       background: #151210;
+      cursor: zoom-in;
+      transition: transform 0.15s ease;
     }
+    .screenshot-frame:hover { transform: scale(1.01); }
     .screenshot-frame img {
       width: 100%;
       height: auto;
       display: block;
+    }
+    .zoom-hint {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(21, 18, 16, 0.82);
+      color: #f5ede0;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 99px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      pointer-events: none;
+    }
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 12, 10, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
     }
 
     h2 {
@@ -214,8 +249,9 @@
         </div>
       </div>
 
-      <div class="screenshot-frame">
+      <div class="screenshot-frame" id="screenshotTrigger" title="Cliquer pour agrandir">
         <img src="assets/eazystrings-screenshot.jpg" alt="Capture d'écran d'EasyStrings" />
+        <span class="zoom-hint">🔍 Cliquer pour agrandir</span>
       </div>
     </section>
 
@@ -259,5 +295,21 @@
   <footer>
     EasyStrings • Un outil créé par <strong>Indie Atelier</strong>
   </footer>
+
+  <div class="lightbox" id="lightboxModal">
+    <img src="assets/eazystrings-screenshot.jpg" alt="Capture d'écran d'EasyStrings (grand format)" />
+  </div>
+
+  <script>
+    const trigger = document.getElementById("screenshotTrigger");
+    const lightbox = document.getElementById("lightboxModal");
+    if (trigger && lightbox) {
+      trigger.addEventListener("click", () => lightbox.classList.add("open"));
+      lightbox.addEventListener("click", () => lightbox.classList.remove("open"));
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") lightbox.classList.remove("open");
+      });
+    }
+  </script>
 </body>
 </html>
