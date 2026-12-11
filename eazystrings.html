@@ -170,17 +170,20 @@
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(15, 12, 10, 0.9);
+      background: rgba(15, 12, 10, 0.92);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 24px;
+      padding: 12px;
       cursor: zoom-out;
     }
     .lightbox.open { display: flex; }
     .lightbox img {
-      max-width: 96vw;
+      width: 95vw;
+      height: 92vh;
+      max-width: 95vw;
       max-height: 92vh;
+      object-fit: contain;
       border-radius: 12px;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
     }
