@@ -42,5 +42,6 @@
   "liF2": "1.0× ve 0.75× hızlarda çevrimdışı telaffuz (VITS) veya Google Cloud Chirp 3 HD sesleri",
   "liF3": "Bilgi kartları, testler, eşleştirme, dikte, dilbilgisi, sesli tekrar ve günlük aralıklı tekrar",
   "discoverApp": "Keşfet →",
-  "comingSoon": "⏳ Çok yakında (PC & Android)"
+  "comingSoon": "⏳ Çok yakında (PC & Android)",
+  "smartscreenNote": "Windows SmartScreen: \"Ek bilgi\" → \"Yine de çalıştır\" seçeneğine tıklayın."
 }

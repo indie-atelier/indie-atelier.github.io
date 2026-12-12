@@ -630,7 +630,7 @@
     <img id="lightboxImg" src="" alt="" />
   </div>
 
-  <script src="locales/index-i18n.js?v=20261212"></script>
+  <script src="locales/index-i18n.js?v=20261212b"></script>
   <script>
     const DOWNLOADS = {
       aji: {
@@ -665,8 +665,7 @@
 
     const visitorDesktopOs = detectDesktopOs();
 
-    const I18N = Object.assign({
-      en: {
+    const FALLBACK_EN = {
         "heroTitle5": "Focused tools crafted for your passions",
         "heroSub5": "Go, guitar, languages, singing, and theater rehearsal — free and ad-free.",
         "ajiTag": "Game of go · Play, Analysis & Tsumego",
@@ -703,8 +702,13 @@
         "contactBtn": "Email Indie Atelier",
         "debHint": "Install (Debian, Ubuntu, Mint):",
         "tarAlt": "Other distributions (.tar.gz · {size} MB)"
-      }
-    }, window.SITE_I18N_BUNDLE || {});
+    };
+    const I18N = { en: Object.assign({}, FALLBACK_EN) };
+    if (window.SITE_I18N_BUNDLE) {
+      Object.keys(window.SITE_I18N_BUNDLE).forEach(code => {
+        I18N[code] = Object.assign({}, I18N[code] || {}, window.SITE_I18N_BUNDLE[code]);
+      });
+    }
 
     const EXTRA_FR = {
       "heroTitle5": "Des outils pensés pour vos passions",

@@ -42,5 +42,6 @@
   "liF2": "Offline pronunciation (VITS) or Google Cloud Chirp 3 HD voices at 1.0× and 0.75×",
   "liF3": "Flashcards, quizzes, pairs, dictation, grammar, audio repeat, and daily spaced review",
   "discoverApp": "Learn more →",
-  "comingSoon": "⏳ Coming soon (PC & Android)"
+  "comingSoon": "⏳ Coming soon (PC & Android)",
+  "smartscreenNote": "Windows SmartScreen: click \"More info\" → \"Run anyway\"."
 }

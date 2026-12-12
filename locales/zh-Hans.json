@@ -42,5 +42,6 @@
   "liF2": "离线发音（VITS）或 Google Cloud Chirp 3 HD 语音，支持 1.0× 与 0.75× 语速",
   "liF3": "记忆卡片、测验、配对、听写、语法、循环跟读与每日间隔复习",
   "discoverApp": "了解更多 →",
-  "comingSoon": "⏳ 即将推出 (PC & Android)"
+  "comingSoon": "⏳ 即将推出 (PC & Android)",
+  "smartscreenNote": "Windows SmartScreen：请点击“更多信息”→“仍要运行”。"
 }
