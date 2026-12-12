@@ -1,12 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>Easy Strings pour Windows · Indie Atelier</title>
-  <meta name="description" content="Easy Strings — Séparation audio, manche dynamique, portée rythmique & tablature 6 cordes synchronisées, explorateur d'accords, paroles, micro calibré, prise audio et export Looper Lag HyVibe 2." />
-  <link rel="icon" type="image/svg+xml" href="assets/indie-atelier-icon.svg" />
+  <title>Linguae · Indie Atelier</title>
+  <meta name="description" content="Linguae — Apprenez une langue étrangère à partir de vos manuels (PDF ou photos), avec lexique intégré, prononciation hors-ligne ou Google Cloud Chirp 3 HD, quiz, dictée et répétition espacée." />
+  <link rel="icon" type="image/png" href="assets/icons/linguae.png" />
   <style>
     :root {
       --bg: #F7F3EB;
@@ -89,14 +88,26 @@
 
     .hero {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.05fr 0.95fr;
       gap: 28px;
       align-items: center;
+    }
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .hero-brand img {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
     }
     .badge {
       display: inline-block;
       background: var(--elevated);
-      color: var(--terracotta);
+      color: var(--teal);
       font-size: 12px;
       font-weight: 700;
       padding: 5px 12px;
@@ -108,7 +119,6 @@
       font-size: 36px;
       line-height: 1.15;
       letter-spacing: -0.02em;
-      margin-bottom: 14px;
     }
     .lead {
       font-size: 16px;
@@ -121,51 +131,58 @@
       gap: 14px;
       flex-wrap: wrap;
     }
-    .btn-download {
+    .btn-soon {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      background: var(--terracotta);
-      color: #FFFFFF;
-      text-decoration: none;
+      gap: 8px;
+      background: var(--elevated);
+      color: var(--text);
       font-weight: 700;
-      font-size: 15px;
-      padding: 13px 24px;
+      font-size: 14.5px;
+      padding: 13px 22px;
       border-radius: 12px;
-      transition: transform 0.12s, background 0.15s;
+      border: 1px dashed var(--terracotta);
     }
-    .btn-download:hover { background: #a13f20; transform: translateY(-1px); }
-    .meta-note { font-size: 12.5px; color: var(--muted); }
+    .meta-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
 
-    .screenshot-frame {
+    .screenshots-duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+    .phone-shot {
       position: relative;
-      border-radius: 14px;
+      border-radius: 20px;
       overflow: hidden;
-      border: 1px solid var(--border);
-      box-shadow: 0 12px 32px rgba(30, 25, 20, 0.12);
-      background: #151210;
+      border: 2px solid var(--border);
+      box-shadow: 0 12px 28px rgba(30, 25, 20, 0.12);
+      background: #1C1915;
+      padding: 6px;
       cursor: zoom-in;
       transition: transform 0.15s ease;
     }
-    .screenshot-frame:hover { transform: scale(1.01); }
-    .screenshot-frame img {
+    .phone-shot:hover { transform: translateY(-2px); }
+    .phone-shot img {
       width: 100%;
       height: auto;
       display: block;
+      border-radius: 14px;
     }
     .zoom-hint {
       position: absolute;
-      right: 10px;
-      bottom: 10px;
+      right: 12px;
+      bottom: 12px;
       background: rgba(21, 18, 16, 0.82);
       color: #f5ede0;
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 600;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 99px;
       border: 1px solid rgba(255, 255, 255, 0.18);
       pointer-events: none;
     }
+
     .lightbox {
       position: fixed;
       inset: 0;
@@ -179,12 +196,10 @@
     }
     .lightbox.open { display: flex; }
     .lightbox img {
-      width: 95vw;
-      height: 92vh;
       max-width: 95vw;
       max-height: 92vh;
       object-fit: contain;
-      border-radius: 12px;
+      border-radius: 14px;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
     }
 
@@ -238,24 +253,30 @@
   <main class="container">
     <section class="card hero" id="telecharger">
       <div>
-        <span class="badge">Windows PC • 100 % Hors-ligne</span>
-        <h1>Easy Strings</h1>
+        <span class="badge">Windows · Linux · Android • Gratuit &amp; Sans pub</span>
+        <div class="hero-brand">
+          <img src="assets/icons/linguae.png" alt="Linguae" />
+          <h1>Linguae</h1>
+        </div>
         <p class="lead">
-          Importez n'importe quel morceau (MP3, WAV, FLAC), isolez la guitare, la voix, la basse, la batterie et le piano,
-          et travaillez avec un manche dynamique, une portée rythmique + tablature 6 cordes synchronisées, les paroles et un retour micro calibré.
+          Importez vos manuels de langue (PDF ou photos de pages), constituez le lexique du livre,
+          écoutez chaque mot et chaque phrase avec une voix naturelle, et révisez grâce aux fiches, quiz, paires, dictée et grammaire.
         </p>
         <div class="cta-row">
-          <a class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-v1.0.0/EasyStrings-Setup.exe">
-            ⬇ Télécharger pour Windows (.exe)
-          </a>
-          <span class="meta-note">Version 1.0.0 • Installateur autonome Windows 10/11</span>
+          <span class="btn-soon">⏳ Bientôt disponible (PC &amp; Android)</span>
         </div>
-        <p class="smartscreen-note" style="font-size:12px; color:var(--muted); margin:10px 0 0;">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
+        <p class="meta-note">Gratuit et sans publicité • Bientôt sur Windows / Linux et en test fermé Google Play.</p>
       </div>
 
-      <div class="screenshot-frame" id="screenshotTrigger" title="Cliquer pour agrandir">
-        <img src="assets/easystrings-screenshot.jpg" alt="Capture d'écran d'Easy Strings" />
-        <span class="zoom-hint">🔍 Cliquer pour agrandir</span>
+      <div class="screenshots-duo">
+        <div class="phone-shot" data-shot="assets/screenshots/linguae_phrases_light.jpg" title="Cliquer pour agrandir">
+          <img src="assets/screenshots/linguae_phrases_light.jpg" alt="Linguae — Phrases de leçon (thème clair)" />
+          <span class="zoom-hint">🔍 Clair</span>
+        </div>
+        <div class="phone-shot" data-shot="assets/screenshots/linguae_grammar_dark.jpg" title="Cliquer pour agrandir">
+          <img src="assets/screenshots/linguae_grammar_dark.jpg" alt="Linguae — Exercices de grammaire (thème sombre)" />
+          <span class="zoom-hint">🔍 Sombre</span>
+        </div>
       </div>
     </section>
 
@@ -263,52 +284,57 @@
       <h2>Fonctionnalités principales</h2>
       <div class="features-grid">
         <div class="feature-box">
-          <div class="feature-icon">🎛️</div>
-          <h3>Séparation &amp; Mixage 5 pistes</h3>
-          <p>Import local MP3, WAV et FLAC 100 % hors-ligne. Séparation en Voix, Guitare, Basse, Batterie et Piano avec volume, Solo et Mute (coupez la guitare pour jouer avec le groupe).</p>
+          <div class="feature-icon">📸</div>
+          <h3>Import PDF, Photos &amp; Lexique</h3>
+          <p>Importez un manuel complet (PDF) ou photographiez les pages d'une leçon. Le lexique du livre peut être enrichi en plusieurs sessions, avec OCR local ou Gemini Vision (qui ignore les notes manuscrites).</p>
         </div>
         <div class="feature-box">
-          <div class="feature-icon">🎼</div>
-          <h3>Portée rythmique, TAB &amp; Paroles</h3>
-          <p>Figures rythmiques (blanches, noires, croches, doubles-croches, triolets), notes étouffées (×), tablature 6 cordes synchronisée, navigation directe au clic sur note/mesure, raccourcis clavier et paroles (.lrc).</p>
+          <div class="feature-icon">🔊</div>
+          <h3>Voix hors-ligne &amp; Chirp 3 HD</h3>
+          <p>Écoutez mots, phrases et dialogues en vitesse normale (1.0×) ou lente (0.75×) avec une voix locale hors-ligne (VITS) ou les voix studio Google Cloud Chirp 3 HD (homme et femme).</p>
         </div>
         <div class="feature-box">
-          <div class="feature-icon">🎸</div>
-          <h3>Manche, Grille &amp; Explorateur d'accords</h3>
-          <p>Grille d'accords complète, écoute au clic gauche, doigtés alternatifs au clic droit et Explorateur d'accords (sus2, sus4, add9, 7, maj7, 9, dim…) adaptés au capodastre et à l'accordage.</p>
-        </div>
-        <div class="feature-box">
-          <div class="feature-icon">⏱️</div>
-          <h3>Entraînement &amp; Métronome</h3>
-          <p>Boucle A-B, vitesse 50 % à 125 % sans altérer le pitch, transposition, capodastre, accordages alternatifs (Drop D, DADGAD…) et métronome réglable (÷2, ×2, 4/4, 3/4, 6/8).</p>
-        </div>
-        <div class="feature-box">
-          <div class="feature-icon">🎤</div>
-          <h3>Micro calibré, Dictée &amp; Prises</h3>
-          <p>Calibrage micro anti-bruit, suivi Vert/Orange/Rouge avec aimantation de gamme, dictée vocale/sifflement et enregistrement de vos prises guitare WAV dans la Bibliothèque.</p>
+          <div class="feature-icon">🧠</div>
+          <h3>Cartes, Quiz, Paires &amp; Dictée</h3>
+          <p>Cartes mémoire, QCM (Mot → Sens, Sens → Mot, Audio → Mot), association de paires, texte à trous et dictée interactive avec comparaison caractère par caractère.</p>
         </div>
         <div class="feature-box">
           <div class="feature-icon">🔁</div>
-          <h3>Thèmes, HyVibe 2 &amp; GPU CUDA</h3>
-          <p>Thèmes Sombre et Clair (Lin / Sable), guide rapide intégré, export Looper WAV 16-bit / 44.1 kHz pour Lag HyVibe 2, et accélération GPU NVIDIA CUDA installable depuis les Options.</p>
+          <h3>Écoute répétée &amp; Dernières pages</h3>
+          <p>Lancez l'écoute répétée mains libres pour mémoriser le vocabulaire et les phrases, et révisez soit toute la leçon, soit uniquement les dernières pages importées.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">📐</div>
+          <h3>Grammaire &amp; Suivi quotidien</h3>
+          <p>Extraction des points de grammaire avec exemples cliquables, exercices ciblés sur vos points faibles et révisions quotidiennes adaptatives (répétition espacée).</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">🎨</div>
+          <h3>Thèmes Clair/Sombre &amp; Export</h3>
+          <p>Thèmes Clair (Lin) et Sombre (Aji), guide complet et infobulles d'aide intégrés, interface FR/EN et export de vos manuels et fiches (JSON / CSV).</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    Easy Strings • Un outil créé par <strong>Indie Atelier</strong>
+    Linguae • Un outil créé par <a href="index.html" style="color:inherit;"><strong>Indie Atelier</strong></a>
   </footer>
 
   <div class="lightbox" id="lightboxModal">
-    <img src="assets/easystrings-screenshot.jpg" alt="Capture d'écran d'Easy Strings (grand format)" />
+    <img id="lightboxImg" src="" alt="Capture d'écran de Linguae" />
   </div>
 
   <script>
-    const trigger = document.getElementById("screenshotTrigger");
     const lightbox = document.getElementById("lightboxModal");
-    if (trigger && lightbox) {
-      trigger.addEventListener("click", () => lightbox.classList.add("open"));
+    const lightboxImg = document.getElementById("lightboxImg");
+    document.querySelectorAll(".phone-shot").forEach((el) => {
+      el.addEventListener("click", () => {
+        lightboxImg.src = el.getAttribute("data-shot");
+        lightbox.classList.add("open");
+      });
+    });
+    if (lightbox) {
       lightbox.addEventListener("click", () => lightbox.classList.remove("open"));
       window.addEventListener("keydown", (e) => {
         if (e.key === "Escape") lightbox.classList.remove("open");
@@ -317,4 +343,3 @@
   </script>
 </body>
 </html>
-
