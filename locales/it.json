@@ -30,5 +30,17 @@
   "mailSubApp": "Test chiuso Android - {app}",
   "mailBodyApp": "Ciao,\n\nVorrei provare {app} su Android.\nL'indirizzo email associato al mio account Google Play Store è: ",
   "mailSubGen": "Accesso tester Android - Indie Atelier",
-  "mailBodyGen": "Ciao,\n\nVorrei provare le tue app Android.\nL'indirizzo email associato al mio account Google Play Store è: "
+  "mailBodyGen": "Ciao,\n\nVorrei provare le tue app Android.\nL'indirizzo email associato al mio account Google Play Store è: ",
+  "heroTitle5": "Strumenti pensati per le tue passioni",
+  "heroSub5": "Go, canto, prove teatrali, chitarra e lingue — gratuiti e senza pubblicità.",
+  "esTag": "Chitarra · Separazione 5 tracce, Manico e Tablatura",
+  "esF1": "Isola chitarra, voce, basso, batteria e pianoforte offline da file MP3, WAV o FLAC",
+  "esF2": "Manico dinamico, notazione ritmica e tablatura a 6 corde sincronizzate + esplora accordi",
+  "esF3": "Loop A-B, velocità 50–125% senza alterare l'intonazione, microfono calibrato ed export Looper HyVibe 2",
+  "liTag": "Lingue straniere · Manuali, Voci e Quiz",
+  "liF1": "Importa manuali (PDF o foto) e glossari del libro con OCR locale o Gemini Vision",
+  "liF2": "Pronuncia offline (VITS) o voci studio Google Cloud Chirp 3 HD a velocità 1.0× e 0.75×",
+  "liF3": "Flashcard, quiz, coppie, dettato, grammatica, ascolto ripetuto e ripasso quotidiano",
+  "discoverApp": "Scopri →",
+  "comingSoon": "⏳ Prossimamente (PC e Android)"
 }

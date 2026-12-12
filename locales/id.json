@@ -30,5 +30,17 @@
   "mailSubApp": "Uji Tertutup Android - {app}",
   "mailBodyApp": "Halo,\n\nSaya ingin menguji {app} di Android.\nAlamat email yang tertaut ke akun Google Play Store saya adalah: ",
   "mailSubGen": "Akses Penguji Android - Indie Atelier",
-  "mailBodyGen": "Halo,\n\nSaya ingin menguji aplikasi Android Anda.\nAlamat email yang tertaut ke akun Google Play Store saya adalah: "
+  "mailBodyGen": "Halo,\n\nSaya ingin menguji aplikasi Android Anda.\nAlamat email yang tertaut ke akun Google Play Store saya adalah: ",
+  "heroTitle5": "Alat terfokus yang dirancang untuk minat Anda",
+  "heroSub5": "Go, menyanyi, latihan teater, gitar, dan bahasa — gratis dan tanpa iklan.",
+  "esTag": "Gitar · Pemisahan 5 Trek, Fretboard & Tablature",
+  "esF1": "Pisahkan gitar, vokal, bas, drum, dan piano secara offline dari MP3, WAV, atau FLAC",
+  "esF2": "Fretboard dinamis, notasi ritme & tablature 6 senar tersinkron + penjelajah akor",
+  "esF3": "Loop A-B, kecepatan 50–125% tanpa mengubah nada, mikrofon terkalibrasi, dan ekspor Looper HyVibe 2",
+  "liTag": "Bahasa Asing · Buku Teks, Suara & Kuis",
+  "liF1": "Impor buku teks (PDF atau foto) dan glosarium buku dengan OCR lokal atau Gemini Vision",
+  "liF2": "Pengucapan offline (VITS) atau suara studio Google Cloud Chirp 3 HD pada kecepatan 1.0× dan 0.75×",
+  "liF3": "Kartu hafalan, kuis, pasangan, dikte, tata bahasa, pengulangan audio, dan ulasan harian",
+  "discoverApp": "Pelajari lebih lanjut →",
+  "comingSoon": "⏳ Segera hadir (PC & Android)"
 }

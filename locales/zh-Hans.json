@@ -30,5 +30,17 @@
   "mailSubApp": "Android 封闭测试 - {app}",
   "mailBodyApp": "您好，\n\n我希望在 Android 上测试 {app}。\n我关联 Google Play Store 账号的邮箱地址是：",
   "mailSubGen": "Android 测试资格申请 - Indie Atelier",
-  "mailBodyGen": "您好，\n\n我希望测试你们的 Android 应用。\n我关联 Google Play Store 账号的邮箱地址是："
+  "mailBodyGen": "您好，\n\n我希望测试你们的 Android 应用。\n我关联 Google Play Store 账号的邮箱地址是：",
+  "heroTitle5": "专为您的热爱打造的专注工具",
+  "heroSub5": "围棋、唱歌、戏剧排练、吉他与外语学习 — 免费无广告。",
+  "esTag": "吉他 · 五轨分离、动态指板与六线谱",
+  "esF1": "离线从 MP3、WAV 或 FLAC 中分离吉他、人声、贝斯、鼓和钢琴",
+  "esF2": "动态指板、同步节奏记谱与六线谱 + 和弦浏览器",
+  "esF3": "A-B 循环、不变调 50–125% 变速、麦克风校准及 HyVibe 2 循环器导出",
+  "liTag": "外语学习 · 教材、语音与测验",
+  "liF1": "使用本地 OCR 或 Gemini Vision 导入教材（PDF 或照片）及词汇表",
+  "liF2": "离线发音（VITS）或 Google Cloud Chirp 3 HD 语音，支持 1.0× 与 0.75× 语速",
+  "liF3": "记忆卡片、测验、配对、听写、语法、循环跟读与每日间隔复习",
+  "discoverApp": "了解更多 →",
+  "comingSoon": "⏳ 即将推出 (PC & Android)"
 }

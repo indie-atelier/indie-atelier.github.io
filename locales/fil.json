@@ -30,5 +30,17 @@
   "mailSubApp": "Android Closed Test - {app}",
   "mailBodyApp": "Kumusta,\n\nNais kong subukan ang {app} sa Android.\nAng email address na naka-link sa aking Google Play Store account ay: ",
   "mailSubGen": "Access bilang Tester sa Android - Indie Atelier",
-  "mailBodyGen": "Kumusta,\n\nNais kong subukan ang inyong mga Android app.\nAng email address na naka-link sa aking Google Play Store account ay: "
+  "mailBodyGen": "Kumusta,\n\nNais kong subukan ang inyong mga Android app.\nAng email address na naka-link sa aking Google Play Store account ay: ",
+  "heroTitle5": "Mga nakatutok na tool na ginawa para sa iyong mga hilig",
+  "heroSub5": "Go, pagkanta, pag-eensayo sa teatro, gitara, at mga wika — libre at walang ads.",
+  "esTag": "Gitara · 5-Track Separation, Fretboard at Tablature",
+  "esF1": "Ihiwalay ang gitara, boses, bass, drums, at piano offline mula sa MP3, WAV, o FLAC",
+  "esF2": "Dynamic na fretboard, naka-sync na rhythm notation at 6-string tab + chord explorer",
+  "esF3": "A-B loop, 50–125% bilis nang hindi nagbabago ang pitch, calibrated mic, at HyVibe 2 looper export",
+  "liTag": "Mga Banyagang Wika · Teksbuk, Boses at Pagsusulit",
+  "liF1": "Mag-import ng mga teksbuk (PDF o larawan) at glosaryo gamit ang lokal na OCR o Gemini Vision",
+  "liF2": "Offline na pagbigkas (VITS) o mga boses ng Google Cloud Chirp 3 HD sa 1.0× at 0.75× na bilis",
+  "liF3": "Flashcards, pagsusulit, pagpapares, diktasyon, gramatika, audio repeat, at araw-araw na pagrepaso",
+  "discoverApp": "Alamin pa →",
+  "comingSoon": "⏳ Malapit na (PC at Android)"
 }

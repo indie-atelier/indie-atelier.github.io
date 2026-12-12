@@ -30,5 +30,17 @@
   "mailSubApp": "Android クローズドテスト - {app}",
   "mailBodyApp": "こんにちは。\n\nAndroidで{app}をテストしたいです。\n私のGoogle Play Storeアカウントに紐づくメールアドレスは次の通りです：",
   "mailSubGen": "Androidテスターアクセス - Indie Atelier",
-  "mailBodyGen": "こんにちは。\n\nAndroidアプリをテストしたいです。\n私のGoogle Play Storeアカウントに紐づくメールアドレスは次の通りです："
+  "mailBodyGen": "こんにちは。\n\nAndroidアプリをテストしたいです。\n私のGoogle Play Storeアカウントに紐づくメールアドレスは次の通りです：",
+  "heroTitle5": "あなたの情熱のために作られた専用ツール",
+  "heroSub5": "囲碁、カラオケ、演劇の稽古、ギター、語学 — 完全無料・広告なし。",
+  "esTag": "ギター · 5トラック分離、指板 & TAB譜",
+  "esF1": "MP3・WAV・FLACからギター、ボーカル、ベース、ドラム、ピアノをオフラインで分離",
+  "esF2": "ダイナミック指板、同期リズム譜＆6弦TAB譜＋コードエクスプローラー",
+  "esF3": "A-Bループ、音程を変えない50–125%再生、マイク較正、HyVibe 2ルーパー書き出し",
+  "liTag": "外国語 · 教材、音声 & クイズ",
+  "liF1": "ローカルOCRやGemini Visionで教材（PDF・写真）と巻末語彙集を取り込み",
+  "liF2": "オフライン発音（VITS）またはGoogle Cloud Chirp 3 HD音声（1.0× / 0.75×）",
+  "liF3": "単語カード、クイズ、ペア合わせ、書き取り、文法、リピート再生、毎日の復習",
+  "discoverApp": "詳しく見る →",
+  "comingSoon": "⏳ 近日公開 (PC & Android)"
 }

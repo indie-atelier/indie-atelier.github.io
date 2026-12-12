@@ -30,5 +30,17 @@
   "mailSubApp": "Android Gesloten Test - {app}",
   "mailBodyApp": "Hallo,\n\nIk wil graag {app} testen op Android.\nHet e-mailadres dat gekoppeld is aan mijn Google Play Store-account is: ",
   "mailSubGen": "Android testertoegang - Indie Atelier",
-  "mailBodyGen": "Hallo,\n\nIk wil graag je Android-apps testen.\nHet e-mailadres dat gekoppeld is aan mijn Google Play Store-account is: "
+  "mailBodyGen": "Hallo,\n\nIk wil graag je Android-apps testen.\nHet e-mailadres dat gekoppeld is aan mijn Google Play Store-account is: ",
+  "heroTitle5": "Doelgerichte tools voor jouw passies",
+  "heroSub5": "Go, zang, theaterrepetities, gitaar en talen — gratis en zonder advertenties.",
+  "esTag": "Gitaar · 5-Sporenscheiding, Hals & Tablatuur",
+  "esF1": "Isoleer gitaar, zang, bas, drums en piano offline uit MP3, WAV of FLAC",
+  "esF2": "Dynamische gitaarhals, gesynchroniseerde ritmenotatie & 6-snarige tab + akkoordenverkenner",
+  "esF3": "A-B-loop, 50–125% snelheid zonder toonhoogteverschuiving, gekalibreerde microfoon & HyVibe 2 looper-export",
+  "liTag": "Vreemde talen · Studieboeken, Stemmen & Quizzen",
+  "liF1": "Importeer studieboeken (PDF of foto's) en woordenlijsten met lokale OCR of Gemini Vision",
+  "liF2": "Offline uitspraak (VITS) of Google Cloud Chirp 3 HD-stemmen op 1.0× en 0.75× snelheid",
+  "liF3": "Flitskaarten, quizzen, paren, dictee, grammatica, audio-herhaling en dagelijkse herhaling",
+  "discoverApp": "Meer informatie →",
+  "comingSoon": "⏳ Binnenkort beschikbaar (PC & Android)"
 }

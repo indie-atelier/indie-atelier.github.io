@@ -30,5 +30,17 @@
   "mailSubApp": "Android Closed Test - {app}",
   "mailBodyApp": "Hello,\n\nI would like to test {app} on Android.\nThe email address linked to my Google Play Store account is: ",
   "mailSubGen": "Android Tester Access - Indie Atelier",
-  "mailBodyGen": "Hello,\n\nI would like to test your Android apps.\nThe email address linked to my Google Play Store account is: "
+  "mailBodyGen": "Hello,\n\nI would like to test your Android apps.\nThe email address linked to my Google Play Store account is: ",
+  "heroTitle5": "Focused tools crafted for your passions",
+  "heroSub5": "Go, singing, theater rehearsal, guitar, and languages — free and ad-free.",
+  "esTag": "Guitar · 5-Stem Separation, Fretboard & Tab",
+  "esF1": "Isolate guitar, vocals, bass, drums, and piano offline from MP3, WAV, or FLAC",
+  "esF2": "Dynamic fretboard, synchronized rhythm notation & 6-string tab + chord explorer",
+  "esF3": "A-B loop, 50–125% speed without pitch shift, calibrated mic, and HyVibe 2 looper export",
+  "liTag": "Foreign Languages · Textbooks, Voices & Quizzes",
+  "liF1": "Import textbooks (PDF or photos) and book glossaries with local OCR or Gemini Vision",
+  "liF2": "Offline pronunciation (VITS) or Google Cloud Chirp 3 HD voices at 1.0× and 0.75×",
+  "liF3": "Flashcards, quizzes, pairs, dictation, grammar, audio repeat, and daily spaced review",
+  "discoverApp": "Learn more →",
+  "comingSoon": "⏳ Coming soon (PC & Android)"
 }

@@ -30,5 +30,17 @@
   "mailSubApp": "Android 비공개 테스트 - {app}",
   "mailBodyApp": "안녕하세요,\n\n{app} Android 앱 내부 테스트를 신청합니다.\n제 Google Play 스토어 계정 이메일 주소는 다음과 같습니다: ",
   "mailSubGen": "Android 내부 테스트 요청 - Indie Atelier",
-  "mailBodyGen": "안녕하세요,\n\nIndie Atelier Android 앱 내부 테스트를 신청합니다.\n제 Google Play 스토어 계정 이메일 주소는 다음과 같습니다: "
+  "mailBodyGen": "안녕하세요,\n\nIndie Atelier Android 앱 내부 테스트를 신청합니다.\n제 Google Play 스토어 계정 이메일 주소는 다음과 같습니다: ",
+  "heroTitle5": "당신의 열정을 위해 만든 전문 도구",
+  "heroSub5": "바둑, 노래, 연극 연습, 기타, 외국어 — 광고 없는 무료 앱.",
+  "esTag": "기타 · 5트랙 분리, 프렛보드 & 타브 악보",
+  "esF1": "MP3, WAV, FLAC에서 기타, 보컬, 베이스, 드럼, 피아노를 오프라인으로 분리",
+  "esF2": "실시간 프렛보드, 동기화된 리듬 악보 & 6현 타브 + 코드 탐색기",
+  "esF3": "A-B 구간 반복, 음정 유지 50–125% 속도 조절, 마이크 보정 및 HyVibe 2 루퍼 내보내기",
+  "liTag": "외국어 · 교재, 음성 발음 & 퀴즈",
+  "liF1": "로컬 OCR 또는 Gemini Vision으로 교재(PDF/사진)와 단어장을 바로 가져오기",
+  "liF2": "오프라인 발음(VITS) 또는 Google Cloud Chirp 3 HD 음성 (1.0× / 0.75× 속도)",
+  "liF3": "플래시카드, 퀴즈, 짝 맞추기, 받아쓰기, 문법, 반복 듣기 및 일일 간격 반복 학습",
+  "discoverApp": "자세히 보기 →",
+  "comingSoon": "⏳ 출시 예정 (PC & Android)"
 }

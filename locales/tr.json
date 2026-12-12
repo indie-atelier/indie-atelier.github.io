@@ -30,5 +30,17 @@
   "mailSubApp": "Android Kapalı Test - {app}",
   "mailBodyApp": "Merhaba,\n\n{app} uygulamasını Android'de test etmek istiyorum.\nGoogle Play Store hesabıma bağlı e-posta adresi: ",
   "mailSubGen": "Android Test Erişimi - Indie Atelier",
-  "mailBodyGen": "Merhaba,\n\nAndroid uygulamalarınızı test etmek istiyorum.\nGoogle Play Store hesabıma bağlı e-posta adresi: "
+  "mailBodyGen": "Merhaba,\n\nAndroid uygulamalarınızı test etmek istiyorum.\nGoogle Play Store hesabıma bağlı e-posta adresi: ",
+  "heroTitle5": "Tutkularınız için tasarlanmış odaklı araçlar",
+  "heroSub5": "Go, şan, tiyatro provası, gitar ve yabancı diller — ücretsiz ve reklamsız.",
+  "esTag": "Gitar · 5 Kanal Ayrıştırma, Klavye ve Tab",
+  "esF1": "MP3, WAV veya FLAC dosyalarından gitar, vokal, bas, davul ve piyanoyu çevrimdışı ayırın",
+  "esF2": "Dinamik gitar klavyesi, senkronize ritim notasyonu ve 6 telli tab + akor gezgini",
+  "esF3": "A-B döngüsü, perdeyi bozmadan %50–125 hız, kalibreli mikrofon ve HyVibe 2 looper dışa aktarımı",
+  "liTag": "Yabancı Diller · Ders Kitapları, Sesler ve Testler",
+  "liF1": "Ders kitaplarını (PDF veya fotoğraf) ve sözlükleri yerel OCR veya Gemini Vision ile içe aktarın",
+  "liF2": "1.0× ve 0.75× hızlarda çevrimdışı telaffuz (VITS) veya Google Cloud Chirp 3 HD sesleri",
+  "liF3": "Bilgi kartları, testler, eşleştirme, dikte, dilbilgisi, sesli tekrar ve günlük aralıklı tekrar",
+  "discoverApp": "Keşfet →",
+  "comingSoon": "⏳ Çok yakında (PC & Android)"
 }

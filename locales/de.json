@@ -30,5 +30,17 @@
   "mailSubApp": "Geschlossener Android-Test - {app}",
   "mailBodyApp": "Hallo,\n\nich möchte {app} gerne auf Android testen.\nDie mit meinem Google Play Store-Konto verknüpfte E-Mail-Adresse lautet: ",
   "mailSubGen": "Android-Testerzugang - Indie Atelier",
-  "mailBodyGen": "Hallo,\n\nich möchte Ihre Android-Apps gerne testen.\nDie mit meinem Google Play Store-Konto verknüpfte E-Mail-Adresse lautet: "
+  "mailBodyGen": "Hallo,\n\nich möchte Ihre Android-Apps gerne testen.\nDie mit meinem Google Play Store-Konto verknüpfte E-Mail-Adresse lautet: ",
+  "heroTitle5": "Spezialisierte Tools für Ihre Leidenschaften",
+  "heroSub5": "Go, Gesang, Theaterproben, Gitarre und Sprachen — kostenlos und werbefrei.",
+  "esTag": "Gitarre · 5-Spur-Trennung, Griffbrett & Tabulatur",
+  "esF1": "Isolieren Sie Gitarre, Gesang, Bass, Schlagzeug und Klavier offline aus MP3, WAV oder FLAC",
+  "esF2": "Dynamisches Griffbrett, synchronisierte Rhythmusnotation & 6-Saiten-Tabulatur + Akkord-Explorer",
+  "esF3": "A-B-Schleife, 50–125 % Tempo ohne Tonhöhenänderung, kalibriertes Mikrofon & HyVibe-2-Looper-Export",
+  "liTag": "Fremdsprachen · Lehrbücher, Stimmen & Quizze",
+  "liF1": "Importieren Sie Lehrbücher (PDF oder Fotos) und Glossare mit lokalem OCR oder Gemini Vision",
+  "liF2": "Offline-Aussprache (VITS) oder Google Cloud Chirp 3 HD Stimmen in 1.0× und 0.75× Tempo",
+  "liF3": "Lernkarten, Quizze, Paare, Diktat, Grammatik, Audio-Wiederholung und tägliche Wiederholung",
+  "discoverApp": "Mehr erfahren →",
+  "comingSoon": "⏳ Demnächst verfügbar (PC & Android)"
 }
