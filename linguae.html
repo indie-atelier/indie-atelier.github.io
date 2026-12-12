@@ -90,7 +90,7 @@
 
     .hero {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: 0.9fr 1.1fr;
       gap: 28px;
       align-items: center;
     }
@@ -147,10 +147,10 @@
     }
     .meta-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
 
-    .screenshots-duo {
+    .screenshots-trio {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
       align-items: center;
     }
     .phone-shot {
@@ -234,6 +234,7 @@
 
     @media (max-width: 860px) {
       .hero { grid-template-columns: 1fr; }
+      .screenshots-trio { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
       h1 { font-size: 28px; }
     }
   </style>
@@ -274,13 +275,17 @@
         <p class="meta-note" data-i18n="metaNote">Free and ad-free • Coming soon on Windows / Linux and Google Play closed testing.</p>
       </div>
 
-      <div class="screenshots-duo">
+      <div class="screenshots-trio">
         <div class="phone-shot" data-shot="assets/screenshots/linguae_phrases_light.jpg">
           <img src="assets/screenshots/linguae_phrases_light.jpg" alt="Linguae — Phrases (Light)" />
           <span class="zoom-hint" data-i18n="zoomLight">🔍 Light</span>
         </div>
-        <div class="phone-shot" data-shot="assets/screenshots/linguae_grammar_dark.jpg">
-          <img src="assets/screenshots/linguae_grammar_dark.jpg" alt="Linguae — Grammar (Dark)" />
+        <div class="phone-shot" data-shot="assets/screenshots/linguae_sentence_light.jpg">
+          <img src="assets/screenshots/linguae_sentence_light.jpg" alt="Linguae — Sentence Builder (Light)" />
+          <span class="zoom-hint" data-i18n="zoomLight">🔍 Light</span>
+        </div>
+        <div class="phone-shot" data-shot="assets/screenshots/linguae_quiz_dark.jpg">
+          <img src="assets/screenshots/linguae_quiz_dark.jpg" alt="Linguae — Quiz (Dark)" />
           <span class="zoom-hint" data-i18n="zoomDark">🔍 Dark</span>
         </div>
       </div>
