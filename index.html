@@ -390,7 +390,7 @@
       </a>
       <nav>
         <a href="aji.html">Aji</a>
-        <a href="#easystrings">Easy Strings</a>
+        <a href="easystrings.html">Easy Strings</a>
         <a href="linguae.html">Linguae</a>
         <a href="singnote.html">SingNote</a>
         <a href="tiradia.html">Tiradia</a>
@@ -475,8 +475,14 @@
           <li data-i18n="esF3">Boucle A-B, vitesse 50–125 % sans changer le pitch, micro calibré et export Looper HyVibe 2</li>
         </ul>
         <div class="actions">
-          <span class="btn btn-soon" data-i18n="comingSoon">⏳ Bientôt disponible (PC &amp; Android)</span>
+          <a id="dl-easystrings" class="btn btn-terracotta" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-v1.0.0/EasyStrings-Setup.exe" data-i18n="esDl">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Télécharger Windows (.exe · v1.0.0)</span>
+          </a>
+          <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
+          <a class="btn btn-outline" href="easystrings.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
+        <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:11.5px; color:var(--muted);">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
       </article>
 
       <!-- LINGUAE -->
@@ -688,6 +694,7 @@
         "discoverApp": "Learn more →",
         "comingSoon": "⏳ Coming soon (PC & Android)",
         "comingSoonPc": "⏳ Coming soon (Windows PC)",
+        "androidSoon": "⏳ Android · Coming soon",
         "dlPrimary": "Download {os} ({ext} · {size} MB)",
         "dlAlt": "Also available for {os} ({ext} · {size} MB)",
         "androidAsk": "Android · Request tester access",
@@ -720,7 +727,8 @@
       "liF3": "Fiches, quiz, paires, dictée, grammaire, écoute répétée et suivi quotidien (répétition espacée)",
       "discoverApp": "Découvrir →",
       "comingSoon": "⏳ Bientôt disponible (PC & Android)",
-      "comingSoonPc": "⏳ Bientôt disponible (Windows PC)"
+      "comingSoonPc": "⏳ Bientôt disponible (Windows PC)",
+      "androidSoon": "⏳ Android · Bientôt disponible"
     };
     if (I18N.fr) Object.assign(I18N.fr, EXTRA_FR);
 
