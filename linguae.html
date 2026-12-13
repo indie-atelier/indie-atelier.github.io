@@ -154,6 +154,46 @@
       border: 1px solid var(--border);
     }
     .btn-download.secondary:hover { border-color: var(--teal); color: var(--teal); opacity: 1; }
+    .btn-soon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--elevated);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 1px dashed var(--terracotta);
+    }
+    .other-formats {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .other-formats a {
+      color: var(--teal);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .step-note {
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+    .step-note strong { color: var(--text); }
+    .step-note code {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 5px;
+      font-size: 11.5px;
+    }
     .meta-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
 
     .screenshots-trio {
@@ -278,13 +318,17 @@
           Import your language textbooks (PDF or page photos), build your book glossary,
           listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, and grammar exercises.
         </p>
-        <div class="cta-row">
-          <a class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe" data-i18n="btnWin">⬇ Download for Windows (.exe)</a>
-          <a class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb" data-i18n="btnLinuxDeb">⬇ Linux (.deb)</a>
-          <a class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz" data-i18n="btnLinuxTar">⬇ Linux (.tar.gz)</a>
+        <div class="cta-row" id="primaryCta">
+          <a id="btn-win" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe" data-i18n="btnWin">⬇ Download for Windows (.exe · 202 MB)</a>
+          <a id="btn-linux-deb" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb" data-i18n="btnLinuxDeb" style="display:none;">⬇ Download for Linux (.deb · 192 MB)</a>
+          <a id="btn-linux-tar" class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz" data-i18n="btnLinuxTar" style="display:none;">⬇ Linux (.tar.gz · 203 MB)</a>
+          <span id="btn-android-soon" class="btn-soon" data-i18n="btnAndroidSoon" style="display:none;">⏳ Android (Google Play closed testing) — Coming soon</span>
         </div>
-        <p class="meta-note" data-i18n="metaNote">Free and ad-free • Windows 10/11 &amp; Linux x64 available now • Android (Google Play closed testing) coming soon.</p>
-        <p class="meta-note" style="margin-top:4px;" data-i18n="smartscreenNote">Windows SmartScreen: click "More info" → "Run anyway".</p>
+        <p class="other-formats" id="otherFormats"></p>
+        <div class="step-note" data-i18n-html="stepNote">
+          <strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br />
+          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Linguae-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.
+        </div>
       </div>
 
       <div class="screenshots-trio">
@@ -356,11 +400,13 @@
         navFeatures: "Features",
         badge: "Windows · Linux · Android • Free & Ad-free",
         lead: "Import your language textbooks (PDF or page photos), build your book glossary, listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, and grammar exercises.",
-        btnWin: "⬇ Download for Windows (.exe)",
-        btnLinuxDeb: "⬇ Linux (.deb)",
-        btnLinuxTar: "⬇ Linux (.tar.gz)",
-        metaNote: "Free and ad-free • Windows 10/11 & Linux x64 available now • Android (Google Play closed testing) coming soon.",
-        smartscreenNote: "Windows SmartScreen: click \"More info\" → \"Run anyway\".",
+        btnWin: "⬇ Download for Windows (.exe · 202 MB)",
+        btnLinuxDeb: "⬇ Download for Linux (.deb · 192 MB)",
+        btnLinuxTar: "⬇ Linux (.tar.gz · 203 MB)",
+        btnAndroidSoon: "⏳ Android (Google Play closed testing) — Coming soon",
+        otherPrefix: "Other formats:",
+        androidSoonShort: "Android (soon)",
+        stepNote: "<strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Linguae-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.",
         zoomLight: "🔍 Light",
         zoomDark: "🔍 Dark",
         featuresTitle: "Key Features",
@@ -384,11 +430,13 @@
         navFeatures: "Fonctionnalités",
         badge: "Windows · Linux · Android • Gratuit & Sans pub",
         lead: "Importez vos manuels de langue (PDF ou photos de pages), constituez le lexique du livre, écoutez chaque mot et chaque phrase avec une voix naturelle, et révisez grâce aux fiches, quiz, paires, dictée et grammaire.",
-        btnWin: "⬇ Télécharger pour Windows (.exe)",
-        btnLinuxDeb: "⬇ Linux (.deb)",
-        btnLinuxTar: "⬇ Linux (.tar.gz)",
-        metaNote: "Gratuit et sans publicité • Disponible sur Windows 10/11 et Linux x64 • Android (test fermé Google Play) bientôt.",
-        smartscreenNote: "Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».",
+        btnWin: "⬇ Télécharger pour Windows (.exe · 202 Mo)",
+        btnLinuxDeb: "⬇ Télécharger pour Linux (.deb · 192 Mo)",
+        btnLinuxTar: "⬇ Linux (.tar.gz · 203 Mo)",
+        btnAndroidSoon: "⏳ Android (test fermé Google Play) — Bientôt",
+        otherPrefix: "Autres formats :",
+        androidSoonShort: "Android (bientôt)",
+        stepNote: "<strong>Windows :</strong> si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>.<br /><strong>Linux :</strong> installez le <code>.deb</code> avec <code>sudo apt install ./Linguae-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable.",
         zoomLight: "🔍 Clair",
         zoomDark: "🔍 Sombre",
         featuresTitle: "Fonctionnalités principales",
@@ -408,6 +456,39 @@
       }
     };
 
+    const _ua = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || navigator.platform || "").toLowerCase();
+    const _isAndroid = _ua.includes("android");
+    const _isLinux = !_isAndroid && _ua.includes("linux");
+    const _platform = _isAndroid ? "android" : _isLinux ? "linux" : "win";
+
+    const RELEASES = {
+      win: { label: "Windows (.exe · 202 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe" },
+      deb: { label: "Linux (.deb · 192 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb" },
+      tar: { label: "Linux (.tar.gz · 203 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz" }
+    };
+
+    function renderPlatformDownloads(dict) {
+      const btnWin = document.getElementById("btn-win");
+      const btnDeb = document.getElementById("btn-linux-deb");
+      const btnTar = document.getElementById("btn-linux-tar");
+      const btnAnd = document.getElementById("btn-android-soon");
+      if (btnWin) btnWin.style.display = _platform === "win" ? "inline-flex" : "none";
+      if (btnDeb) btnDeb.style.display = _platform === "linux" ? "inline-flex" : "none";
+      if (btnTar) btnTar.style.display = _platform === "linux" ? "inline-flex" : "none";
+      if (btnAnd) btnAnd.style.display = _platform === "android" ? "inline-flex" : "none";
+
+      const otherEl = document.getElementById("otherFormats");
+      if (!otherEl) return;
+      const links = [];
+      if (_platform !== "win") links.push(`<a href="${RELEASES.win.url}">${RELEASES.win.label}</a>`);
+      if (_platform !== "linux") {
+        links.push(`<a href="${RELEASES.deb.url}">${RELEASES.deb.label}</a>`);
+        links.push(`<a href="${RELEASES.tar.url}">${RELEASES.tar.label}</a>`);
+      }
+      if (_platform !== "android") links.push(`<span>${dict.androidSoonShort}</span>`);
+      otherEl.innerHTML = `${dict.otherPrefix} ${links.join(" · ")}`;
+    }
+
     function setLang(lang) {
       const code = lang && lang.toLowerCase().startsWith("fr") ? "fr" : "en";
       try { localStorage.setItem("indie_atelier_lang", code); } catch {}
@@ -420,6 +501,11 @@
         const key = el.getAttribute("data-i18n");
         if (dict[key] !== undefined) el.textContent = dict[key];
       });
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+      renderPlatformDownloads(dict);
     }
 
     (function initLang() {
