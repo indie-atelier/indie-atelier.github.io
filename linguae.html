@@ -130,21 +130,30 @@
     .cta-row {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
       flex-wrap: wrap;
     }
-    .btn-soon {
+    .btn-download {
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      background: var(--teal);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--teal);
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn-download:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-download.secondary {
       background: var(--elevated);
       color: var(--text);
-      font-weight: 700;
-      font-size: 14.5px;
-      padding: 13px 22px;
-      border-radius: 12px;
-      border: 1px dashed var(--terracotta);
+      border: 1px solid var(--border);
     }
+    .btn-download.secondary:hover { border-color: var(--teal); color: var(--teal); opacity: 1; }
     .meta-note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
 
     .screenshots-trio {
@@ -270,9 +279,12 @@
           listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, and grammar exercises.
         </p>
         <div class="cta-row">
-          <span class="btn-soon" data-i18n="comingSoon">⏳ Coming soon (PC &amp; Android)</span>
+          <a class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe" data-i18n="btnWin">⬇ Download for Windows (.exe)</a>
+          <a class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb" data-i18n="btnLinuxDeb">⬇ Linux (.deb)</a>
+          <a class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz" data-i18n="btnLinuxTar">⬇ Linux (.tar.gz)</a>
         </div>
-        <p class="meta-note" data-i18n="metaNote">Free and ad-free • Coming soon on Windows / Linux and Google Play closed testing.</p>
+        <p class="meta-note" data-i18n="metaNote">Free and ad-free • Windows 10/11 &amp; Linux x64 available now • Android (Google Play closed testing) coming soon.</p>
+        <p class="meta-note" style="margin-top:4px;" data-i18n="smartscreenNote">Windows SmartScreen: click "More info" → "Run anyway".</p>
       </div>
 
       <div class="screenshots-trio">
@@ -344,8 +356,11 @@
         navFeatures: "Features",
         badge: "Windows · Linux · Android • Free & Ad-free",
         lead: "Import your language textbooks (PDF or page photos), build your book glossary, listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, and grammar exercises.",
-        comingSoon: "⏳ Coming soon (PC & Android)",
-        metaNote: "Free and ad-free • Coming soon on Windows / Linux and Google Play closed testing.",
+        btnWin: "⬇ Download for Windows (.exe)",
+        btnLinuxDeb: "⬇ Linux (.deb)",
+        btnLinuxTar: "⬇ Linux (.tar.gz)",
+        metaNote: "Free and ad-free • Windows 10/11 & Linux x64 available now • Android (Google Play closed testing) coming soon.",
+        smartscreenNote: "Windows SmartScreen: click \"More info\" → \"Run anyway\".",
         zoomLight: "🔍 Light",
         zoomDark: "🔍 Dark",
         featuresTitle: "Key Features",
@@ -369,8 +384,11 @@
         navFeatures: "Fonctionnalités",
         badge: "Windows · Linux · Android • Gratuit & Sans pub",
         lead: "Importez vos manuels de langue (PDF ou photos de pages), constituez le lexique du livre, écoutez chaque mot et chaque phrase avec une voix naturelle, et révisez grâce aux fiches, quiz, paires, dictée et grammaire.",
-        comingSoon: "⏳ Bientôt disponible (PC & Android)",
-        metaNote: "Gratuit et sans publicité • Bientôt sur Windows / Linux et en test fermé Google Play.",
+        btnWin: "⬇ Télécharger pour Windows (.exe)",
+        btnLinuxDeb: "⬇ Linux (.deb)",
+        btnLinuxTar: "⬇ Linux (.tar.gz)",
+        metaNote: "Gratuit et sans publicité • Disponible sur Windows 10/11 et Linux x64 • Android (test fermé Google Play) bientôt.",
+        smartscreenNote: "Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».",
         zoomLight: "🔍 Clair",
         zoomDark: "🔍 Sombre",
         featuresTitle: "Fonctionnalités principales",
