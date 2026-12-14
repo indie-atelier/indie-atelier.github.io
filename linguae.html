@@ -274,6 +274,157 @@
     .feature-box h3 { font-size: 16px; margin-bottom: 6px; }
     .feature-box p { font-size: 13.5px; color: var(--muted); }
 
+    .courses-lead {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+      line-height: 1.55;
+    }
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .course-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .course-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .course-title {
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .course-size {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px 8px;
+      white-space: nowrap;
+    }
+    .course-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .course-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .course-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .course-btn:hover { border-color: var(--accent); }
+    .course-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .course-btn.primary:hover { background: var(--accent-hover); }
+
+    .course-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+    .course-modal.open { display: flex; }
+    .course-modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      max-width: 560px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .course-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .course-modal-head h3 { font-size: 18px; margin: 0; }
+    .modal-close {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .sample-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .sample-row {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .sample-native { font-size: 15.5px; font-weight: 700; color: var(--text); }
+    .sample-rom { font-size: 12.5px; color: var(--accent); margin-top: 2px; }
+    .sample-trans { font-size: 13px; color: var(--muted); margin-top: 3px; }
+    .play-btn {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .play-btn.playing {
+      background: var(--accent);
+      color: #fff;
+    }
+
     footer {
       text-align: center;
       font-size: 13px;
@@ -283,6 +434,7 @@
 
     @media (max-width: 860px) {
       .hero { grid-template-columns: 1fr; }
+      .courses-grid { grid-template-columns: 1fr; }
       .screenshots-trio { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
       h1 { font-size: 28px; }
     }
@@ -298,6 +450,7 @@
       <nav>
         <a href="index.html" data-i18n="navAllApps">← All apps</a>
         <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#courses" data-i18n="navCourses">Courses</a>
         <select id="langSelect" aria-label="Language" onchange="setLang(this.value)" style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:5px 9px;font-size:12.5px;font-weight:600;cursor:pointer;">
           <option value="en">English</option>
           <option value="fr">Français</option>
@@ -382,7 +535,26 @@
         </div>
       </div>
     </section>
+
+    <section class="card" id="courses">
+      <h2 data-i18n="coursesTitle">Free Offline Starter Courses</h2>
+      <p class="courses-lead" data-i18n-html="coursesLead"></p>
+      <div class="courses-grid" id="coursesGrid"></div>
+    </section>
   </main>
+
+  <div class="course-modal" id="courseSampleModal" role="dialog" aria-modal="true">
+    <div class="course-modal-box" onclick="event.stopPropagation()">
+      <div class="course-modal-head">
+        <h3 id="sampleModalTitle"></h3>
+        <button class="modal-close" type="button" aria-label="Close" onclick="closeSampleModal()">✕</button>
+      </div>
+      <div class="sample-list" id="sampleModalList"></div>
+      <div class="course-actions" style="justify-content:flex-end;">
+        <a id="sampleModalDownload" class="course-btn primary" href="#" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+  </div>
 
   <footer>
     <span data-i18n="footerPrefix">Linguae • Created by </span><a href="index.html" style="color:inherit;"><strong>Indie Atelier</strong></a>
@@ -398,6 +570,7 @@
         title: "Linguae · Indie Atelier",
         navAllApps: "← All apps",
         navFeatures: "Features",
+        navCourses: "Courses",
         badge: "Windows · Linux · Android • Free & Ad-free",
         lead: "Learn a language directly from your own materials—whether a single lesson or a full textbook. Listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, dialogues, and grammar drills.",
         btnWin: "⬇ Download for Windows (.exe · 202 MB)",
@@ -422,12 +595,18 @@
         f5Desc: "Automatic grammar extraction with drills, graded Lesson & Cumulative Quizzes (75% / 85% validation), Free / Basic / Advanced study strategies, and adaptive daily spaced-repetition reviews.",
         f6Title: "Light/Dark Themes & Export",
         f6Desc: "Light and Dark themes, built-in guide and contextual (?) tooltips, EN/FR interface, and manual/card export (JSON / CSV).",
+        coursesTitle: "Free Offline Starter Courses",
+        coursesLead: "Try Linguae with 10-lesson travel guides featuring real Google Voices audio (female &amp; male) and local cultural tips. Download any <code>.zip</code> and import it in Linguae (<strong>Library → Import</strong>).",
+        listenSamplesBtn: "🔊 Listen (3 phrases)",
+        downloadZipBtn: "⬇ Download (.zip)",
+        downloadFullCourseBtn: "⬇ Download full course (.zip)",
         footerPrefix: "Linguae • Created by "
       },
       fr: {
         title: "Linguae · Indie Atelier",
         navAllApps: "← Toutes les apps",
         navFeatures: "Fonctionnalités",
+        navCourses: "Cours",
         badge: "Windows · Linux · Android • Gratuit & Sans pub",
         lead: "Apprenez une langue directement à partir de vos propres supports — une simple leçon ou un manuel entier. Écoutez chaque mot et chaque phrase avec une voix naturelle, et entraînez-vous avec fiches, quiz, paires, dictée, dialogues et grammaire.",
         btnWin: "⬇ Télécharger pour Windows (.exe · 202 Mo)",
@@ -452,6 +631,11 @@
         f5Desc: "Extraction et exercices de grammaire, Contrôles de leçon et bilans cumulés (validation à 75 % / 85 %), stratégies Libre / Basique / Avancé et répétition espacée quotidienne.",
         f6Title: "Thèmes Clair/Sombre & Export",
         f6Desc: "Thèmes Clair et Sombre, guide complet et infobulles d'aide intégrés, interface FR/EN et export de vos manuels et fiches (JSON / CSV).",
+        coursesTitle: "Cours de démarrage gratuits (hors-ligne)",
+        coursesLead: "Testez Linguae avec ces guides de voyage en 10 leçons, audio Google Voices (voix femme &amp; homme) et repères culturels locaux. Téléchargez un fichier <code>.zip</code> puis importez-le dans Linguae (<strong>Biblio → Importer</strong>).",
+        listenSamplesBtn: "🔊 Écouter (3 phrases)",
+        downloadZipBtn: "⬇ Télécharger (.zip)",
+        downloadFullCourseBtn: "⬇ Télécharger le cours complet (.zip)",
         footerPrefix: "Linguae • Un outil créé par "
       }
     };
@@ -466,6 +650,189 @@
       deb: { label: "Linux (.deb · 192 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb" },
       tar: { label: "Linux (.tar.gz · 203 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz" }
     };
+
+    const COURSE_BASE = "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-courses/";
+    const COURSES = [
+      {
+        id: "english-travelers-v1",
+        lang: "en",
+        flag: "🇺🇸",
+        sizeEn: "1.5 MB",
+        sizeFr: "1,5 Mo",
+        titleEn: "English for Travelers (US)",
+        titleFr: "L'anglais en voyage (US)",
+        descEn: "10 lessons: coffee shop 'for here or to go', tipping & sales tax, subway blocks, US polite requests.",
+        descFr: "10 leçons : café 'for here or to go', pourboire & taxes en caisse, métro & blocks, politesse US.",
+        samples: [
+          { src: "assets/audio/samples/en_1.mp3", text: "Hi, can I help you find anything?", rom: "", en: "Hi, can I help you find anything?", fr: "Bonjour, puis-je vous aider à trouver quelque chose ?" },
+          { src: "assets/audio/samples/en_2.mp3", text: "I'm just looking for now, thanks! Actually, do you have this in a medium?", rom: "", en: "I'm just looking for now, thanks! Actually, do you have this in a medium?", fr: "Je regarde juste pour l'instant, merci ! En fait, l'avez-vous en taille M ?" },
+          { src: "assets/audio/samples/en_3.mp3", text: "Sure, the fitting rooms are in the back.", rom: "", en: "Sure, the fitting rooms are in the back.", fr: "Bien sûr, les cabines sont au fond." }
+        ]
+      },
+      {
+        id: "french-travelers-v1",
+        lang: "fr",
+        flag: "🇫🇷",
+        sizeEn: "2.4 MB",
+        sizeFr: "2,4 Mo",
+        titleEn: "French for Travelers",
+        titleFr: "Le français en voyage",
+        descEn: "10 lessons: Bonjour Madame/Monsieur, bakery, bistro & l'addition, metro & SNCF, polite vous.",
+        descFr: "10 leçons : Bonjour Madame/Monsieur, boulangerie, bistrot & l'addition, métro & SNCF, vouvoiement.",
+        samples: [
+          { src: "assets/audio/samples/fr_1.mp3", text: "Bonsoir, j'ai une réservation au nom de Martin.", rom: "", en: "Good evening, I have a reservation under Martin.", fr: "Bonsoir, j'ai une réservation au nom de Martin." },
+          { src: "assets/audio/samples/fr_2.mp3", text: "Bienvenue ! Puis-je voir votre passeport, s'il vous plaît ?", rom: "", en: "Welcome! May I see your passport, please?", fr: "Bienvenue ! Puis-je voir votre passeport, s'il vous plaît ?" },
+          { src: "assets/audio/samples/fr_3.mp3", text: "Voici. Le petit-déjeuner est-il inclus ?", rom: "", en: "Here you go. Is breakfast included?", fr: "Voici. Le petit-déjeuner est-il inclus ?" }
+        ]
+      },
+      {
+        id: "italian-travelers-v1",
+        lang: "it",
+        flag: "🇮🇹",
+        sizeEn: "2.9 MB",
+        sizeFr: "2,9 Mo",
+        titleEn: "Italian for Travelers",
+        titleFr: "L'italien en voyage",
+        descEn: "10 lessons: coffee al banco, validating train tickets, trattoria, Lei/tu politeness, offline word glossary.",
+        descFr: "10 leçons : café al banco, validation des billets, trattoria, vouvoiement Lei/tu, glossaire hors-ligne.",
+        samples: [
+          { src: "assets/audio/samples/it_1.mp3", text: "Buongiorno, vorrei un cappuccino e un cornetto, per favore.", rom: "", en: "Good morning, I would like a cappuccino and a croissant, please.", fr: "Bonjour, je voudrais un cappuccino et un croissant, s'il vous plaît." },
+          { src: "assets/audio/samples/it_2.mp3", text: "Prende al banco o al tavolo?", rom: "", en: "Are you having it at the counter or at a table?", fr: "Vous le prenez au comptoir ou à table ?" },
+          { src: "assets/audio/samples/it_3.mp3", text: "Al banco, grazie. Prima faccio lo scontrino alla cassa?", rom: "", en: "At the counter, thanks. Should I pay at the register first?", fr: "Au comptoir, merci. Je règle d'abord à la caisse ?" }
+        ]
+      },
+      {
+        id: "chinese-travelers-v1",
+        lang: "zh",
+        flag: "🇨🇳",
+        sizeEn: "1.8 MB",
+        sizeFr: "1,8 Mo",
+        titleEn: "Chinese (Simplified) for Travelers",
+        titleFr: "Le chinois (simplifié) en voyage",
+        descEn: "10 lessons: Alipay/WeChat QR pay, tea shops, spice level, subway & high-speed rail, polite 请问.",
+        descFr: "10 leçons : paiement Alipay/WeChat, salon de thé, plats non épicés, métro & TGV, politesse 请问.",
+        samples: [
+          { src: "assets/audio/samples/zh_1.mp3", text: "请问，这个多少钱？", rom: "Qǐngwèn, zhège duōshao qián?", en: "Excuse me, how much is this?", fr: "Excusez-moi, combien coûte ceci ?" },
+          { src: "assets/audio/samples/zh_2.mp3", text: "二十五块钱。可以用支付宝或微信扫一扫。", rom: "Èrshíwǔ kuài qián. Kěyǐ yòng Zhīfùbǎo huò Wēixìn sǎoyìsǎo.", en: "Twenty-five yuan. You can scan with Alipay or WeChat.", fr: "Vingt-cinq yuans. Vous pouvez scanner avec Alipay ou WeChat." },
+          { src: "assets/audio/samples/zh_3.mp3", text: "好的，我用支付宝付。", rom: "Hǎo de, wǒ yòng Zhīfùbǎo fù.", en: "Okay, I'll pay with Alipay.", fr: "D'accord, je paie avec Alipay." }
+        ]
+      },
+      {
+        id: "japanese-travelers-v1",
+        lang: "ja",
+        flag: "🇯🇵",
+        sizeEn: "1.4 MB",
+        sizeFr: "1,4 Mo",
+        titleEn: "Japanese for Travelers",
+        titleFr: "Le japonais en voyage",
+        descEn: "10 lessons: sumimasen, konbini register questions, IC cards & Shinkansen, ramen, tax-free.",
+        descFr: "10 leçons : sumimasen, questions au konbini, carte IC & Shinkansen, ramen, détaxe.",
+        samples: [
+          { src: "assets/audio/samples/ja_1.mp3", text: "大人二枚お願いします。", rom: "Otona nimai onegaishimasu.", en: "Two adult tickets, please.", fr: "Deux billets adultes, s'il vous plaît." },
+          { src: "assets/audio/samples/ja_2.mp3", text: "ここで写真を撮ってもいいですか？", rom: "Koko de shashin o totte mo ii desu ka?", en: "May I take a photo here?", fr: "Puis-je prendre une photo ici ?" },
+          { src: "assets/audio/samples/ja_3.mp3", text: "はい、フラッシュはなしでお願いします。", rom: "Hai, furasshu wa nashi de onegaishimasu.", en: "Yes, no flash please.", fr: "Oui, sans flash s'il vous plaît." }
+        ]
+      },
+      {
+        id: "korean-travelers-v1",
+        lang: "ko",
+        flag: "🇰🇷",
+        sizeEn: "1.4 MB",
+        sizeFr: "1,4 Mo",
+        titleEn: "Korean for Travelers",
+        titleFr: "Le coréen en voyage",
+        descEn: "10 lessons: jondaetmal politeness, iced Americano & convenience stores, T-money card, Korean BBQ.",
+        descFr: "10 leçons : politesse jondaetmal, café glacé & supérettes, carte T-money, barbecue coréen.",
+        samples: [
+          { src: "assets/audio/samples/ko_1.mp3", text: "지하철역이 어디예요?", rom: "Jihacheoryeogi eodiyeyo?", en: "Where is the subway station?", fr: "Où est la station de métro ?" },
+          { src: "assets/audio/samples/ko_2.mp3", text: "티머니 카드 충전하고 싶어요.", rom: "Timeoni kadeu chungjeonhago sipeoyo.", en: "I want to top up my T-money card.", fr: "Je voudrais recharger ma carte T-money." },
+          { src: "assets/audio/samples/ko_3.mp3", text: "이 열차 명동 가요?", rom: "I yeolcha Myeongdong gayo?", en: "Does this train go to Myeongdong?", fr: "Ce train va à Myeongdong ?" }
+        ]
+      }
+    ];
+
+    let _currentLang = "en";
+    let _activeAudio = null;
+    let _activePlayBtn = null;
+
+    function stopSampleAudio() {
+      if (_activeAudio) {
+        _activeAudio.pause();
+        _activeAudio.currentTime = 0;
+        _activeAudio = null;
+      }
+      if (_activePlayBtn) {
+        _activePlayBtn.classList.remove("playing");
+        _activePlayBtn.textContent = "▶";
+        _activePlayBtn = null;
+      }
+    }
+
+    function toggleSampleAudio(src, btn) {
+      if (_activePlayBtn === btn && _activeAudio) {
+        stopSampleAudio();
+        return;
+      }
+      stopSampleAudio();
+      const audio = new Audio(src);
+      _activeAudio = audio;
+      _activePlayBtn = btn;
+      btn.classList.add("playing");
+      btn.textContent = "■";
+      audio.addEventListener("ended", stopSampleAudio);
+      audio.play().catch(stopSampleAudio);
+    }
+
+    function openSampleModal(courseId) {
+      const c = COURSES.find((x) => x.id === courseId);
+      if (!c) return;
+      stopSampleAudio();
+      const isFr = _currentLang === "fr";
+      const dict = I18N[_currentLang];
+      document.getElementById("sampleModalTitle").textContent = `${c.flag} ${isFr ? c.titleFr : c.titleEn}`;
+      const list = document.getElementById("sampleModalList");
+      list.innerHTML = c.samples.map((s) => `
+        <div class="sample-row">
+          <div>
+            <div class="sample-native">${s.text}</div>
+            ${s.rom ? `<div class="sample-rom">${s.rom}</div>` : ""}
+            <div class="sample-trans">${isFr ? s.fr : s.en}</div>
+          </div>
+          <button class="play-btn" type="button" aria-label="Play" onclick="toggleSampleAudio('${s.src}', this)">▶</button>
+        </div>
+      `).join("");
+      const dl = document.getElementById("sampleModalDownload");
+      dl.href = `${COURSE_BASE}${c.id}.zip`;
+      dl.textContent = `${dict.downloadFullCourseBtn} (${isFr ? c.sizeFr : c.sizeEn})`;
+      document.getElementById("courseSampleModal").classList.add("open");
+    }
+
+    function closeSampleModal() {
+      stopSampleAudio();
+      document.getElementById("courseSampleModal").classList.remove("open");
+    }
+
+    function renderCourses(code) {
+      const grid = document.getElementById("coursesGrid");
+      if (!grid) return;
+      const isFr = code === "fr";
+      const dict = I18N[code];
+      grid.innerHTML = COURSES.map((c) => `
+        <div class="course-card">
+          <div>
+            <div class="course-head">
+              <div class="course-title"><span>${c.flag}</span><span>${isFr ? c.titleFr : c.titleEn}</span></div>
+              <span class="course-size">${isFr ? c.sizeFr : c.sizeEn}</span>
+            </div>
+            <p class="course-desc" style="margin-top:8px;">${isFr ? c.descFr : c.descEn}</p>
+          </div>
+          <div class="course-actions">
+            <button class="course-btn" type="button" onclick="openSampleModal('${c.id}')">${dict.listenSamplesBtn}</button>
+            <a class="course-btn primary" href="${COURSE_BASE}${c.id}.zip" target="_blank" rel="noopener">${dict.downloadZipBtn}</a>
+          </div>
+        </div>
+      `).join("");
+    }
 
     function renderPlatformDownloads(dict) {
       const btnWin = document.getElementById("btn-win");
@@ -491,6 +858,7 @@
 
     function setLang(lang) {
       const code = lang && lang.toLowerCase().startsWith("fr") ? "fr" : "en";
+      _currentLang = code;
       try { localStorage.setItem("indie_atelier_lang", code); } catch {}
       document.documentElement.lang = code;
       const sel = document.getElementById("langSelect");
@@ -506,6 +874,7 @@
         if (dict[key] !== undefined) el.innerHTML = dict[key];
       });
       renderPlatformDownloads(dict);
+      renderCourses(code);
     }
 
     (function initLang() {
@@ -527,8 +896,15 @@
     if (lightbox) {
       lightbox.addEventListener("click", () => lightbox.classList.remove("open"));
       window.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") lightbox.classList.remove("open");
+        if (e.key === "Escape") {
+          lightbox.classList.remove("open");
+          closeSampleModal();
+        }
       });
+    }
+    const sampleModal = document.getElementById("courseSampleModal");
+    if (sampleModal) {
+      sampleModal.addEventListener("click", closeSampleModal);
     }
   </script>
 </body>
