@@ -447,8 +447,6 @@
         </div>
         <div class="meta-links">
           <a id="alt-dl-aji" href="#" style="display:none"></a>
-          <span id="alt-sep-aji" style="display:none">·</span>
-          <a href="aji-privacy-policy.html" data-i18n="privacy">Politique de confidentialité</a>
         </div>
       </article>
 
@@ -523,7 +521,6 @@
         </div>
         <div class="meta-links">
           <a id="alt-dl-linguae" href="#" style="display:none"></a>
-          <span id="alt-sep-linguae" style="display:none">·</span>
         </div>
       </article>
 
@@ -566,8 +563,6 @@
         </div>
         <div class="meta-links">
           <a id="alt-dl-singnote" href="#" style="display:none"></a>
-          <span id="alt-sep-singnote" style="display:none">·</span>
-          <a href="singnote-privacy-policy.html" data-i18n="privacy">Politique de confidentialité</a>
         </div>
       </article>
 
@@ -610,8 +605,6 @@
         </div>
         <div class="meta-links">
           <a id="alt-dl-tiradia" href="#" style="display:none"></a>
-          <span id="alt-sep-tiradia" style="display:none">·</span>
-          <a href="tiradia-privacy-policy.html" data-i18n="privacy">Politique de confidentialité</a>
         </div>
       </article>
 
@@ -788,13 +781,11 @@
           }
         }
         const altLink = document.getElementById("alt-dl-" + app);
-        const altSep = document.getElementById("alt-sep-" + app);
-        if (altLink && altSep) {
+        if (altLink) {
           if (secondary) {
             altLink.href = secondary.url;
             altLink.textContent = formatDlLabel(dict.dlAlt, secondaryOs, secondary);
             altLink.style.display = "inline";
-            altSep.style.display = "inline";
             let tarEl = document.getElementById("alt-tar-" + app);
             if (secondaryOs === "linux") {
               if (!tarEl) {
@@ -811,7 +802,6 @@
             }
           } else {
             altLink.style.display = "none";
-            altSep.style.display = "none";
           }
         }
       });
