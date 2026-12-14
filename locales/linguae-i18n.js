@@ -117,27 +117,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Englisch für Reisende (USA)",
-        "desc": "10 Lektionen: Café ('for here or to go'), Trinkgeld & Steuern, U-Bahn, höfliche Bitten."
+        "desc": "10 Lektionen: Café (hier trinken oder mitnehmen), Trinkgeld & Steuern, U-Bahn, höfliche Bitten."
       },
       "french-travelers-v1": {
         "title": "Französisch für Reisende",
-        "desc": "10 Lektionen: Bonjour Madame/Monsieur, Bäckerei, Bistro & l'addition, Metro & SNCF, höfliches vous."
+        "desc": "10 Lektionen: höfliche Begrüßung, Bäckerei, Bistro & Rechnung, Metro & Züge, Siezen."
       },
       "italian-travelers-v1": {
         "title": "Italienisch für Reisende",
-        "desc": "10 Lektionen: Kaffee al banco, Zugtickets entwerten, Trattoria, Höflichkeitsform Lei/tu, Glossar."
+        "desc": "10 Lektionen: Kaffee an der Theke, Zugtickets entwerten, traditionelles Restaurant, Sie/Du, Glossar."
       },
       "chinese-travelers-v1": {
         "title": "Chinesisch (vereinfacht) für Reisende",
-        "desc": "10 Lektionen: Alipay/WeChat QR, Teehäuser, Schärfegrad, U-Bahn & Schnellzug, höfliches 请问."
+        "desc": "10 Lektionen: Alipay/WeChat QR, Teehäuser, Schärfegrad, U-Bahn & Schnellzug, höfliche Bitten."
       },
       "japanese-travelers-v1": {
         "title": "Japanisch für Reisende",
-        "desc": "10 Lektionen: sumimasen, Konbini-Kasse, IC-Karten & Shinkansen, Ramen, Tax-Free."
+        "desc": "10 Lektionen: höfliche Ausdrücke, Minimarkt, Fahrkarten & Schnellzug, Ramen, Tax-Free."
       },
       "korean-travelers-v1": {
         "title": "Koreanisch für Reisende",
-        "desc": "10 Lektionen: Jondaetmal-Höflichkeit, Iced Americano & Convenience-Stores, T-money-Karte, Korean BBQ."
+        "desc": "10 Lektionen: höfliche Sprache, Eiskaffee & Minimarkt, Fahrkarte, koreanisches BBQ."
       }
     },
     "sampleTrans": {
@@ -212,27 +212,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Inglés para viajeros (EE. UU.)",
-        "desc": "10 lecciones: cafetería ('for here or to go'), propinas e impuestos, metro, peticiones corteses."
+        "desc": "10 lecciones: cafetería (para tomar aquí o llevar), propinas e impuestos, metro, peticiones corteses."
       },
       "french-travelers-v1": {
         "title": "Francés para viajeros",
-        "desc": "10 lecciones: Bonjour Madame/Monsieur, panadería, bistró y la cuenta, metro y SNCF, trato de vous."
+        "desc": "10 lecciones: saludos corteses, panadería, bistró y la cuenta, metro y trenes, trato de usted."
       },
       "italian-travelers-v1": {
         "title": "Italiano para viajeros",
-        "desc": "10 lecciones: café al banco, validar billetes de tren, trattoria, cortesía Lei/tu, glosario."
+        "desc": "10 lecciones: café en barra, validar billetes, restaurante tradicional, trato formal e informal, glosario."
       },
       "chinese-travelers-v1": {
         "title": "Chino (simplificado) para viajeros",
-        "desc": "10 lecciones: pago QR Alipay/WeChat, teterías, nivel de picante, metro y tren rápido, cortesía 请问."
+        "desc": "10 lecciones: pago QR Alipay/WeChat, teterías, nivel de picante, metro y tren rápido, peticiones corteses."
       },
       "japanese-travelers-v1": {
         "title": "Japonés para viajeros",
-        "desc": "10 lecciones: sumimasen, caja del konbini, tarjetas IC y Shinkansen, ramen, tax-free."
+        "desc": "10 lecciones: frases de cortesía, tienda 24h, tarjetas de transporte y tren bala, ramen, tax-free."
       },
       "korean-travelers-v1": {
         "title": "Coreano para viajeros",
-        "desc": "10 lecciones: cortesía jondaetmal, café helado y tiendas 24h, tarjeta T-money, barbacoa coreana."
+        "desc": "10 lecciones: habla cortés, café helado y tienda 24h, tarjeta de transporte, barbacoa coreana."
       }
     },
     "sampleTrans": {
@@ -307,27 +307,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Inglese per viaggiatori (USA)",
-        "desc": "10 lezioni: caffetteria ('for here or to go'), mance e tasse, metropolitana, richieste cortesi."
+        "desc": "10 lezioni: caffetteria (al tavolo o d'asporto), mance e tasse, metropolitana, richieste cortesi."
       },
       "french-travelers-v1": {
         "title": "Francese per viaggiatori",
-        "desc": "10 lezioni: Bonjour Madame/Monsieur, panetteria, bistrot e il conto, metro e SNCF, uso del vous."
+        "desc": "10 lezioni: saluti cortesi, panetteria, bistrot e il conto, metro e treni, dare del lei."
       },
       "italian-travelers-v1": {
         "title": "Italiano per viaggiatori",
-        "desc": "10 lezioni: caffè al banco, convalida biglietti, trattoria, forma di cortesia Lei/tu, glossario."
+        "desc": "10 lezioni: caffè al banco, convalida biglietti, trattoria tradizionale, Lei e tu, glossario integrato."
       },
       "chinese-travelers-v1": {
         "title": "Cinese (semplificato) per viaggiatori",
-        "desc": "10 lezioni: pagamento QR Alipay/WeChat, sale da tè, livello di piccantezza, metro e treni veloci, cortesia 请问."
+        "desc": "10 lezioni: pagamento QR Alipay/WeChat, sale da tè, livello di piccantezza, metro e treni veloci, richieste cortesi."
       },
       "japanese-travelers-v1": {
         "title": "Giapponese per viaggiatori",
-        "desc": "10 lezioni: sumimasen, cassa del konbini, carte IC e Shinkansen, ramen, tax-free."
+        "desc": "10 lezioni: formule di cortesia, minimarket, tessere trasporti e treno veloce, ramen, tax-free."
       },
       "korean-travelers-v1": {
         "title": "Coreano per viaggiatori",
-        "desc": "10 lezioni: cortesia jondaetmal, caffè freddo e minimarket, carta T-money, barbecue coreano."
+        "desc": "10 lezioni: linguaggio cortese, caffè freddo e minimarket, tessera trasporti, barbecue coreano."
       }
     },
     "sampleTrans": {
@@ -402,27 +402,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Inglês para viajantes (EUA)",
-        "desc": "10 lições: cafeteria ('for here or to go'), gorjetas e impostos, metrô, pedidos educados."
+        "desc": "10 lições: cafeteria (para consumir no local ou viagem), gorjetas e impostos, metrô, pedidos educados."
       },
       "french-travelers-v1": {
         "title": "Francês para viajantes",
-        "desc": "10 lições: Bonjour Madame/Monsieur, padaria, bistrô e a conta, metrô e SNCF, tratamento com vous."
+        "desc": "10 lições: saudações educadas, padaria, bistrô e a conta, metrô e trens, tratamento formal."
       },
       "italian-travelers-v1": {
         "title": "Italiano para viajantes",
-        "desc": "10 lições: café al banco, validar bilhetes de trem, trattoria, cortesia Lei/tu, glossário."
+        "desc": "10 lições: café no balcão, validar bilhetes de trem, restaurante tradicional, tratamento formal/informal, glossário."
       },
       "chinese-travelers-v1": {
         "title": "Chinês (simplificado) para viajantes",
-        "desc": "10 lições: pagamento QR Alipay/WeChat, casas de chá, nível de pimenta, metrô e trem-bala, cortesia 请问."
+        "desc": "10 lições: pagamento QR Alipay/WeChat, casas de chá, nível de pimenta, metrô e trem-bala, pedidos educados."
       },
       "japanese-travelers-v1": {
         "title": "Japonês para viajantes",
-        "desc": "10 lições: sumimasen, caixa do konbini, cartões IC e Shinkansen, ramen, tax-free."
+        "desc": "10 lições: frases educadas, loja de conveniência, cartões de transporte e trem-bala, lámen, tax-free."
       },
       "korean-travelers-v1": {
         "title": "Coreano para viajantes",
-        "desc": "10 lições: cortesia jondaetmal, café gelado e lojas de conveniência, cartão T-money, churrasco coreano."
+        "desc": "10 lições: fala educada, café gelado e loja de conveniência, cartão de transporte, churrasco coreano."
       }
     },
     "sampleTrans": {
@@ -497,27 +497,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Engels voor reizigers (VS)",
-        "desc": "10 lessen: koffiebar ('for here or to go'), fooien & btw, metro, beleefde verzoeken."
+        "desc": "10 lessen: koffiebar (hier opdrinken of meenemen), fooien & btw, metro, beleefde verzoeken."
       },
       "french-travelers-v1": {
         "title": "Frans voor reizigers",
-        "desc": "10 lessen: Bonjour Madame/Monsieur, bakkerij, bistro & rekening, metro & SNCF, beleefd vous."
+        "desc": "10 lessen: beleefde begroetingen, bakkerij, bistro & rekening, metro & treinen, u-vorm."
       },
       "italian-travelers-v1": {
         "title": "Italiaans voor reizigers",
-        "desc": "10 lessen: koffie al banco, treinkaartjes afstempelen, trattoria, beleefdheid Lei/tu, woordenlijst."
+        "desc": "10 lessen: koffie aan de bar, treinkaartjes afstempelen, traditioneel restaurant, formeel/informeel, woordenlijst."
       },
       "chinese-travelers-v1": {
         "title": "Chinees (vereenvoudigd) voor reizigers",
-        "desc": "10 lessen: Alipay/WeChat QR, theehuizen, pittigheid, metro & hogesnelheidstrein, beleefd 请问."
+        "desc": "10 lessen: Alipay/WeChat QR, theehuizen, pittigheid, metro & hogesnelheidstrein, beleefde verzoeken."
       },
       "japanese-travelers-v1": {
         "title": "Japans voor reizigers",
-        "desc": "10 lessen: sumimasen, konbini-kassa, IC-kaarten & Shinkansen, ramen, taxfree."
+        "desc": "10 lessen: beleefde uitdrukkingen, buurtsuper, OV-kaarten & hogesnelheidstrein, ramen, taxfree."
       },
       "korean-travelers-v1": {
         "title": "Koreaans voor reizigers",
-        "desc": "10 lessen: jondaetmal-beleefdheid, ijskoffie & gemakswinkels, T-money-kaart, Koreaanse BBQ."
+        "desc": "10 lessen: beleefd taalgebruik, ijskoffie & buurtsuper, OV-kaart, Koreaanse BBQ."
       }
     },
     "sampleTrans": {
@@ -592,27 +592,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Angielski dla podróżnych (USA)",
-        "desc": "10 lekcji: kawiarnia ('for here or to go'), napiwki i podatki, metro, uprzejme prośby."
+        "desc": "10 lekcji: kawiarnia (na miejscu czy na wynos), napiwki i podatki, metro, uprzejme prośby."
       },
       "french-travelers-v1": {
         "title": "Francuski dla podróżnych",
-        "desc": "10 lekcji: Bonjour Madame/Monsieur, piekarnia, bistro i rachunek, metro i SNCF, forma vous."
+        "desc": "10 lekcji: uprzejme powitania, piekarnia, bistro i rachunek, metro i pociągi, forma grzecznościowa."
       },
       "italian-travelers-v1": {
         "title": "Włoski dla podróżnych",
-        "desc": "10 lekcji: kawa al banco, kasowanie biletów, trattoria, zwroty Lei/tu, słowniczek."
+        "desc": "10 lekcji: kawa przy barze, kasowanie biletów, tradycyjna restauracja, zwroty grzecznościowe, słowniczek."
       },
       "chinese-travelers-v1": {
         "title": "Chiński (uproszczony) dla podróżnych",
-        "desc": "10 lekcji: płatności QR Alipay/WeChat, herbaciarnie, ostrość dań, metro i szybka kolej, grzecznościowe 请问."
+        "desc": "10 lekcji: płatności QR Alipay/WeChat, herbaciarnie, ostrość dań, metro i szybka kolej, uprzejme prośby."
       },
       "japanese-travelers-v1": {
         "title": "Japoński dla podróżnych",
-        "desc": "10 lekcji: sumimasen, kasa w konbini, karty IC i Shinkansen, ramen, tax-free."
+        "desc": "10 lekcji: zwroty grzecznościowe, sklepik całodobowy, karty miejskie i szybki pociąg, ramen, tax-free."
       },
       "korean-travelers-v1": {
         "title": "Koreański dla podróżnych",
-        "desc": "10 lekcji: uprzejmość jondaetmal, mrożona kawa i sklepy, karta T-money, koreański grill."
+        "desc": "10 lekcji: mowa grzecznościowa, mrożona kawa i sklepik, karta miejska, koreański grill."
       }
     },
     "sampleTrans": {
@@ -687,27 +687,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Английский для путешествий (США)",
-        "desc": "10 уроков: кофейня ('for here or to go'), чаевые и налоги, метро, вежливые просьбы."
+        "desc": "10 уроков: кофейня (здесь или с собой), чаевые и налоги, метро, вежливые просьбы."
       },
       "french-travelers-v1": {
         "title": "Французский для путешествий",
-        "desc": "10 уроков: Bonjour Madame/Monsieur, булочная, бистро и счёт, метро и SNCF, вежливое vous."
+        "desc": "10 уроков: вежливые приветствия, булочная, бистро и счёт, метро и поезда, обращение на «вы»."
       },
       "italian-travelers-v1": {
         "title": "Итальянский для путешествий",
-        "desc": "10 уроков: кофе al banco, компостирование билетов, траттория, вежливое Lei/tu, словарь."
+        "desc": "10 уроков: кофе у стойки, компостирование билетов, традиционный ресторан, обращение на «вы» и «ты», словарь."
       },
       "chinese-travelers-v1": {
         "title": "Китайский (упрощённый) для путешествий",
-        "desc": "10 уроков: оплата QR Alipay/WeChat, чайные, острота блюд, метро и скоростные поезда, вежливое 请问."
+        "desc": "10 уроков: оплата QR Alipay/WeChat, чайные, острота блюд, метро и скоростные поезда, вежливые просьбы."
       },
       "japanese-travelers-v1": {
         "title": "Японский для путешествий",
-        "desc": "10 уроков: sumimasen, касса в комбини, карты IC и синкансэн, рамэн, tax-free."
+        "desc": "10 уроков: вежливые фразы, круглосуточный магазин, транспортные карты и скоростной поезд, рамэн, tax-free."
       },
       "korean-travelers-v1": {
         "title": "Корейский для путешествий",
-        "desc": "10 уроков: вежливость чондэтмаль, айс-американо и круглосуточные магазины, карта T-money, корейское барбекю."
+        "desc": "10 уроков: вежливая речь, холодный кофе и круглосуточный магазин, транспортная карта, корейское барбекю."
       }
     },
     "sampleTrans": {
@@ -782,27 +782,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Gezginler için İngilizce (ABD)",
-        "desc": "10 ders: kahve dükkanı ('for here or to go'), bahşiş ve vergiler, metro, kibar istekler."
+        "desc": "10 ders: kahve dükkanı (burada mı paket mi), bahşiş ve vergiler, metro, kibar istekler."
       },
       "french-travelers-v1": {
         "title": "Gezginler için Fransızca",
-        "desc": "10 ders: Bonjour Madame/Monsieur, fırın, bistro ve hesap, metro ve SNCF, kibar vous."
+        "desc": "10 ders: kibar selamlaşmalar, fırın, bistro ve hesap, metro ve trenler, resmi hitap."
       },
       "italian-travelers-v1": {
         "title": "Gezginler için İtalyanca",
-        "desc": "10 ders: al banco kahve, tren bileti onaylama, trattoria, Lei/tu nezaketi, sözlük."
+        "desc": "10 ders: tezgahta kahve, tren bileti onaylama, geleneksel restoran, resmi/samimi hitap, sözlük."
       },
       "chinese-travelers-v1": {
         "title": "Gezginler için Çince (Basitleştirilmiş)",
-        "desc": "10 ders: Alipay/WeChat QR ödeme, çay evleri, acılık derecesi, metro ve hızlı tren, kibar 请问."
+        "desc": "10 ders: Alipay/WeChat QR ödeme, çay evleri, acılık derecesi, metro ve hızlı tren, kibar istekler."
       },
       "japanese-travelers-v1": {
         "title": "Gezginler için Japonca",
-        "desc": "10 ders: sumimasen, konbini kasası, IC kartları ve Shinkansen, ramen, tax-free."
+        "desc": "10 ders: kibar ifadeler, market, ulaşım kartları ve hızlı tren, ramen, tax-free."
       },
       "korean-travelers-v1": {
         "title": "Gezginler için Korece",
-        "desc": "10 ders: jondaetmal nezaketi, buzlu Americano ve marketler, T-money kartı, Kore barbeküsü."
+        "desc": "10 ders: kibar konuşma, buzlu kahve ve market, ulaşım kartı, Kore barbeküsü."
       }
     },
     "sampleTrans": {
@@ -877,27 +877,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Tiếng Anh du lịch (Mỹ)",
-        "desc": "10 bài: quán cà phê ('for here or to go'), tiền boa & thuế, tàu điện ngầm, cách nói lịch sự."
+        "desc": "10 bài: quán cà phê (uống tại chỗ hay mang đi), tiền boa & thuế, tàu điện ngầm, cách nói lịch sự."
       },
       "french-travelers-v1": {
         "title": "Tiếng Pháp du lịch",
-        "desc": "10 bài: Bonjour Madame/Monsieur, tiệm bánh, quán ăn & tính tiền, tàu điện & SNCF, đại từ vous."
+        "desc": "10 bài: chào hỏi lịch sự, tiệm bánh, quán ăn & tính tiền, tàu điện & tàu hỏa, xưng hô trang trọng."
       },
       "italian-travelers-v1": {
         "title": "Tiếng Ý du lịch",
-        "desc": "10 bài: cà phê al banco, dập vé tàu, quán trattoria, xưng hô Lei/tu, từ điển tích hợp."
+        "desc": "10 bài: cà phê tại quầy, dập vé tàu, quán ăn truyền thống, xưng hô lịch sự/thân mật, từ điển tích hợp."
       },
       "chinese-travelers-v1": {
         "title": "Tiếng Trung (Giản thể) du lịch",
-        "desc": "10 bài: thanh toán QR Alipay/WeChat, quán trà, mức độ cay, tàu điện & tàu cao tốc, lịch sự 请问."
+        "desc": "10 bài: thanh toán QR Alipay/WeChat, quán trà, mức độ cay, tàu điện & tàu cao tốc, câu hỏi lịch sự."
       },
       "japanese-travelers-v1": {
         "title": "Tiếng Nhật du lịch",
-        "desc": "10 bài: sumimasen, quầy thu ngân konbini, thẻ IC & Shinkansen, ramen, miễn thuế."
+        "desc": "10 bài: câu nói lịch sự, cửa hàng tiện lợi, thẻ giao thông & tàu cao tốc, mì ramen, miễn thuế."
       },
       "korean-travelers-v1": {
         "title": "Tiếng Hàn du lịch",
-        "desc": "10 bài: kính ngữ jondaetmal, cà phê đá & cửa hàng tiện lợi, thẻ T-money, thịt nướng Hàn Quốc."
+        "desc": "10 bài: kính ngữ lịch sự, cà phê đá & cửa hàng tiện lợi, thẻ giao thông, thịt nướng Hàn Quốc."
       }
     },
     "sampleTrans": {
@@ -972,27 +972,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Bahasa Inggris untuk Wisatawan (AS)",
-        "desc": "10 pelajaran: kedai kopi ('for here or to go'), tip & pajak, kereta bawah tanah, permintaan sopan."
+        "desc": "10 pelajaran: kedai kopi (minum di tempat atau bawa pulang), tip & pajak, kereta bawah tanah, permintaan sopan."
       },
       "french-travelers-v1": {
         "title": "Bahasa Prancis untuk Wisatawan",
-        "desc": "10 pelajaran: Bonjour Madame/Monsieur, toko roti, bistro & tagihan, metro & SNCF, kata sopan vous."
+        "desc": "10 pelajaran: sapaan sopan, toko roti, bistro & tagihan, metro & kereta, sapaan formal."
       },
       "italian-travelers-v1": {
         "title": "Bahasa Italia untuk Wisatawan",
-        "desc": "10 pelajaran: kopi al banco, validasi tiket kereta, trattoria, kesopanan Lei/tu, glosarium."
+        "desc": "10 pelajaran: kopi di konter, validasi tiket kereta, restoran tradisional, sapaan formal/akrab, glosarium."
       },
       "chinese-travelers-v1": {
         "title": "Bahasa Mandarin (Sederhana) untuk Wisatawan",
-        "desc": "10 pelajaran: bayar QR Alipay/WeChat, kedai teh, tingkat pedas, MRT & kereta cepat, sopan 请问."
+        "desc": "10 pelajaran: bayar QR Alipay/WeChat, kedai teh, tingkat pedas, MRT & kereta cepat, permintaan sopan."
       },
       "japanese-travelers-v1": {
         "title": "Bahasa Jepang untuk Wisatawan",
-        "desc": "10 pelajaran: sumimasen, kasir konbini, kartu IC & Shinkansen, ramen, bebas pajak."
+        "desc": "10 pelajaran: ungkapan sopan, minimarket, kartu transportasi & kereta cepat, ramen, bebas pajak."
       },
       "korean-travelers-v1": {
         "title": "Bahasa Korea untuk Wisatawan",
-        "desc": "10 pelajaran: kesopanan jondaetmal, es kopi & minimarket, kartu T-money, BBQ Korea."
+        "desc": "10 pelajaran: bahasa sopan, es kopi & minimarket, kartu transportasi, BBQ Korea."
       }
     },
     "sampleTrans": {
@@ -1067,27 +1067,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "Ingles para sa mga Manlalakbay (US)",
-        "desc": "10 aralin: coffee shop ('for here or to go'), tip at buwis, subway, magagalang na hiling."
+        "desc": "10 aralin: coffee shop (dine-in o take-out), tip at buwis, subway, magagalang na hiling."
       },
       "french-travelers-v1": {
         "title": "Pranses para sa mga Manlalakbay",
-        "desc": "10 aralin: Bonjour Madame/Monsieur, panaderya, bistro at bayarin, metro at SNCF, magalang na vous."
+        "desc": "10 aralin: magalang na pagbati, panaderya, bistro at bayarin, metro at tren, pormal na pananalita."
       },
       "italian-travelers-v1": {
         "title": "Italyano para sa mga Manlalakbay",
-        "desc": "10 aralin: kape al banco, pag-validate ng tiket sa tren, trattoria, Lei/tu, glosaryo."
+        "desc": "10 aralin: kape sa counter, pag-validate ng tiket sa tren, tradisyonal na kainan, pormal/impormal, glosaryo."
       },
       "chinese-travelers-v1": {
         "title": "Tsino (Pinasimple) para sa mga Manlalakbay",
-        "desc": "10 aralin: Alipay/WeChat QR pay, tea shop, antas ng anghang, subway at high-speed rail, 请问."
+        "desc": "10 aralin: Alipay/WeChat QR pay, tea shop, antas ng anghang, subway at high-speed rail, magagalang na hiling."
       },
       "japanese-travelers-v1": {
         "title": "Hapon para sa mga Manlalakbay",
-        "desc": "10 aralin: sumimasen, tanong sa konbini, IC card at Shinkansen, ramen, tax-free."
+        "desc": "10 aralin: magagalang na parirala, convenience store, transit card at bullet train, ramen, tax-free."
       },
       "korean-travelers-v1": {
         "title": "Koreano para sa mga Manlalakbay",
-        "desc": "10 aralin: paggalang na jondaetmal, iced Americano at convenience store, T-money card, Korean BBQ."
+        "desc": "10 aralin: magalang na pananalita, iced coffee at convenience store, transit card, Korean BBQ."
       }
     },
     "sampleTrans": {
@@ -1162,27 +1162,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "यात्रियों के लिए अंग्रेज़ी (US)",
-        "desc": "10 पाठ: कॉफ़ी शॉप ('for here or to go'), टिप व टैक्स, सबवे, विनम्र अनुरोध।"
+        "desc": "10 पाठ: कॉफ़ी शॉप (यहाँ पीना या ले जाना), टिप व टैक्स, सबवे, विनम्र अनुरोध।"
       },
       "french-travelers-v1": {
         "title": "यात्रियों के लिए फ़्रेंच",
-        "desc": "10 पाठ: Bonjour Madame/Monsieur, बेकरी, बिस्ट्रो व बिल, मेट्रो व SNCF, विनम्र vous।"
+        "desc": "10 पाठ: विनम्र अभिवादन, बेकरी, बिस्ट्रो व बिल, मेट्रो व ट्रेन, औपचारिक संबोधन।"
       },
       "italian-travelers-v1": {
         "title": "यात्रियों के लिए इतालवी",
-        "desc": "10 पाठ: al banco कॉफ़ी, ट्रेन टिकट सत्यापन, ट्रैतोरिया, Lei/tu शिष्टाचार, शब्दकोश।"
+        "desc": "10 पाठ: काउंटर पर कॉफ़ी, ट्रेन टिकट सत्यापन, पारंपरिक रेस्तरां, औपचारिक/अनौपचारिक संबोधन, शब्दकोश।"
       },
       "chinese-travelers-v1": {
         "title": "यात्रियों के लिए चीनी (सरलीकृत)",
-        "desc": "10 पाठ: Alipay/WeChat QR भुगतान, टी शॉप, तीखापन, मेट्रो व हाई-स्पीड ट्रेन, विनम्र 请问।"
+        "desc": "10 पाठ: Alipay/WeChat QR भुगतान, टी शॉप, तीखापन, मेट्रो व हाई-स्पीड ट्रेन, विनम्र अनुरोध।"
       },
       "japanese-travelers-v1": {
         "title": "यात्रियों के लिए जापानी",
-        "desc": "10 पाठ: sumimasen, कोन्बिनी काउंटर, IC कार्ड व शिंकानसेन, रामेन, टैक्स-फ़्री।"
+        "desc": "10 पाठ: विनम्र वाक्यांश, सुविधा स्टोर, ट्रांज़िट कार्ड व बुलेट ट्रेन, रामेन, टैक्स-फ़्री।"
       },
       "korean-travelers-v1": {
         "title": "यात्रियों के लिए कोरियाई",
-        "desc": "10 पाठ: jondaetmal शिष्टाचार, आइस्ड अमेरिकानो व सुविधा स्टोर, T-money कार्ड, कोरियन BBQ।"
+        "desc": "10 पाठ: विनम्र बोली, आइस्ड कॉफ़ी व सुविधा स्टोर, ट्रांज़िट कार्ड, कोरियन BBQ।"
       }
     },
     "sampleTrans": {
@@ -1257,27 +1257,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "ภาษาอังกฤษสำหรับนักเดินทาง (US)",
-        "desc": "10 บท: ร้านกาแฟ ('for here or to go') ทิปและภาษี รถไฟใต้ดิน คำขอสุภาพ"
+        "desc": "10 บท: ร้านกาแฟ (ทานที่ร้านหรือกลับบ้าน) ทิปและภาษี รถไฟใต้ดิน คำขอสุภาพ"
       },
       "french-travelers-v1": {
         "title": "ภาษาฝรั่งเศสสำหรับนักเดินทาง",
-        "desc": "10 บท: Bonjour Madame/Monsieur ร้านเบเกอรี บิสโทรและเช็กบิล เมโทรและ SNCF คำสุภาพ vous"
+        "desc": "10 บท: การทักทายอย่างสุภาพ ร้านเบเกอรี บิสโทรและเช็กบิล เมโทรและรถไฟ คำสุภาพทางการ"
       },
       "italian-travelers-v1": {
         "title": "ภาษาอิตาลีสำหรับนักเดินทาง",
-        "desc": "10 บท: กาแฟ al banco การตอกบัตรรถไฟ ร้านอาหาร คำสุภาพ Lei/tu และคำศัพท์"
+        "desc": "10 บท: กาแฟหน้าเคาน์เตอร์ การตอกบัตรรถไฟ ร้านอาหารท้องถิ่น คำสุภาพและเป็นกันเอง คลังคำศัพท์"
       },
       "chinese-travelers-v1": {
         "title": "ภาษาจีน (ตัวย่อ) สำหรับนักเดินทาง",
-        "desc": "10 บท: สแกนจ่าย Alipay/WeChat ร้านชา ระดับความเผ็ด รถไฟใต้ดินและความเร็วสูง คำสุภาพ 请问"
+        "desc": "10 บท: สแกนจ่าย Alipay/WeChat ร้านชา ระดับความเผ็ด รถไฟใต้ดินและความเร็วสูง คำขอสุภาพ"
       },
       "japanese-travelers-v1": {
         "title": "ภาษาญี่ปุ่นสำหรับนักเดินทาง",
-        "desc": "10 บท: sumimasen แคชเชียร์ร้านสะดวกซื้อ บัตร IC และชินคันเซ็น ราเมน ปลอดภาษี"
+        "desc": "10 บท: วลีสุภาพ ร้านสะดวกซื้อ บัตรโดยสารและรถไฟความเร็วสูง ราเมน ปลอดภาษี"
       },
       "korean-travelers-v1": {
         "title": "ภาษาเกาหลีสำหรับนักเดินทาง",
-        "desc": "10 บท: คำสุภาพ jondaetmal อเมริกาโนเย็นและร้านสะดวกซื้อ บัตร T-money ปิ้งย่างเกาหลี"
+        "desc": "10 บท: ภาษาสุภาพ กาแฟเย็นและร้านสะดวกซื้อ บัตรโดยสาร ปิ้งย่างเกาหลี"
       }
     },
     "sampleTrans": {
@@ -1352,27 +1352,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "여행자를 위한 영어 (미국)",
-        "desc": "10개 레슨: 카페('for here or to go'), 팁과 세금, 지하철, 정중한 요청."
+        "desc": "10개 레슨: 카페(매장 이용 또는 포장), 팁과 세금, 지하철, 정중한 요청."
       },
       "french-travelers-v1": {
         "title": "여행자를 위한 프랑스어",
-        "desc": "10개 레슨: Bonjour Madame/Monsieur, 빵집, 비스트로와 계산서, 메트로 & SNCF, 존댓말 vous."
+        "desc": "10개 레슨: 정중한 인사, 빵집, 비스트로와 계산, 메트로와 기차, 존댓말."
       },
       "italian-travelers-v1": {
         "title": "여행자를 위한 이탈리아어",
-        "desc": "10개 레슨: 바(al banco) 커피, 기차표 개찰, 트라토리아, 존댓말 Lei/tu, 내장 단어장."
+        "desc": "10개 레슨: 바 카운터 커피, 기차표 개찰, 전통 식당, 격식/비격식 표현, 내장 단어장."
       },
       "chinese-travelers-v1": {
         "title": "여행자를 위한 중국어(간체)",
-        "desc": "10개 레슨: 알리페이/위챗 QR 결제, 찻집, 매운 정도, 지하철과 고속철도, 공손한 请问."
+        "desc": "10개 레슨: 알리페이/위챗 QR 결제, 찻집, 매운 정도, 지하철과 고속철도, 정중한 요청."
       },
       "japanese-travelers-v1": {
         "title": "여행자를 위한 일본어",
-        "desc": "10개 레슨: 스미마센, 편의점 계산대, IC 카드와 신칸센, 라멘, 면세."
+        "desc": "10개 레슨: 정중한 표현, 편의점, 교통카드와 고속열차, 라멘, 면세."
       },
       "korean-travelers-v1": {
         "title": "여행자를 위한 한국어",
-        "desc": "10개 레슨: 존댓말 예절, 아이스 아메리카노와 편의점, 티머니 카드, 한국식 바비큐."
+        "desc": "10개 레슨: 존댓말 예절, 아이스 커피와 편의점, 교통카드, 한국식 바비큐."
       }
     },
     "sampleTrans": {
@@ -1447,27 +1447,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "旅行者のための英語（米国）",
-        "desc": "全10課：カフェ（'for here or to go'）、チップと税金、地下鉄、丁寧な依頼。"
+        "desc": "全10課：カフェ（店内・持ち帰り）、チップと税金、地下鉄、丁寧な依頼。"
       },
       "french-travelers-v1": {
         "title": "旅行者のためのフランス語",
-        "desc": "全10課：Bonjour Madame/Monsieur、パン屋、ビストロとお会計、メトロ＆SNCF、敬語 vous。"
+        "desc": "全10課：丁寧な挨拶、パン屋、ビストロとお会計、メトロと鉄道、敬語表現。"
       },
       "italian-travelers-v1": {
         "title": "旅行者のためのイタリア語",
-        "desc": "全10課：立ち飲み（al banco）コーヒー、切符の刻印、トラットリア、敬称 Lei/tu、用語集。"
+        "desc": "全10課：カウンターでのコーヒー、切符の刻印、伝統的な食堂、敬称と親称、用語集。"
       },
       "chinese-travelers-v1": {
         "title": "旅行者のための中国語（簡体字）",
-        "desc": "全10課：Alipay/WeChat QR決済、茶館、辛さ指定、地下鉄と高速鉄道、丁寧な「请问」。"
+        "desc": "全10課：Alipay/WeChat QR決済、茶館、辛さの指定、地下鉄と高速鉄道、丁寧な依頼。"
       },
       "japanese-travelers-v1": {
         "title": "旅行者のための日本語",
-        "desc": "全10課：「すみません」、コンビニのレジ、ICカード＆新幹線、ラーメン、免税。"
+        "desc": "全10課：丁寧な表現、コンビニ、交通系ICカードと新幹線、ラーメン、免税。"
       },
       "korean-travelers-v1": {
         "title": "旅行者のための韓国語",
-        "desc": "全10課：敬語（존댓말）、アイスアメリカーノとコンビニ、T-moneyカード、韓国焼肉。"
+        "desc": "全10課：丁寧な話し方、アイスコーヒーとコンビニ、交通カード、韓国焼肉。"
       }
     },
     "sampleTrans": {
@@ -1542,27 +1542,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "旅行英语（美国）",
-        "desc": "10 课：咖啡店（堂食或外带）、小费与税费、地铁街区、礼貌请求。"
+        "desc": "10 课：咖啡店（堂食或外带）、小费与税费、地铁、礼貌请求。"
       },
       "french-travelers-v1": {
         "title": "旅行法语",
-        "desc": "10 课：Bonjour Madame/Monsieur、面包店、小酒馆与买单、地铁与 SNCF、敬语 vous。"
+        "desc": "10 课：礼貌问候、面包店、小酒馆与买单、地铁与火车、敬称用法。"
       },
       "italian-travelers-v1": {
         "title": "旅行意大利语",
-        "desc": "10 课：吧台站饮咖啡、火车票打孔、小餐馆、敬称 Lei/tu、内置词汇表。"
+        "desc": "10 课：吧台点咖啡、火车票打孔、传统餐馆、敬称与亲称、内置词汇表。"
       },
       "chinese-travelers-v1": {
         "title": "旅行中文（简体）",
-        "desc": "10 课：支付宝/微信扫码支付、茶馆、辣度表达、地铁与高铁、礼貌用语“请问”。"
+        "desc": "10 课：支付宝/微信扫码支付、茶馆、辣度选择、地铁与高铁、礼貌请求。"
       },
       "japanese-travelers-v1": {
         "title": "旅行日语",
-        "desc": "10 课：sumimasen、便利店收银问答、IC 卡与新干线、拉面、免税。"
+        "desc": "10 课：礼貌用语、便利店、交通卡与新干线、拉面、免税。"
       },
       "korean-travelers-v1": {
         "title": "旅行韩语",
-        "desc": "10 课：敬语表达、冰美式与便利店、T-money 交通卡、韩式烤肉。"
+        "desc": "10 课：礼貌用语、冰咖啡与便利店、交通卡、韩式烤肉。"
       }
     },
     "sampleTrans": {
@@ -1637,27 +1637,27 @@ window.LINGUAE_I18N = {
     "courseMeta": {
       "english-travelers-v1": {
         "title": "旅遊英語（美國）",
-        "desc": "10 課：咖啡廳（內用或外帶）、小費與稅金、地鐵街區、禮貌請求。"
+        "desc": "10 課：咖啡廳（內用或外帶）、小費與稅金、地鐵、禮貌請求。"
       },
       "french-travelers-v1": {
         "title": "旅遊法語",
-        "desc": "10 課：Bonjour Madame/Monsieur、麵包店、餐酒館與結帳、地鐵與 SNCF、敬語 vous。"
+        "desc": "10 課：禮貌問候、麵包店、餐酒館與結帳、地鐵與火車、敬稱用法。"
       },
       "italian-travelers-v1": {
         "title": "旅遊義大利語",
-        "desc": "10 課：吧台咖啡、火車票打票、小餐館、敬稱 Lei/tu、內建詞彙表。"
+        "desc": "10 課：吧台點咖啡、火車票打票、傳統餐館、敬稱與親稱、內建詞彙表。"
       },
       "chinese-travelers-v1": {
         "title": "旅遊中文（簡體）",
-        "desc": "10 課：支付寶/微信掃碼支付、茶館、辣度選擇、地鐵與高鐵、禮貌用語「請問」。"
+        "desc": "10 課：支付寶/微信掃碼支付、茶館、辣度選擇、地鐵與高鐵、禮貌請求。"
       },
       "japanese-travelers-v1": {
         "title": "旅遊日語",
-        "desc": "10 課：sumimasen、便利商店結帳、IC 卡與新幹線、拉麵、免稅。"
+        "desc": "10 課：禮貌用語、便利商店、交通卡與新幹線、拉麵、免稅。"
       },
       "korean-travelers-v1": {
         "title": "旅遊韓語",
-        "desc": "10 課：敬語表達、冰美式與便利商店、T-money 卡、韓式烤肉。"
+        "desc": "10 課：禮貌用語、冰咖啡與便利商店、交通卡、韓式烤肉。"
       }
     },
     "sampleTrans": {
