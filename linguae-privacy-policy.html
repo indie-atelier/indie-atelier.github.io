@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linguae — Privacy Policy</title>
+  <link rel="icon" type="image/png" href="assets/icons/linguae.png" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1e1914; background: #f7f3eb; }
+    h1, h2 { color: #1b6462; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 1.5rem; font-size: 0.9rem; }
+    .topbar a { color: #1b6462; text-decoration: none; font-weight: 600; }
+    .topbar a:hover { text-decoration: underline; }
+    .lang-switch { display: inline-flex; gap: 4px; background: #efeae0; border: 1px solid #d5cab8; border-radius: 99px; padding: 3px; }
+    .lang-switch button { border: none; background: transparent; color: #665c50; font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 99px; cursor: pointer; }
+    .lang-switch button.active { background: #1b6462; color: #ffffff; }
+    .meta { color: #665c50; font-size: 0.9rem; }
+    a { color: #1b6462; }
+    footer { margin-top: 2.5rem; text-align: center; color: #665c50; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a id="backLink" href="linguae.html">← Linguae</a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button id="btn-en" class="active" type="button" onclick="setPolicyLang('en')">EN</button>
+      <button id="btn-fr" type="button" onclick="setPolicyLang('fr')">FR</button>
+    </div>
+  </div>
+
+  <section id="lang-en">
+    <h1>Linguae — Privacy Policy</h1>
+    <p class="meta">Last updated: December 14, 2026 · Developer: Indie Atelier · App: Linguae</p>
+
+    <h2>1. Data Collection</h2>
+    <p>Indie Atelier does not collect, sell, or share personal data for advertising or analytics. Linguae contains no ads, no third-party tracking SDKs, and requires no account.</p>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>Your imported textbooks and files (PDF, photos, Anki, CSV, JSON), flashcards, spaced-repetition study progress, audio cache, and preferences are stored solely on your device.</p>
+
+    <h2>3. Camera &amp; Photo Library Access</h2>
+    <p>Camera and photo access is requested only when you choose to photograph or import textbook pages. Images are processed locally by default, or sent to Google Gemini Vision only if you explicitly enable and trigger cloud OCR.</p>
+
+    <h2>4. Optional Network &amp; Cloud Services</h2>
+    <p>Core study features and local OCR/VITS voices run offline on your device. External network requests occur only when you explicitly use optional features:</p>
+    <ul>
+      <li><strong>Google Gemini Vision (optional):</strong> if you choose cloud OCR instead of local OCR, the selected page image is sent to Google's Gemini API for text extraction, subject to Google's privacy policy.</li>
+      <li><strong>Google Cloud Chirp 3 HD (optional):</strong> if you choose studio cloud voices instead of local VITS voices, the selected text is sent to Google Cloud Text-to-Speech to synthesize audio, subject to Google Cloud's privacy policy.</li>
+      <li><strong>Starter Courses &amp; Voice Models (optional):</strong> downloaded from GitHub Releases or model repositories only when you explicitly request them.</li>
+    </ul>
+
+    <h2>5. Data Deletion</h2>
+    <p>Because your library and study history are stored locally, uninstalling Linguae or clearing its storage in system settings permanently deletes all app data.</p>
+
+    <h2>6. Contact</h2>
+    <p>For questions about this policy: <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a></p>
+  </section>
+
+  <section id="lang-fr" style="display:none;">
+    <h1>Linguae — Politique de confidentialité</h1>
+    <p class="meta">Dernière mise à jour : 14 décembre 2026 · Développeur : Indie Atelier · Application : Linguae</p>
+
+    <h2>1. Données collectées</h2>
+    <p>Indie Atelier ne collecte, ne vend et ne partage aucune donnée personnelle à des fins publicitaires ou analytiques. Linguae est 100 % sans publicité, sans traceur tiers et sans création de compte.</p>
+
+    <h2>2. Stockage local sur l'appareil</h2>
+    <p>Vos manuels et fichiers importés (PDF, photos, Anki, CSV, JSON), cartes de révision, progression (répétition espacée), cache audio et préférences sont stockés exclusivement en local sur votre appareil.</p>
+
+    <h2>3. Accès à l'appareil photo et aux photos</h2>
+    <p>L'accès à l'appareil photo ou à la galerie n'est demandé que lorsque vous choisissez de photographier ou d'importer des pages de manuel. Les images sont traitées en local par défaut, ou envoyées à Google Gemini Vision uniquement si vous activez et déclenchez explicitement l'OCR cloud.</p>
+
+    <h2>4. Services réseau et cloud optionnels</h2>
+    <p>Les fonctionnalités d'étude principales, l'OCR local et les voix VITS locales fonctionnent hors ligne sur votre appareil. Des connexions réseau n'ont lieu que lorsque vous utilisez explicitement des options dédiées :</p>
+    <ul>
+      <li><strong>Google Gemini Vision (optionnel) :</strong> si vous choisissez l'OCR cloud plutôt que l'OCR local, l'image de la page sélectionnée est envoyée à l'API Google Gemini pour en extraire le texte, conformément à la politique de confidentialité de Google.</li>
+      <li><strong>Google Cloud Chirp 3 HD (optionnel) :</strong> si vous choisissez les voix studio cloud plutôt que les voix locales VITS, le texte sélectionné est envoyé à Google Cloud Text-to-Speech pour générer l'audio, conformément à la politique de confidentialité de Google Cloud.</li>
+      <li><strong>Cours de démarrage et modèles vocaux (optionnels) :</strong> téléchargés depuis GitHub Releases ou les dépôts de modèles uniquement sur votre demande explicite.</li>
+    </ul>
+
+    <h2>5. Suppression des données</h2>
+    <p>Votre bibliothèque et votre historique étant stockés en local, la désinstallation de Linguae ou l'effacement de son stockage dans les paramètres système supprime intégralement vos données.</p>
+
+    <h2>6. Contact</h2>
+    <p>Pour toute question concernant cette politique : <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a></p>
+  </section>
+
+  <footer>
+    Linguae — Indie Atelier · <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a>
+  </footer>
+
+  <script>
+    function setPolicyLang(lang) {
+      const isFr = lang === "fr";
+      document.documentElement.lang = isFr ? "fr" : "en";
+      document.getElementById("lang-en").style.display = isFr ? "none" : "block";
+      document.getElementById("lang-fr").style.display = isFr ? "block" : "none";
+      document.getElementById("btn-en").classList.toggle("active", !isFr);
+      document.getElementById("btn-fr").classList.toggle("active", isFr);
+    }
+    (function () {
+      let saved = "";
+      try { saved = localStorage.getItem("indie_atelier_lang") || ""; } catch {}
+      const nav = (navigator.language || "").toLowerCase();
+      if (saved === "fr" || (!saved && nav.startsWith("fr"))) {
+        setPolicyLang("fr");
+      }
+    })();
+  </script>
+</body>
+</html>

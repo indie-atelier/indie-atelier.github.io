@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Easy Strings — Privacy Policy</title>
+  <link rel="icon" type="image/svg+xml" href="assets/indie-atelier-icon.svg" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1e1914; background: #f7f3eb; }
+    h1, h2 { color: #b84a27; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 1.5rem; font-size: 0.9rem; }
+    .topbar a { color: #b84a27; text-decoration: none; font-weight: 600; }
+    .topbar a:hover { text-decoration: underline; }
+    .lang-switch { display: inline-flex; gap: 4px; background: #efeae0; border: 1px solid #d5cab8; border-radius: 99px; padding: 3px; }
+    .lang-switch button { border: none; background: transparent; color: #665c50; font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 99px; cursor: pointer; }
+    .lang-switch button.active { background: #b84a27; color: #ffffff; }
+    .meta { color: #665c50; font-size: 0.9rem; }
+    a { color: #b84a27; }
+    footer { margin-top: 2.5rem; text-align: center; color: #665c50; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a id="backLink" href="easystrings.html">← Easy Strings</a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button id="btn-en" class="active" type="button" onclick="setPolicyLang('en')">EN</button>
+      <button id="btn-fr" type="button" onclick="setPolicyLang('fr')">FR</button>
+    </div>
+  </div>
+
+  <section id="lang-en">
+    <h1>Easy Strings — Privacy Policy</h1>
+    <p class="meta">Last updated: December 14, 2026 · Developer: Indie Atelier · App: Easy Strings</p>
+
+    <h2>1. Data Collection</h2>
+    <p>Indie Atelier does not collect, sell, or share personal data for advertising or analytics. Easy Strings contains no ads, no third-party tracking SDKs, and requires no account.</p>
+
+    <h2>2. Microphone Access</h2>
+    <p>Easy Strings requests microphone access only when you explicitly use microphone calibration, real-time pitch/note tracking, or WAV guitar take recording. Audio from the microphone is processed locally on your device and any recorded takes are stored solely on your device.</p>
+
+    <h2>3. Local Files &amp; On-Device Storage</h2>
+    <p>Imported audio files (MP3, WAV, FLAC), separated stems, chords/tabs, recorded WAV takes, and preferences are stored exclusively on your device. No audio or user content is uploaded to any external server.</p>
+
+    <h2>4. Network Connections</h2>
+    <p>Core features run completely offline on your device. Optional downloads (such as NVIDIA CUDA GPU acceleration libraries on Windows PC) are initiated only when you explicitly choose to install them.</p>
+
+    <h2>5. Data Deletion</h2>
+    <p>Because all data is stored locally, uninstalling Easy Strings or clearing its app storage in your system settings permanently deletes all app data.</p>
+
+    <h2>6. Contact</h2>
+    <p>For questions about this policy: <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a></p>
+  </section>
+
+  <section id="lang-fr" style="display:none;">
+    <h1>Easy Strings — Politique de confidentialité</h1>
+    <p class="meta">Dernière mise à jour : 14 décembre 2026 · Développeur : Indie Atelier · Application : Easy Strings</p>
+
+    <h2>1. Données collectées</h2>
+    <p>Indie Atelier ne collecte, ne vend et ne partage aucune donnée personnelle à des fins publicitaires ou analytiques. Easy Strings est 100 % sans publicité, sans traceur tiers et sans création de compte.</p>
+
+    <h2>2. Accès au microphone</h2>
+    <p>Easy Strings demande l'accès au microphone uniquement lorsque vous utilisez le calibrage micro, le suivi de jeu en direct ou l'enregistrement de prises guitare WAV. Le flux audio du microphone est traité localement sur votre appareil et vos prises enregistrées restent stockées exclusivement en local.</p>
+
+    <h2>3. Fichiers et stockage local</h2>
+    <p>Les morceaux importés (MP3, WAV, FLAC), pistes séparées, grilles/tablatures, prises WAV et préférences sont conservés uniquement sur votre appareil. Aucun fichier audio ni contenu utilisateur n'est envoyé vers un serveur externe.</p>
+
+    <h2>4. Connexions réseau</h2>
+    <p>Les fonctionnalités principales fonctionnent entièrement hors ligne sur votre appareil. Les téléchargements optionnels (comme l'accélération GPU NVIDIA CUDA sur PC Windows) ne sont déclenchés que si vous choisissez explicitement de les installer.</p>
+
+    <h2>5. Suppression des données</h2>
+    <p>Toutes les données étant locales, la désinstallation d'Easy Strings ou l'effacement de son stockage dans les paramètres système supprime intégralement vos données.</p>
+
+    <h2>6. Contact</h2>
+    <p>Pour toute question concernant cette politique : <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a></p>
+  </section>
+
+  <footer>
+    Easy Strings — Indie Atelier · <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a>
+  </footer>
+
+  <script>
+    function setPolicyLang(lang) {
+      const isFr = lang === "fr";
+      document.documentElement.lang = isFr ? "fr" : "en";
+      document.getElementById("lang-en").style.display = isFr ? "none" : "block";
+      document.getElementById("lang-fr").style.display = isFr ? "block" : "none";
+      document.getElementById("btn-en").classList.toggle("active", !isFr);
+      document.getElementById("btn-fr").classList.toggle("active", isFr);
+    }
+    (function () {
+      let saved = "";
+      try { saved = localStorage.getItem("indie_atelier_lang") || ""; } catch {}
+      const nav = (navigator.language || "").toLowerCase();
+      if (saved === "fr" || (!saved && nav.startsWith("fr"))) {
+        setPolicyLang("fr");
+      }
+    })();
+  </script>
+</body>
+</html>
