@@ -86,7 +86,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Privacy Policy",
     appTag: "Android · Windows · Linux · Theater Rehearsal",
-    heroTagline: "Import scripts from PDF, text files (TXT, DOCX, etc.), pictures, or your camera, pick your character, and rehearse with automatic partner cues and prompter mode — free, ad-free, and offline after a one-time voice model download.",
+    heroTagline: "Import scripts from PDF, text files (TXT, DOCX, etc.), pictures, or your camera, pick your character, and rehearse with automatic partner cues and prompter mode.",
     btnAndroid: "Android · Closed Test",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -108,7 +108,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback on Tiradia",
     androidMailSub: "Android Closed Test - Tiradia",
     androidMailBody: "Hello,\n\nI would like to test Tiradia on Android.\nThe email address linked to my Google Play Store account is: ",
-    rights: "All rights reserved."
+    rights: "All rights reserved.",
+    footerFree: "Free & ad-free software."
   },
   fr: {
     pageTitle: "Tiradia — Répétition théâtrale · Répliques et mémorisation",
@@ -118,7 +119,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Retours",
     navPrivacy: "Confidentialité",
     appTag: "Android · Windows · Linux · Répétition théâtrale",
-    heroTagline: "Importez vos textes depuis un PDF, un fichier texte (TXT, DOCX, etc.), une photo ou la caméra, choisissez votre personnage et répétez avec des répliques automatiques et un mode souffleur — gratuit, sans pub et hors ligne après téléchargement unique des voix.",
+    heroTagline: "Importez vos textes depuis un PDF, un fichier texte (TXT, DOCX, etc.), une photo ou la caméra, choisissez votre personnage et répétez avec des répliques automatiques et un mode souffleur.",
     btnAndroid: "Android · Test fermé",
     btnWin: "Windows (.exe · 77 Mo)",
     btnLinuxDeb: "Linux (.deb · 190 Mo)",
@@ -140,7 +141,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Retour sur Tiradia",
     androidMailSub: "Test fermé Android - Tiradia",
     androidMailBody: "Bonjour,\n\nJe souhaite tester Tiradia sur Android.\nL'adresse email liée à mon compte Google Play Store est : ",
-    rights: "Tous droits réservés."
+    rights: "Tous droits réservés.",
+    footerFree: "Logiciels gratuits et sans publicité."
   },
   ko: {
     pageTitle: "Tiradia — 연극 리허설 · 대사 및 큐 암기",
@@ -150,7 +152,7 @@ window.TIRADIA_I18N = {
     navFeedback: "피드백",
     navPrivacy: "개인정보 처리방침",
     appTag: "Android · Windows · Linux · 연극 리허설",
-    heroTagline: "PDF, 텍스트(TXT, DOCX 등), 사진 또는 카메라로 대본을 가져오고 배역을 선택한 뒤 자동 상대 대사와 프롬프터 모드로 연습하세요 — 무료, 광고 없음, 최초 음성 다운로드 후 오프라인 지원.",
+    heroTagline: "PDF, 텍스트(TXT, DOCX 등), 사진 또는 카메라로 대본을 가져오고 배역을 선택한 뒤 자동 상대 대사와 프롬프터 모드로 연습하세요.",
     btnAndroid: "Android · 비공개 테스트",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -172,7 +174,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradia 피드백",
     androidMailSub: "Android 비공개 테스트 - Tiradia",
     androidMailBody: "안녕하세요,\n\nAndroid에서 Tiradia를 테스트해보고 싶습니다.\nGoogle Play 스토어 계정에 연결된 이메일 주소는 다음과 같습니다: ",
-    rights: "All rights reserved."
+    rights: "All rights reserved.",
+    footerFree: "무료 및 광고 없는 소프트웨어."
   },
   es: {
     pageTitle: "Tiradia — Ensayo teatral · Memorización de líneas y pies",
@@ -182,7 +185,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Comentarios",
     navPrivacy: "Privacidad",
     appTag: "Android · Windows · Linux · Ensayo teatral",
-    heroTagline: "Importa guiones desde PDF, texto (TXT, DOCX, etc.), fotos o tu cámara, elige tu personaje y ensaya con pies automáticos y modo apuntador — gratis, sin anuncios y sin conexión tras descargar las voces.",
+    heroTagline: "Importa guiones desde PDF, texto (TXT, DOCX, etc.), fotos o tu cámara, elige tu personaje y ensaya con pies automáticos y modo apuntador.",
     btnAndroid: "Android · Prueba cerrada",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -204,7 +207,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Comentarios sobre Tiradia",
     androidMailSub: "Prueba cerrada Android - Tiradia",
     androidMailBody: "Hola,\n\nMe gustaría probar Tiradia en Android.\nEl correo electrónico vinculado a mi cuenta de Google Play Store es: ",
-    rights: "Todos los derechos reservados."
+    rights: "Todos los derechos reservados.",
+    footerFree: "Software gratuito y sin anuncios."
   },
   pt: {
     pageTitle: "Tiradia — Ensaio teatral · Memorização de falas e deixas",
@@ -214,7 +218,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Privacidade",
     appTag: "Android · Windows · Linux · Ensaio teatral",
-    heroTagline: "Importe roteiros de PDF, texto (TXT, DOCX, etc.), fotos ou câmera, escolha seu personagem e ensaie com deixas automáticas e modo ponto — grátis, sem anúncios e offline após baixar as vozes.",
+    heroTagline: "Importe roteiros de PDF, texto (TXT, DOCX, etc.), fotos ou câmera, escolha seu personagem e ensaie com deixas automáticas e modo ponto.",
     btnAndroid: "Android · Teste fechado",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -236,7 +240,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback sobre o Tiradia",
     androidMailSub: "Teste Fechado Android - Tiradia",
     androidMailBody: "Olá,\n\nGostaria de testar o Tiradia no Android.\nO e-mail vinculado à minha conta da Google Play Store é: ",
-    rights: "Todos os direitos reservados."
+    rights: "Todos os direitos reservados.",
+    footerFree: "Software gratuito e sem anúncios."
   },
   de: {
     pageTitle: "Tiradia — Theaterprobe · Text- & Stichwort-Training",
@@ -246,7 +251,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Datenschutz",
     appTag: "Android · Windows · Linux · Theaterprobe",
-    heroTagline: "Importiere Skripte aus PDF, Textdateien (TXT, DOCX usw.), Fotos oder der Kamera, wähle deine Rolle und probe mit automatischen Stichworten und Souffleur-Modus — kostenlos, werbefrei und offline nach einmaligem Stimmen-Download.",
+    heroTagline: "Importiere Skripte aus PDF, Textdateien (TXT, DOCX usw.), Fotos oder der Kamera, wähle deine Rolle und probe mit automatischen Stichworten und Souffleur-Modus.",
     btnAndroid: "Android · Geschlossener Test",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -268,7 +273,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback zu Tiradia",
     androidMailSub: "Geschlossener Android-Test - Tiradia",
     androidMailBody: "Hallo,\n\nich möchte Tiradia auf Android testen.\nDie mit meinem Google-Play-Store-Konto verknüpfte E-Mail-Adresse lautet: ",
-    rights: "Alle Rechte vorbehalten."
+    rights: "Alle Rechte vorbehalten.",
+    footerFree: "Kostenlose & werbefreie Software."
   },
   it: {
     pageTitle: "Tiradia — Prove teatrali · Battute e memorizzazione",
@@ -278,7 +284,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Privacy",
     appTag: "Android · Windows · Linux · Prove teatrali",
-    heroTagline: "Importa copioni da PDF, file di testo (TXT, DOCX, ecc.), foto o fotocamera, scegli il tuo personaggio e prova con battute automatiche e modalità suggeritore — gratuito, senza pubblicità e offline dopo il download delle voci.",
+    heroTagline: "Importa copioni da PDF, file di testo (TXT, DOCX, ecc.), foto o fotocamera, scegli il tuo personaggio e prova con battute automatiche e modalità suggeritore.",
     btnAndroid: "Android · Test chiuso",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -300,7 +306,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback su Tiradia",
     androidMailSub: "Test chiuso Android - Tiradia",
     androidMailBody: "Ciao,\n\nvorrei testare Tiradia su Android.\nL'indirizzo email collegato al mio account Google Play Store è: ",
-    rights: "Tutti i diritti riservati."
+    rights: "Tutti i diritti riservati.",
+    footerFree: "Software gratuito e senza pubblicità."
   },
   ru: {
     pageTitle: "Tiradia — Театральные репетиции · Заучивание реплик и ролей",
@@ -310,7 +317,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Обратная связь",
     navPrivacy: "Конфиденциальность",
     appTag: "Android · Windows · Linux · Театральные репетиции",
-    heroTagline: "Импортируйте сценарии из PDF, текстовых файлов (TXT, DOCX и др.), фото или камеры, выберите своего персонажа и репетируйте с автоматической подачей реплик и режимом суфлёра — бесплатно, без рекламы и офлайн.",
+    heroTagline: "Импортируйте сценарии из PDF, текстовых файлов (TXT, DOCX и др.), фото или камеры, выберите своего персонажа и репетируйте с автоматической подачей реплик и режимом суфлёра.",
     btnAndroid: "Android · Закрытый тест",
     btnWin: "Windows (.exe · 77 МБ)",
     btnLinuxDeb: "Linux (.deb · 190 МБ)",
@@ -332,7 +339,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Отзыв о Tiradia",
     androidMailSub: "Закрытое тестирование Android - Tiradia",
     androidMailBody: "Здравствуйте,\n\nЯ хотел(а) бы протестировать Tiradia на Android.\nEmail, привязанный к моему аккаунту Google Play Store: ",
-    rights: "Все права защищены."
+    rights: "Все права защищены.",
+    footerFree: "Бесплатное ПО без рекламы."
   },
   ja: {
     pageTitle: "Tiradia — 演劇稽古 · セリフ暗記＆掛け合い練習",
@@ -342,7 +350,7 @@ window.TIRADIA_I18N = {
     navFeedback: "フィードバック",
     navPrivacy: "プライバシーポリシー",
     appTag: "Android · Windows · Linux · 演劇稽古",
-    heroTagline: "PDF、テキスト（TXT、DOCXなど）、写真やカメラから台本を取り込み、自分の役を選んで自動相手役読み上げやプロンプターモードで稽古 — 無料、広告なし、音声DL後はオフライン対応。",
+    heroTagline: "PDF、テキスト（TXT、DOCXなど）、写真やカメラから台本を取り込み、自分の役を選んで自動相手役読み上げやプロンプターモードで稽古。",
     btnAndroid: "Android · クローズドテスト",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -364,7 +372,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradiaへのフィードバック",
     androidMailSub: "Android クローズドテスト - Tiradia",
     androidMailBody: "こんにちは。\n\nAndroidでTiradiaをテストしたいです。\nGoogle Playストアのアカウントに紐づくメールアドレスは以下の通りです：",
-    rights: "All rights reserved."
+    rights: "All rights reserved.",
+    footerFree: "無料・広告なしのソフトウェア。"
   },
   "zh-Hans": {
     pageTitle: "Tiradia — 戏剧排练 · 台词背诵与自动搭戏",
@@ -374,7 +383,7 @@ window.TIRADIA_I18N = {
     navFeedback: "反馈建议",
     navPrivacy: "隐私政策",
     appTag: "Android · Windows · Linux · 戏剧排练",
-    heroTagline: "从 PDF、文本文件（TXT、DOCX 等）、照片或相机导入剧本，选择您的角色，使用自动搭戏和提词器模式排练 —— 免费、无广告，下载一次语音模型后即可离线使用。",
+    heroTagline: "从 PDF、文本文件（TXT、DOCX 等）、照片或相机导入剧本，选择您的角色，使用自动搭戏和提词器模式排练。",
     btnAndroid: "Android · 封闭测试",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -396,7 +405,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "关于 Tiradia 的反馈",
     androidMailSub: "Android 封闭测试 - Tiradia",
     androidMailBody: "您好，\n\n我希望在 Android 上测试 Tiradia。\n我绑定 Google Play 商店账号的邮箱是：",
-    rights: "保留所有权利。"
+    rights: "保留所有权利。",
+    footerFree: "免费且无广告的软件。"
   },
   "zh-Hant": {
     pageTitle: "Tiradia — 戲劇排練 · 台詞背誦與自動對戲",
@@ -406,7 +416,7 @@ window.TIRADIA_I18N = {
     navFeedback: "意見回饋",
     navPrivacy: "隱私權政策",
     appTag: "Android · Windows · Linux · 戲劇排練",
-    heroTagline: "從 PDF、文字檔（TXT、DOCX 等）、照片或相機匯入劇本，選擇您的角色，透過自動對戲與提詞機模式排練 —— 免費、無廣告，下載一次語音模型後即可離線使用。",
+    heroTagline: "從 PDF、文字檔（TXT、DOCX 等）、照片或相機匯入劇本，選擇您的角色，透過自動對戲與提詞機模式排練。",
     btnAndroid: "Android · 封閉測試",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -428,7 +438,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "關於 Tiradia 的回饋",
     androidMailSub: "Android 封閉測試 - Tiradia",
     androidMailBody: "您好，\n\n我希望在 Android 上測試 Tiradia。\n我綁定 Google Play 商店帳號的電子郵件是：",
-    rights: "保留所有權利。"
+    rights: "保留所有權利。",
+    footerFree: "免費且無廣告的軟體。"
   },
   hi: {
     pageTitle: "Tiradia — थिएटर रिहर्सल · संवाद और क्यू याद करना",
@@ -438,7 +449,7 @@ window.TIRADIA_I18N = {
     navFeedback: "फ़ीडबैक",
     navPrivacy: "गोपनीयता नीति",
     appTag: "Android · Windows · Linux · थिएटर रिहर्सल",
-    heroTagline: "PDF, टेक्स्ट (TXT, DOCX आदि), फ़ोटो या कैमरे से स्क्रिप्ट इम्पोर्ट करें, अपना किरदार चुनें और ऑटोमैटिक पार्टनर क्यू व प्रॉम्प्टर मोड के साथ रिहर्सल करें — मुफ़्त, विज्ञापन-मुक्त और ऑफ़लाइन।",
+    heroTagline: "PDF, टेक्स्ट (TXT, DOCX आदि), फ़ोटो या कैमरे से स्क्रिप्ट इम्पोर्ट करें, अपना किरदार चुनें और ऑटोमैटिक पार्टनर क्यू व प्रॉम्प्टर मोड के साथ रिहर्सल करें.",
     btnAndroid: "Android · क्लोज्ड टेस्ट",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -460,7 +471,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradia पर फ़ीडबैक",
     androidMailSub: "Android क्लोज्ड टेस्ट - Tiradia",
     androidMailBody: "नमस्ते,\n\nमैं Android पर Tiradia का परीक्षण करना चाहता हूँ।\nमेरे Google Play Store खाते से जुड़ा ईमेल पता है: ",
-    rights: "सर्वाधिकार सुरक्षित।"
+    rights: "सर्वाधिकार सुरक्षित।",
+    footerFree: "मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर।"
   },
   id: {
     pageTitle: "Tiradia — Latihan Teater · Menghafal Dialog & Isyarat",
@@ -470,7 +482,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Masukan",
     navPrivacy: "Kebijakan Privasi",
     appTag: "Android · Windows · Linux · Latihan Teater",
-    heroTagline: "Impor naskah dari PDF, file teks (TXT, DOCX, dll.), foto, atau kamera, pilih karakter Anda, dan berlatih dengan isyarat lawan main otomatis serta mode prompter — gratis, tanpa iklan, dan offline setelah unduhan suara.",
+    heroTagline: "Impor naskah dari PDF, file teks (TXT, DOCX, dll.), foto, atau kamera, pilih karakter Anda, dan berlatih dengan isyarat lawan main otomatis serta mode prompter.",
     btnAndroid: "Android · Uji Tertutup",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -492,7 +504,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Masukan untuk Tiradia",
     androidMailSub: "Uji Tertutup Android - Tiradia",
     androidMailBody: "Halo,\n\nSaya ingin mencoba Tiradia di Android.\nAlamat email yang terhubung ke akun Google Play Store saya adalah: ",
-    rights: "Hak cipta dilindungi."
+    rights: "Hak cipta dilindungi.",
+    footerFree: "Perangkat lunak gratis & tanpa iklan."
   },
   vi: {
     pageTitle: "Tiradia — Tập kịch · Học thuộc lời thoại & Bắt nhịp",
@@ -502,7 +515,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Phản hồi",
     navPrivacy: "Chính sách bảo mật",
     appTag: "Android · Windows · Linux · Tập kịch",
-    heroTagline: "Nhập kịch bản từ PDF, tệp văn bản (TXT, DOCX, v.v.), ảnh hoặc máy ảnh, chọn nhân vật của bạn và luyện tập với lời thoại bạn diễn tự động cùng chế độ nhắc thoại — miễn phí, không quảng cáo, ngoại tuyến.",
+    heroTagline: "Nhập kịch bản từ PDF, tệp văn bản (TXT, DOCX, v.v.), ảnh hoặc máy ảnh, chọn nhân vật của bạn và luyện tập với lời thoại bạn diễn tự động cùng chế độ nhắc thoại.",
     btnAndroid: "Android · Thử nghiệm kín",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -524,7 +537,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Phản hồi về Tiradia",
     androidMailSub: "Thử nghiệm kín Android - Tiradia",
     androidMailBody: "Xin chào,\n\nTôi muốn thử nghiệm Tiradia trên Android.\nĐịa chỉ email liên kết với tài khoản Google Play Store của tôi là: ",
-    rights: "Bảo lưu mọi quyền."
+    rights: "Bảo lưu mọi quyền.",
+    footerFree: "Phần mềm miễn phí & không quảng cáo."
   },
   th: {
     pageTitle: "Tiradia — ซ้อมละครเวที · ท่องบทและจับจังหวะคิว",
@@ -534,7 +548,7 @@ window.TIRADIA_I18N = {
     navFeedback: "ข้อเสนอแนะ",
     navPrivacy: "นโยบายความเป็นส่วนตัว",
     appTag: "Android · Windows · Linux · ซ้อมละครเวที",
-    heroTagline: "นำเข้าบทจาก PDF, ไฟล์ข้อความ (TXT, DOCX ฯลฯ), รูปภาพ หรือกล้อง เลือกตัวละครของคุณ แล้วซ้อมด้วยเสียงอ่านบทคู่สนทนาอัตโนมัติและโหมดบอกบท — ฟรี ไม่มีโฆษณา และใช้ออฟไลน์ได้",
+    heroTagline: "นำเข้าบทจาก PDF, ไฟล์ข้อความ (TXT, DOCX ฯลฯ), รูปภาพ หรือกล้อง เลือกตัวละครของคุณ แล้วซ้อมด้วยเสียงอ่านบทคู่สนทนาอัตโนมัติและโหมดบอกบท.",
     btnAndroid: "Android · ทดสอบแบบปิด",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -556,7 +570,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "ข้อเสนอแนะเกี่ยวกับ Tiradia",
     androidMailSub: "การทดสอบแบบปิด Android - Tiradia",
     androidMailBody: "สวัสดี,\n\nฉันต้องการทดสอบ Tiradia บน Android\nอีเมลที่เชื่อมกับบัญชี Google Play Store ของฉันคือ: ",
-    rights: "สงวนลิขสิทธิ์"
+    rights: "สงวนลิขสิทธิ์",
+    footerFree: "ซอฟต์แวร์ฟรีและไม่มีโฆษณา"
   },
   fil: {
     pageTitle: "Tiradia — Theater Rehearsal · Pagsasaulo ng Linya at Cue",
@@ -566,7 +581,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Patakaran sa Privacy",
     appTag: "Android · Windows · Linux · Theater Rehearsal",
-    heroTagline: "Mag-import ng script mula sa PDF, text file (TXT, DOCX, atbp.), larawan, o kamera, piliin ang iyong karakter, at mag-ensayo gamit ang awtomatikong partner cues at prompter mode — libre, walang ad, at offline.",
+    heroTagline: "Mag-import ng script mula sa PDF, text file (TXT, DOCX, atbp.), larawan, o kamera, piliin ang iyong karakter, at mag-ensayo gamit ang awtomatikong partner cues at prompter mode.",
     btnAndroid: "Android · Closed Test",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -588,7 +603,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback sa Tiradia",
     androidMailSub: "Android Closed Test - Tiradia",
     androidMailBody: "Kumusta,\n\nGusto kong subukan ang Tiradia sa Android.\nAng email address na naka-link sa aking Google Play Store account ay: ",
-    rights: "Nakalaan ang lahat ng karapatan."
+    rights: "Nakalaan ang lahat ng karapatan.",
+    footerFree: "Libre at walang ads na software."
   },
   tr: {
     pageTitle: "Tiradia — Tiyatro Provası · Replik ve Sufle Ezberleme",
@@ -598,7 +614,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Geri bildirim",
     navPrivacy: "Gizlilik Politikası",
     appTag: "Android · Windows · Linux · Tiyatro Provası",
-    heroTagline: "PDF, metin dosyaları (TXT, DOCX vb.), fotoğraflar veya kameradan senaryo aktarın, karakterinizi seçin ve otomatik partner replikleri ile suflör modunda prova yapın — ücretsiz, reklamsız ve çevrimdışı.",
+    heroTagline: "PDF, metin dosyaları (TXT, DOCX vb.), fotoğraflar veya kameradan senaryo aktarın, karakterinizi seçin ve otomatik partner replikleri ile suflör modunda prova yapın.",
     btnAndroid: "Android · Kapalı Test",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -620,7 +636,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Tiradia Geri Bildirimi",
     androidMailSub: "Android Kapalı Test - Tiradia",
     androidMailBody: "Merhaba,\n\nTiradia'yı Android'de test etmek istiyorum.\nGoogle Play Store hesabıma bağlı e-posta adresi: ",
-    rights: "Tüm hakları saklıdır."
+    rights: "Tüm hakları saklıdır.",
+    footerFree: "Ücretsiz ve reklamsız yazılım."
   },
   pl: {
     pageTitle: "Tiradia — Próby teatralne · Nauka tekstu i kwestii",
@@ -630,7 +647,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Opinie",
     navPrivacy: "Prywatność",
     appTag: "Android · Windows · Linux · Próby teatralne",
-    heroTagline: "Importuj scenariusze z PDF, plików tekstowych (TXT, DOCX itd.), zdjęć lub aparatu, wybierz swoją postać i ćwicz z automatycznymi kwestiami partnerów oraz trybem suflera — za darmo, bez reklam i offline.",
+    heroTagline: "Importuj scenariusze z PDF, plików tekstowych (TXT, DOCX itd.), zdjęć lub aparatu, wybierz swoją postać i ćwicz z automatycznymi kwestiami partnerów oraz trybem suflera.",
     btnAndroid: "Android · Zamknięte testy",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -652,7 +669,8 @@ window.TIRADIA_I18N = {
     fbMailSub: "Opinia o Tiradia",
     androidMailSub: "Zamknięte testy Android - Tiradia",
     androidMailBody: "Cześć,\n\nChciałbym przetestować Tiradia na Androidzie.\nAdres e-mail powiązany z moim kontem Google Play Store to: ",
-    rights: "Wszelkie prawa zastrzeżone."
+    rights: "Wszelkie prawa zastrzeżone.",
+    footerFree: "Darmowe oprogramowanie bez reklam."
   },
   nl: {
     pageTitle: "Tiradia — Theaterrepetitie · Tekst & cues uit het hoofd leren",
@@ -662,7 +680,7 @@ window.TIRADIA_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Privacybeleid",
     appTag: "Android · Windows · Linux · Theaterrepetitie",
-    heroTagline: "Importeer scripts uit PDF, tekstbestanden (TXT, DOCX, enz.), foto's of je camera, kies je personage en repeteer met automatische tegenspelers en souffleurmodus — gratis, zonder reclame en offline na eenmalige stemdownload.",
+    heroTagline: "Importeer scripts uit PDF, tekstbestanden (TXT, DOCX, enz.), foto's of je camera, kies je personage en repeteer met automatische tegenspelers en souffleurmodus.",
     btnAndroid: "Android · Gesloten test",
     btnWin: "Windows (.exe · 77 MB)",
     btnLinuxDeb: "Linux (.deb · 190 MB)",
@@ -684,6 +702,7 @@ window.TIRADIA_I18N = {
     fbMailSub: "Feedback over Tiradia",
     androidMailSub: "Android Gesloten Test - Tiradia",
     androidMailBody: "Hallo,\n\nIk wil graag Tiradia testen op Android.\nHet e-mailadres dat aan mijn Google Play Store-account is gekoppeld is: ",
-    rights: "Alle rechten voorbehouden."
+    rights: "Alle rechten voorbehouden.",
+    footerFree: "Gratis & reclamevrije software."
   }
 };

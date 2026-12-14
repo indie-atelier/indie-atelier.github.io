@@ -6,7 +6,7 @@
   "ajiF2": "KataGo AI 복기 분석, 인터랙티브 2D 기보 트리, 마크업, SGF 코멘트 및 기보 내보내기(PNG, JPEG, PDF)",
   "ajiF3": "매일 업데이트되는 프로 기보 라이브러리 + 오프라인 사활(Tsumego) 및 연습 문제",
   "ajiF4": "무료·광고 없음, Android, Windows, Linux에서 오프라인 동작",
-  "snTag": "오프라인 노래방 · 보컬 분리 & 싱크 가사 (.lrc)",
+  "snTag": "노래방 · 보컬 분리 & 싱크 가사 (.lrc)",
   "snF1": "MP3, WAV, M4A, FLAC 음원을 기기에서 바로 반주와 보컬로 분리",
   "snF2": "정확한 줄 단위 싱크 가사 (LRCLIB / NetEase 검색 또는 로컬 생성)",
   "snF3": "원탭 4가지 오디오 모드(노래방, 가이드, 전체, 보컬) 및 실시간 가사 싱크 조절",
@@ -32,7 +32,7 @@
   "mailSubGen": "Android 내부 테스트 요청 - Indie Atelier",
   "mailBodyGen": "안녕하세요,\n\nIndie Atelier Android 앱 내부 테스트를 신청합니다.\n제 Google Play 스토어 계정 이메일 주소는 다음과 같습니다: ",
   "heroTitle5": "당신의 열정을 위해 만든 전문 도구",
-  "heroSub5": "바둑, 기타, 외국어, 노래, 연극 연습 — 광고 없는 무료 앱.",
+  "heroSub5": "바둑, 기타, 외국어, 노래, 연극 연습.",
   "esTag": "기타 · 5트랙 분리, 프렛보드 & 타브 악보",
   "esF1": "MP3, WAV, FLAC에서 기타, 보컬, 베이스, 드럼, 피아노를 오프라인으로 분리",
   "esF2": "실시간 프렛보드, 동기화된 리듬 악보 & 6현 타브 + 코드 탐색기",
@@ -43,5 +43,6 @@
   "liF3": "플래시카드, 퀴즈, 짝 맞추기, 받아쓰기, 문법, 반복 듣기 및 일일 간격 반복 학습",
   "discoverApp": "자세히 보기 →",
   "comingSoon": "⏳ 출시 예정 (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: \"추가 정보\" → \"실행\"을 클릭하세요."
+  "smartscreenNote": "Windows SmartScreen: \"추가 정보\" → \"실행\"을 클릭하세요.",
+  "footerFree": "무료 및 광고 없는 소프트웨어."
 }

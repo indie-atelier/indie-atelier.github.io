@@ -402,7 +402,7 @@
   <section class="hero">
     <div class="hero-pill">Windows · Linux · Android</div>
     <h1 data-i18n-html="heroTitle5">Des outils pensés pour vos passions</h1>
-    <p data-i18n="heroSub5">Jeu de go, guitare, langues, chant et théâtre — gratuits et sans publicité</p>
+    <p data-i18n="heroSub5">Jeu de go, guitare, langues, chant et théâtre</p>
   </section>
 
   <main class="container">
@@ -533,7 +533,7 @@
           <img class="app-icon" src="assets/icons/singnote.png" alt="SingNote" />
           <div>
             <h2>SingNote</h2>
-            <div class="app-tag tag-terracotta" data-i18n="snTag">Karaoké hors ligne · Séparation vocale &amp; Paroles .lrc</div>
+            <div class="app-tag tag-terracotta" data-i18n="snTag">Karaoké · Séparation vocale &amp; Paroles .lrc</div>
           </div>
         </div>
         <div class="app-media">
@@ -634,7 +634,7 @@
 
   <footer>
     <div class="footer-inner">
-      <span>© <span id="year">2026</span> Indie Atelier. All rights reserved.</span>
+      <span>© <span id="year">2026</span> Indie Atelier. <span data-i18n="footerFree">Logiciels gratuits et sans publicité.</span></span>
       <div class="footer-links">
         <a href="mailto:indieatelier1@gmail.com">indieatelier1@gmail.com</a>
       </div>
@@ -688,7 +688,7 @@
 
     const FALLBACK_EN = {
         "heroTitle5": "Focused tools crafted for your passions",
-        "heroSub5": "Go, guitar, languages, singing, and theater rehearsal — free and ad-free.",
+        "heroSub5": "Go, guitar, languages, singing, and theater rehearsal.",
         "ajiTag": "Game of go · Play, Analysis & Tsumego",
         "ajiF1": "Play against auto-benchmarked KataGo AI, another player, or online (IGS, OGS, Fox, KGS)",
         "ajiF2": "Game review with KataGo AI analysis, interactive 2D game tree, markups, SGF comments & Kifu export (PNG, JPEG, PDF)",
@@ -719,6 +719,7 @@
         "androidAsk": "Android · Request tester access",
         "smartscreenNote": "Windows SmartScreen: click \"More info\" → \"Run anyway\".",
         "privacy": "Privacy Policy",
+        "footerFree": "Free & ad-free software.",
         "testerTitle": "How to access the Android apps (Google Play closed test)",
         "testerDesc": "The Android apps are currently in Google Play closed testing. Just email me the email address linked to your Google Play Store account — once I add you to the tester list, I will send you the installation link.",
         "contactBtn": "Email Indie Atelier",
@@ -734,7 +735,7 @@
 
     const EXTRA_FR = {
       "heroTitle5": "Des outils pensés pour vos passions",
-      "heroSub5": "Jeu de go, guitare, langues, chant et théâtre — gratuits et sans publicité",
+      "heroSub5": "Jeu de go, guitare, langues, chant et théâtre",
       "esTag": "Guitare · Séparation 5 pistes, Manche & Tablature",
       "esF1": "Isolez guitare, voix, basse, batterie et piano hors ligne à partir de vos MP3, WAV ou FLAC",
       "esF2": "Manche dynamique, portée rythmique & tablature 6 cordes synchronisées + explorateur d'accords",
@@ -747,7 +748,8 @@
       "discoverApp": "Découvrir →",
       "comingSoon": "⏳ Bientôt disponible (PC & Android)",
       "comingSoonPc": "⏳ Bientôt disponible (Windows PC)",
-      "androidSoon": "⏳ Android · Bientôt disponible"
+      "androidSoon": "⏳ Android · Bientôt disponible",
+      "footerFree": "Logiciels gratuits et sans publicité."
     };
     if (I18N.fr) Object.assign(I18N.fr, EXTRA_FR);
 

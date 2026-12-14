@@ -6,7 +6,7 @@
   "ajiF2": "KataGo YZ analizi, etkileşimli 2B oyun ağacı, işaretlemeler, SGF yorumları ve Kifu dışa aktarma (PNG, JPEG, PDF)",
   "ajiF3": "Günlük güncellenen profesyonel oyunlar + çevrimdışı Tsumego ve alıştırmalar",
   "ajiF4": "Ücretsiz, reklamsız ve Android, Windows ile Linux'ta çevrimdışı çalışır",
-  "snTag": "Çevrimdışı Karaoke · Vokal Ayırma ve Senkronize .lrc",
+  "snTag": "Karaoke · Vokal Ayırma ve Senkronize .lrc",
   "snF1": "Herhangi bir MP3, WAV, M4A veya FLAC dosyasını doğrudan cihazınızda karaoke parçasına dönüştürün",
   "snF2": "Satır satır tam senkronize şarkı sözleri (LRCLIB / NetEase araması veya yerel oluşturma)",
   "snF3": "Tek dokunuşla 4 ses modu (Karaoke, Rehber, Tam, Vokal) + canlı söz senkronizasyon kaydırması",
@@ -32,7 +32,7 @@
   "mailSubGen": "Android Test Erişimi - Indie Atelier",
   "mailBodyGen": "Merhaba,\n\nAndroid uygulamalarınızı test etmek istiyorum.\nGoogle Play Store hesabıma bağlı e-posta adresi: ",
   "heroTitle5": "Tutkularınız için tasarlanmış odaklı araçlar",
-  "heroSub5": "Go, gitar, yabancı diller, şan ve tiyatro provası — ücretsiz ve reklamsız.",
+  "heroSub5": "Go, gitar, diller, şan ve tiyatro provası.",
   "esTag": "Gitar · 5 Kanal Ayrıştırma, Klavye ve Tab",
   "esF1": "MP3, WAV veya FLAC dosyalarından gitar, vokal, bas, davul ve piyanoyu çevrimdışı ayırın",
   "esF2": "Dinamik gitar klavyesi, senkronize ritim notasyonu ve 6 telli tab + akor gezgini",
@@ -43,5 +43,6 @@
   "liF3": "Bilgi kartları, testler, eşleştirme, dikte, dilbilgisi, sesli tekrar ve günlük aralıklı tekrar",
   "discoverApp": "Keşfet →",
   "comingSoon": "⏳ Çok yakında (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: \"Ek bilgi\" → \"Yine de çalıştır\" seçeneğine tıklayın."
+  "smartscreenNote": "Windows SmartScreen: \"Ek bilgi\" → \"Yine de çalıştır\" seçeneğine tıklayın.",
+  "footerFree": "Ücretsiz ve reklamsız yazılım."
 }

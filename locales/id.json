@@ -6,7 +6,7 @@
   "ajiF2": "Tinjauan permainan dengan analisis AI KataGo, pohon 2D interaktif, markup, komentar SGF & ekspor Kifu (PNG, JPEG, PDF)",
   "ajiF3": "Pustaka partai pro harian + Tsumego dan latihan offline",
   "ajiF4": "Gratis, tanpa iklan, dan bekerja offline di Android, Windows, dan Linux",
-  "snTag": "Karaoke Offline · Pemisahan Vokal & .lrc Tersinkron",
+  "snTag": "Karaoke · Pemisahan Vokal & .lrc Tersinkron",
   "snF1": "Ubah file MP3, WAV, M4A, atau FLAC apa pun menjadi trek karaoke langsung di perangkat Anda",
   "snF2": "Lirik tersinkron tepat baris demi baris (pencarian LRCLIB / NetEase atau pembuatan lokal)",
   "snF3": "4 mode audio sekali ketuk (Karaoke, Panduan, Penuh, Vokal) + penyesuaian sinkronisasi lirik langsung",
@@ -32,7 +32,7 @@
   "mailSubGen": "Akses Penguji Android - Indie Atelier",
   "mailBodyGen": "Halo,\n\nSaya ingin menguji aplikasi Android Anda.\nAlamat email yang tertaut ke akun Google Play Store saya adalah: ",
   "heroTitle5": "Alat terfokus yang dirancang untuk minat Anda",
-  "heroSub5": "Go, gitar, bahasa, menyanyi, dan latihan teater — gratis dan tanpa iklan.",
+  "heroSub5": "Go, gitar, bahasa, menyanyi, dan latihan teater.",
   "esTag": "Gitar · Pemisahan 5 Trek, Fretboard & Tablature",
   "esF1": "Pisahkan gitar, vokal, bas, drum, dan piano secara offline dari MP3, WAV, atau FLAC",
   "esF2": "Fretboard dinamis, notasi ritme & tablature 6 senar tersinkron + penjelajah akor",
@@ -43,5 +43,6 @@
   "liF3": "Kartu hafalan, kuis, pasangan, dikte, tata bahasa, pengulangan audio, dan ulasan harian",
   "discoverApp": "Pelajari lebih lanjut →",
   "comingSoon": "⏳ Segera hadir (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: klik \"Info selengkapnya\" → \"Tetap jalankan\"."
+  "smartscreenNote": "Windows SmartScreen: klik \"Info selengkapnya\" → \"Tetap jalankan\".",
+  "footerFree": "Perangkat lunak gratis & tanpa iklan."
 }

@@ -6,7 +6,7 @@
   "ajiF2": "Partijanalyse met KataGo-AI, interactieve 2D-spelboom, markeringen, SGF-opmerkingen & Kifu-export (PNG, JPEG, PDF)",
   "ajiF3": "Dagelijks bijgewerkte pro-partijen + offline Tsumego en oefenpuzzels",
   "ajiF4": "Gratis, advertentievrij en werkt offline op Android, Windows en Linux",
-  "snTag": "Offline karaoke · Stemscheiding & Gesynchroniseerde .lrc",
+  "snTag": "Karaoke · Stemscheiding & Gesynchroniseerde .lrc",
   "snF1": "Zet elke MP3, WAV, M4A of FLAC direct op je apparaat om in een karaoketrack",
   "snF2": "Strikte regel-voor-regel gesynchroniseerde songteksten (LRCLIB / NetEase opzoeken of lokaal genereren)",
   "snF3": "4 audiomodi met één tik (Karaoke, Gids, Volledig, Zang) + live synchronisatie-offset voor songteksten",
@@ -32,7 +32,7 @@
   "mailSubGen": "Android testertoegang - Indie Atelier",
   "mailBodyGen": "Hallo,\n\nIk wil graag je Android-apps testen.\nHet e-mailadres dat gekoppeld is aan mijn Google Play Store-account is: ",
   "heroTitle5": "Doelgerichte tools voor jouw passies",
-  "heroSub5": "Go, gitaar, talen, zang en theaterrepetities — gratis en zonder advertenties.",
+  "heroSub5": "Go, gitaar, talen, zang en theaterrepetities.",
   "esTag": "Gitaar · 5-Sporenscheiding, Hals & Tablatuur",
   "esF1": "Isoleer gitaar, zang, bas, drums en piano offline uit MP3, WAV of FLAC",
   "esF2": "Dynamische gitaarhals, gesynchroniseerde ritmenotatie & 6-snarige tab + akkoordenverkenner",
@@ -43,5 +43,6 @@
   "liF3": "Flitskaarten, quizzen, paren, dictee, grammatica, audio-herhaling en dagelijkse herhaling",
   "discoverApp": "Meer informatie →",
   "comingSoon": "⏳ Binnenkort beschikbaar (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: klik op 'Meer informatie' → 'Toch uitvoeren'."
+  "smartscreenNote": "Windows SmartScreen: klik op 'Meer informatie' → 'Toch uitvoeren'.",
+  "footerFree": "Gratis & reclamevrije software."
 }

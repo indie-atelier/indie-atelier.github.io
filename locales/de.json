@@ -6,7 +6,7 @@
   "ajiF2": "Partieanalyse mit KataGo-KI, interaktivem 2D-Spielbaum, Markierungen, SGF-Kommentaren & Kifu-Export (PNG, JPEG, PDF)",
   "ajiF3": "Täglich aktualisierte Profi-Partien + Offline-Tsumego & Übungsaufgaben",
   "ajiF4": "Kostenlos, werbefrei und offline auf Android, Windows und Linux",
-  "snTag": "Offline-Karaoke · Gesangstrennung & synchronisierte .lrc",
+  "snTag": "Karaoke · Gesangstrennung & synchronisierte .lrc",
   "snF1": "Verwandeln Sie jede MP3-, WAV-, M4A- oder FLAC-Datei direkt auf Ihrem Gerät in einen Karaoke-Track",
   "snF2": "Exakt zeilenweise synchronisierte Liedtexte (LRCLIB- / NetEase-Suche oder lokale Erstellung)",
   "snF3": "4 Audio-Modi per Fingertipp (Karaoke, Guide, Voll, Gesang) + Live-Sync-Versatz für Liedtexte",
@@ -32,7 +32,7 @@
   "mailSubGen": "Android-Testerzugang - Indie Atelier",
   "mailBodyGen": "Hallo,\n\nich möchte Ihre Android-Apps gerne testen.\nDie mit meinem Google Play Store-Konto verknüpfte E-Mail-Adresse lautet: ",
   "heroTitle5": "Spezialisierte Tools für Ihre Leidenschaften",
-  "heroSub5": "Go, Gitarre, Sprachen, Gesang und Theaterproben — kostenlos und werbefrei.",
+  "heroSub5": "Go, Gitarre, Sprachen, Gesang und Theaterproben.",
   "esTag": "Gitarre · 5-Spur-Trennung, Griffbrett & Tabulatur",
   "esF1": "Isolieren Sie Gitarre, Gesang, Bass, Schlagzeug und Klavier offline aus MP3, WAV oder FLAC",
   "esF2": "Dynamisches Griffbrett, synchronisierte Rhythmusnotation & 6-Saiten-Tabulatur + Akkord-Explorer",
@@ -43,5 +43,6 @@
   "liF3": "Lernkarten, Quizze, Paare, Diktat, Grammatik, Audio-Wiederholung und tägliche Wiederholung",
   "discoverApp": "Mehr erfahren →",
   "comingSoon": "⏳ Demnächst verfügbar (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: Klicken Sie auf „Weitere Informationen“ → „Trotzdem ausführen“."
+  "smartscreenNote": "Windows SmartScreen: Klicken Sie auf „Weitere Informationen“ → „Trotzdem ausführen“.",
+  "footerFree": "Kostenlose & werbefreie Software."
 }

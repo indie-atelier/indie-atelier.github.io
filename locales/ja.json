@@ -6,7 +6,7 @@
   "ajiF2": "KataGo AI解析、インタラクティブ2D分岐ツリー、盤面マークアップ、SGFコメント＆棋譜出力（PNG、JPEG、PDF）",
   "ajiF3": "毎日更新のプロ棋譜ライブラリ＋オフライン詰碁・練習問題",
   "ajiF4": "無料・広告なし、Android / Windows / Linuxでオフライン動作",
-  "snTag": "オフラインカラオケ · ボーカル分離＆同期 .lrc",
+  "snTag": "カラオケ · ボーカル分離＆同期 .lrc",
   "snF1": "あらゆるMP3、WAV、M4A、FLACを端末上でカラオケ音源に変換",
   "snF2": "行単位の正確な同期歌詞（LRCLIB / NetEase検索またはローカル生成）",
   "snF3": "ワンタップで4つの音声モード（カラオケ、ガイド、フル、ボーカル）＋リアルタイム歌詞同期オフセット",
@@ -32,7 +32,7 @@
   "mailSubGen": "Androidテスターアクセス - Indie Atelier",
   "mailBodyGen": "こんにちは。\n\nAndroidアプリをテストしたいです。\n私のGoogle Play Storeアカウントに紐づくメールアドレスは次の通りです：",
   "heroTitle5": "あなたの情熱のために作られた専用ツール",
-  "heroSub5": "囲碁、ギター、語学、カラオケ、演劇の稽古 — 完全無料・広告なし。",
+  "heroSub5": "囲碁、ギター、語学、カラオケ、演劇の稽古。",
   "esTag": "ギター · 5トラック分離、指板 & TAB譜",
   "esF1": "MP3・WAV・FLACからギター、ボーカル、ベース、ドラム、ピアノをオフラインで分離",
   "esF2": "ダイナミック指板、同期リズム譜＆6弦TAB譜＋コードエクスプローラー",
@@ -43,5 +43,6 @@
   "liF3": "単語カード、クイズ、ペア合わせ、書き取り、文法、リピート再生、毎日の復習",
   "discoverApp": "詳しく見る →",
   "comingSoon": "⏳ 近日公開 (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: 「詳細情報」→「実行」をクリックしてください。"
+  "smartscreenNote": "Windows SmartScreen: 「詳細情報」→「実行」をクリックしてください。",
+  "footerFree": "無料・広告なしのソフトウェア。"
 }

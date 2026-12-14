@@ -6,7 +6,7 @@
   "ajiF2": "Game review with KataGo AI analysis, interactive 2D game tree, markups, SGF comments & Kifu export (PNG, JPEG, PDF)",
   "ajiF3": "Daily-updated pro games library + offline Tsumego & practice puzzles",
   "ajiF4": "Free, ad-free, and works offline on Android, Windows, and Linux",
-  "snTag": "Offline Karaoke · Vocal Separation & Synced .lrc",
+  "snTag": "Karaoke · Vocal Separation & Synced .lrc",
   "snF1": "Turn any MP3, WAV, M4A, or FLAC into a karaoke track right on your device",
   "snF2": "Strict line-by-line synced lyrics (LRCLIB / NetEase lookup or local generation)",
   "snF3": "4 one-tap audio modes (Karaoke, Guide, Full, Vocals) + live lyrics sync offset",
@@ -32,7 +32,7 @@
   "mailSubGen": "Android Tester Access - Indie Atelier",
   "mailBodyGen": "Hello,\n\nI would like to test your Android apps.\nThe email address linked to my Google Play Store account is: ",
   "heroTitle5": "Focused tools crafted for your passions",
-  "heroSub5": "Go, guitar, languages, singing, and theater rehearsal — free and ad-free.",
+  "heroSub5": "Go, guitar, languages, singing, and theater rehearsal.",
   "esTag": "Guitar · 5-Stem Separation, Fretboard & Tab",
   "esF1": "Isolate guitar, vocals, bass, drums, and piano offline from MP3, WAV, or FLAC",
   "esF2": "Dynamic fretboard, synchronized rhythm notation & 6-string tab + chord explorer",
@@ -43,5 +43,6 @@
   "liF3": "Flashcards, quizzes, pairs, dictation, grammar, audio repeat, and daily spaced review",
   "discoverApp": "Learn more →",
   "comingSoon": "⏳ Coming soon (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: click \"More info\" → \"Run anyway\"."
+  "smartscreenNote": "Windows SmartScreen: click \"More info\" → \"Run anyway\".",
+  "footerFree": "Free & ad-free software."
 }

@@ -54,7 +54,7 @@ window.AJI_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Privacy Policy",
     appTag: "Android · Windows · Linux · Game of Go",
-    heroTagline: "Play against built-in KataGo AI, review games with AI analysis, and solve Tsumego — free, ad-free, and works offline.",
+    heroTagline: "Play against built-in KataGo AI, review games with AI analysis, and solve Tsumego.",
     btnAndroid: "Android · Closed Test",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -77,7 +77,8 @@ window.AJI_I18N = {
     fbMailSub: "Feedback on Aji",
     androidMailSub: "Android Closed Test - Aji",
     androidMailBody: "Hello,\n\nI would like to test Aji on Android.\nThe email address linked to my Google Play Store account is: ",
-    rights: "All rights reserved."
+    rights: "All rights reserved.",
+    footerFree: "Free & ad-free software."
   },
   fr: {
     pageTitle: "Aji — Jeu de Go · Jeu, Analyse KataGo & Tsumego",
@@ -87,7 +88,7 @@ window.AJI_I18N = {
     navFeedback: "Retours",
     navPrivacy: "Confidentialité",
     appTag: "Android · Windows · Linux · Jeu de Go",
-    heroTagline: "Jouez contre l'IA KataGo intégrée, analysez vos parties avec l'IA et résolvez des Tsumego — gratuit, sans pub et hors ligne.",
+    heroTagline: "Jouez contre l'IA KataGo intégrée, analysez vos parties avec l'IA et résolvez des Tsumego.",
     btnAndroid: "Android · Test fermé",
     btnWin: "Windows (.exe · 324 Mo)",
     btnLinuxDeb: "Linux (.deb · 277 Mo)",
@@ -110,7 +111,8 @@ window.AJI_I18N = {
     fbMailSub: "Retour sur Aji",
     androidMailSub: "Test fermé Android - Aji",
     androidMailBody: "Bonjour,\n\nJe souhaite tester Aji sur Android.\nL'adresse email liée à mon compte Google Play Store est : ",
-    rights: "Tous droits réservés."
+    rights: "Tous droits réservés.",
+    footerFree: "Logiciels gratuits et sans publicité."
   },
   de: {
     pageTitle: "Aji — Go-Spiel · Spielen, KataGo-Analyse & Tsumego",
@@ -120,7 +122,7 @@ window.AJI_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Datenschutz",
     appTag: "Android · Windows · Linux · Go-Spiel",
-    heroTagline: "Spiele gegen die integrierte KataGo-KI, analysiere Partien mit KI und löse Tsumego — kostenlos, werbefrei und offline nutzbar.",
+    heroTagline: "Spiele gegen die integrierte KataGo-KI, analysiere Partien mit KI und löse Tsumego.",
     btnAndroid: "Android · Geschlossener Test",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -143,7 +145,8 @@ window.AJI_I18N = {
     fbMailSub: "Feedback zu Aji",
     androidMailSub: "Geschlossener Android-Test - Aji",
     androidMailBody: "Hallo,\n\nich möchte Aji auf Android testen.\nDie mit meinem Google-Play-Store-Konto verknüpfte E-Mail-Adresse lautet: ",
-    rights: "Alle Rechte vorbehalten."
+    rights: "Alle Rechte vorbehalten.",
+    footerFree: "Kostenlose & werbefreie Software."
   },
   it: {
     pageTitle: "Aji — Gioco del Go · Gioco, Analisi KataGo e Tsumego",
@@ -153,7 +156,7 @@ window.AJI_I18N = {
     navFeedback: "Feedback",
     navPrivacy: "Privacy",
     appTag: "Android · Windows · Linux · Gioco del Go",
-    heroTagline: "Gioca contro l'IA KataGo integrata, analizza le partite con l'IA e risolvi Tsumego — gratuito, senza pubblicità e offline.",
+    heroTagline: "Gioca contro l'IA KataGo integrata, analizza le partite con l'IA e risolvi Tsumego.",
     btnAndroid: "Android · Test chiuso",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -176,7 +179,8 @@ window.AJI_I18N = {
     fbMailSub: "Feedback su Aji",
     androidMailSub: "Test chiuso Android - Aji",
     androidMailBody: "Ciao,\n\nvorrei testare Aji su Android.\nL'indirizzo email collegato al mio account Google Play Store è: ",
-    rights: "Tutti i diritti riservati."
+    rights: "Tutti i diritti riservati.",
+    footerFree: "Software gratuito e senza pubblicità."
   },
   es: {
     pageTitle: "Aji — Juego de Go · Jugar, Análisis KataGo y Tsumego",
@@ -186,7 +190,7 @@ window.AJI_I18N = {
     navFeedback: "Comentarios",
     navPrivacy: "Privacidad",
     appTag: "Android · Windows · Linux · Juego de Go",
-    heroTagline: "Juega contra la IA KataGo integrada, analiza partidas con IA y resuelve Tsumego — gratis, sin anuncios y sin conexión.",
+    heroTagline: "Juega contra la IA KataGo integrada, analiza partidas con IA y resuelve Tsumego.",
     btnAndroid: "Android · Prueba cerrada",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -209,7 +213,8 @@ window.AJI_I18N = {
     fbMailSub: "Comentarios sobre Aji",
     androidMailSub: "Prueba cerrada Android - Aji",
     androidMailBody: "Hola,\n\nMe gustaría probar Aji en Android.\nEl correo electrónico vinculado a mi cuenta de Google Play Store es: ",
-    rights: "Todos los derechos reservados."
+    rights: "Todos los derechos reservados.",
+    footerFree: "Software gratuito y sin anuncios."
   },
   zh: {
     pageTitle: "Aji — 围棋 · 对弈、KataGo AI 复盘与死活题",
@@ -219,7 +224,7 @@ window.AJI_I18N = {
     navFeedback: "反馈建议",
     navPrivacy: "隐私政策",
     appTag: "Android · Windows · Linux · 围棋",
-    heroTagline: "与内置 KataGo AI 对弈、AI 复盘分析、练习死活题（Tsumego）—— 免费、无广告，支持离线使用。",
+    heroTagline: "与内置 KataGo AI 对弈、AI 复盘分析、练习死活题（Tsumego）.",
     btnAndroid: "Android · 封闭测试",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -242,7 +247,8 @@ window.AJI_I18N = {
     fbMailSub: "关于 Aji 的反馈",
     androidMailSub: "Android 封闭测试 - Aji",
     androidMailBody: "您好，\n\n我希望在 Android 上测试 Aji。\n我绑定 Google Play 商店账号的邮箱是：",
-    rights: "保留所有权利。"
+    rights: "保留所有权利。",
+    footerFree: "Free & ad-free software."
   },
   ko: {
     pageTitle: "Aji — 바둑 · 대국, KataGo AI 복기 및 사활",
@@ -252,7 +258,7 @@ window.AJI_I18N = {
     navFeedback: "피드백",
     navPrivacy: "개인정보 처리방침",
     appTag: "Android · Windows · Linux · 바둑",
-    heroTagline: "내장 KataGo AI와 대국하고, AI 분석으로 복기하며, 사활(Tsumego)을 풀어보세요 — 무료, 광고 없음, 오프라인 지원.",
+    heroTagline: "내장 KataGo AI와 대국하고, AI 분석으로 복기하며, 사활(Tsumego)을 풀어보세요.",
     btnAndroid: "Android · 비공개 테스트",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -275,7 +281,8 @@ window.AJI_I18N = {
     fbMailSub: "Aji 피드백",
     androidMailSub: "Android 비공개 테스트 - Aji",
     androidMailBody: "안녕하세요,\n\nAndroid에서 Aji를 테스트해보고 싶습니다.\nGoogle Play 스토어 계정에 연결된 이메일 주소는 다음과 같습니다: ",
-    rights: "All rights reserved."
+    rights: "All rights reserved.",
+    footerFree: "무료 및 광고 없는 소프트웨어."
   },
   ja: {
     pageTitle: "Aji — 囲碁 · 対局、KataGo AI解析、詰碁",
@@ -285,7 +292,7 @@ window.AJI_I18N = {
     navFeedback: "フィードバック",
     navPrivacy: "プライバシーポリシー",
     appTag: "Android · Windows · Linux · 囲碁",
-    heroTagline: "内蔵KataGo AIとの対局、AI解析による棋譜検討、詰碁をこれ一つで — 無料、広告なし、オフライン対応。",
+    heroTagline: "内蔵KataGo AIとの対局、AI解析による棋譜検討、詰碁をこれ一つで。",
     btnAndroid: "Android · クローズドテスト",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -308,7 +315,8 @@ window.AJI_I18N = {
     fbMailSub: "Ajiへのフィードバック",
     androidMailSub: "Android クローズドテスト - Aji",
     androidMailBody: "こんにちは。\n\nAndroidでAjiをテストしたいです。\nGoogle Playストアのアカウントに紐づくメールアドレスは以下の通りです：",
-    rights: "All rights reserved."
+    rights: "All rights reserved.",
+    footerFree: "無料・広告なしのソフトウェア。"
   },
   ru: {
     pageTitle: "Aji — Игра Го · Партии, анализ KataGo и Цумэго",
@@ -318,7 +326,7 @@ window.AJI_I18N = {
     navFeedback: "Обратная связь",
     navPrivacy: "Конфиденциальность",
     appTag: "Android · Windows · Linux · Игра Го",
-    heroTagline: "Играйте против встроенного ИИ KataGo, разбирайте партии с ИИ-анализом и решайте Цумэго — бесплатно, без рекламы и офлайн.",
+    heroTagline: "Играйте против встроенного ИИ KataGo, разбирайте партии с ИИ-анализом и решайте Цумэго.",
     btnAndroid: "Android · Закрытый тест",
     btnWin: "Windows (.exe · 324 МБ)",
     btnLinuxDeb: "Linux (.deb · 277 МБ)",
@@ -341,7 +349,8 @@ window.AJI_I18N = {
     fbMailSub: "Отзыв об Aji",
     androidMailSub: "Закрытое тестирование Android - Aji",
     androidMailBody: "Здравствуйте,\n\nЯ хотел(а) бы протестировать Aji на Android.\nEmail, привязанный к моему аккаунту Google Play Store: ",
-    rights: "Все права защищены."
+    rights: "Все права защищены.",
+    footerFree: "Бесплатное ПО без рекламы."
   },
   pl: {
     pageTitle: "Aji — Gra Go · Gra, analiza KataGo i Tsumego",
@@ -351,7 +360,7 @@ window.AJI_I18N = {
     navFeedback: "Opinie",
     navPrivacy: "Prywatność",
     appTag: "Android · Windows · Linux · Gra Go",
-    heroTagline: "Graj przeciwko wbudowanemu AI KataGo, analizuj partie z AI i rozwiązuj Tsumego — za darmo, bez reklam i offline.",
+    heroTagline: "Graj przeciwko wbudowanemu AI KataGo, analizuj partie z AI i rozwiązuj Tsumego.",
     btnAndroid: "Android · Zamknięte testy",
     btnWin: "Windows (.exe · 324 MB)",
     btnLinuxDeb: "Linux (.deb · 277 MB)",
@@ -374,7 +383,8 @@ window.AJI_I18N = {
     fbMailSub: "Opinia o Aji",
     androidMailSub: "Zamknięte testy Android - Aji",
     androidMailBody: "Cześć,\n\nChciałbym przetestować Aji na Androidzie.\nAdres e-mail powiązany z moim kontem Google Play Store to: ",
-    rights: "Wszelkie prawa zastrzeżone."
+    rights: "Wszelkie prawa zastrzeżone.",
+    footerFree: "Darmowe oprogramowanie bez reklam."
   },
   uk: {
     pageTitle: "Aji — Гра Го · Партії, аналіз KataGo та Цумего",
@@ -384,7 +394,7 @@ window.AJI_I18N = {
     navFeedback: "Відгуки",
     navPrivacy: "Конфіденційність",
     appTag: "Android · Windows · Linux · Гра Го",
-    heroTagline: "Грайте проти вбудованого ШІ KataGo, розбирайте партії з ШІ-аналізом і вирішуйте Цумего — безкоштовно, без реклами та офлайн.",
+    heroTagline: "Грайте проти вбудованого ШІ KataGo, розбирайте партії з ШІ-аналізом і вирішуйте Цумего.",
     btnAndroid: "Android · Закрите тестування",
     btnWin: "Windows (.exe · 324 МБ)",
     btnLinuxDeb: "Linux (.deb · 277 МБ)",
@@ -407,6 +417,7 @@ window.AJI_I18N = {
     fbMailSub: "Відгук про Aji",
     androidMailSub: "Закрите тестування Android - Aji",
     androidMailBody: "Вітаю,\n\nЯ хотів(ла) б протестувати Aji на Android.\nEmail, пов'язаний із моїм обліковим записом Google Play Store: ",
-    rights: "Усі права захищено."
+    rights: "Усі права захищено.",
+    footerFree: "Безкоштовне ПЗ без реклами."
   }
 };

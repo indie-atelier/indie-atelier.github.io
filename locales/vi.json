@@ -6,7 +6,7 @@
   "ajiF2": "Phân tích ván cờ với AI KataGo, cây biến hóa 2D tương tác, đánh dấu, ghi chú SGF & xuất Kifu (PNG, JPEG, PDF)",
   "ajiF3": "Thư viện ván cờ chuyên nghiệp hằng ngày + bài tập Tsumego và luyện tập ngoại tuyến",
   "ajiF4": "Miễn phí, không quảng cáo và hoạt động ngoại tuyến trên Android, Windows, Linux",
-  "snTag": "Karaoke ngoại tuyến · Tách giọng & Lời .lrc đồng bộ",
+  "snTag": "Karaoke · Tách giọng & Lời .lrc đồng bộ",
   "snF1": "Biến mọi tệp MP3, WAV, M4A hoặc FLAC thành nhạc karaoke ngay trên thiết bị của bạn",
   "snF2": "Lời bài hát đồng bộ chuẩn theo từng dòng (tra cứu LRCLIB / NetEase hoặc tạo cục bộ)",
   "snF3": "4 chế độ âm thanh một chạm (Karaoke, Hướng dẫn, Đầy đủ, Giọng hát) + bù lệch đồng bộ lời trực tiếp",
@@ -32,7 +32,7 @@
   "mailSubGen": "Yêu cầu quyền thử nghiệm Android - Indie Atelier",
   "mailBodyGen": "Xin chào,\n\nTôi muốn thử nghiệm các ứng dụng Android của bạn.\nĐịa chỉ email liên kết với tài khoản Google Play Store của tôi là: ",
   "heroTitle5": "Những công cụ chuyên tâm cho đam mê của bạn",
-  "heroSub5": "Cờ vây, guitar, ngoại ngữ, ca hát và tập kịch — miễn phí và không quảng cáo.",
+  "heroSub5": "Cờ vây, guitar, ngoại ngữ, ca hát và tập kịch.",
   "esTag": "Guitar · Tách 5 nhạc cụ, Cần đàn & Tab",
   "esF1": "Tách riêng guitar, giọng hát, bass, trống và piano ngoại tuyến từ MP3, WAV hoặc FLAC",
   "esF2": "Cần đàn trực quan, ký hiệu nhịp & tab 6 dây đồng bộ + trình tra cứu hợp âm",
@@ -43,5 +43,6 @@
   "liF3": "Thẻ ghi nhớ, trắc nghiệm, ghép cặp, chính tả, ngữ pháp, nghe lặp lại và ôn tập hằng ngày",
   "discoverApp": "Tìm hiểu thêm →",
   "comingSoon": "⏳ Sắp ra mắt (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen: nhấp vào \"Thông tin khác\" → \"Vẫn chạy\"."
+  "smartscreenNote": "Windows SmartScreen: nhấp vào \"Thông tin khác\" → \"Vẫn chạy\".",
+  "footerFree": "Phần mềm miễn phí & không quảng cáo."
 }

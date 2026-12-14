@@ -6,7 +6,7 @@
   "ajiF2": "Analyse de parties avec l'IA KataGo, arbre 2D interactif, annotations SGF et export Kifu (PNG, JPEG, PDF)",
   "ajiF3": "Bibliothèque de parties pros (mise à jour quotidienne) + Tsumego et exercices hors ligne",
   "ajiF4": "Gratuit, sans pub et hors ligne sur Android, Windows et Linux",
-  "snTag": "Karaoké hors ligne · Séparation vocale & Paroles .lrc",
+  "snTag": "Karaoké · Séparation vocale & Paroles .lrc",
   "snF1": "Transforme n'importe quel MP3, WAV, M4A ou FLAC en karaoké directement sur votre appareil",
   "snF2": "Paroles synchronisées ligne par ligne (recherche LRCLIB / NetEase ou génération locale)",
   "snF3": "4 modes audio en un clic (Karaoké, Guide, Complet, Voix) + décalage des paroles en direct",
@@ -32,7 +32,7 @@
   "mailSubGen": "Demande d'accès testeur - Indie Atelier",
   "mailBodyGen": "Bonjour,\n\nJe souhaite tester vos applications sur Android.\nL'adresse mail liée à mon compte Google Play Store est : ",
   "heroTitle5": "Des outils pensés pour vos passions",
-  "heroSub5": "Jeu de go, guitare, langues, chant et théâtre — gratuits et sans publicité.",
+  "heroSub5": "Jeu de go, guitare, langues, chant et théâtre.",
   "esTag": "Guitare · Séparation 5 pistes, Manche & Tablature",
   "esF1": "Isolez guitare, voix, basse, batterie et piano hors ligne à partir de vos MP3, WAV ou FLAC",
   "esF2": "Manche dynamique, portée rythmique & tablature 6 cordes synchronisées + explorateur d'accords",
@@ -43,5 +43,6 @@
   "liF3": "Fiches, quiz, paires, dictée, grammaire, écoute répétée et suivi quotidien (répétition espacée)",
   "discoverApp": "Découvrir →",
   "comingSoon": "⏳ Bientôt disponible (PC & Android)",
-  "smartscreenNote": "Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même »."
+  "smartscreenNote": "Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».",
+  "footerFree": "Logiciels gratuits et sans publicité."
 }
