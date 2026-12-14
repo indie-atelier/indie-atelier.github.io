@@ -494,7 +494,8 @@
     function normalizeLang(tag) {
       const l = String(tag || "").toLowerCase().replace("_", "-");
       if (!l) return "en";
-      if (l.startsWith("zh")) return "zh";
+      if (l.startsWith("zh")) return /(hant|-tw|-hk|-mo)/.test(l) ? "zh-Hant" : "zh-Hans";
+      if (l === "tl" || l.startsWith("tl-")) return "fil";
       const codes = (window.AJI_LANGS || []).map(x => x.code);
       if (codes.includes(l)) return l;
       const base = l.split("-")[0];

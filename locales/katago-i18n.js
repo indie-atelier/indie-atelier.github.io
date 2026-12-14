@@ -1,15 +1,84 @@
 window.KATAGO_LANGS = [
-  { code: "de", name: "Deutsch" },
-  { code: "en", name: "English" },
-  { code: "es", name: "Español" },
-  { code: "fr", name: "Français" },
-  { code: "it", name: "Italiano" },
-  { code: "pl", name: "Polski" },
-  { code: "ru", name: "Русский" },
-  { code: "uk", name: "Українська" },
-  { code: "ko", name: "한국어" },
-  { code: "ja", name: "日本語" },
-  { code: "zh", name: "中文" }
+  {
+    "code": "id",
+    "name": "Bahasa Indonesia"
+  },
+  {
+    "code": "de",
+    "name": "Deutsch"
+  },
+  {
+    "code": "en",
+    "name": "English"
+  },
+  {
+    "code": "es",
+    "name": "Español"
+  },
+  {
+    "code": "fil",
+    "name": "Filipino"
+  },
+  {
+    "code": "fr",
+    "name": "Français"
+  },
+  {
+    "code": "it",
+    "name": "Italiano"
+  },
+  {
+    "code": "nl",
+    "name": "Nederlands"
+  },
+  {
+    "code": "pl",
+    "name": "Polski"
+  },
+  {
+    "code": "pt",
+    "name": "Português (Brasil)"
+  },
+  {
+    "code": "vi",
+    "name": "Tiếng Việt"
+  },
+  {
+    "code": "tr",
+    "name": "Türkçe"
+  },
+  {
+    "code": "ru",
+    "name": "Русский"
+  },
+  {
+    "code": "uk",
+    "name": "Українська"
+  },
+  {
+    "code": "hi",
+    "name": "हिन्दी"
+  },
+  {
+    "code": "th",
+    "name": "ไทย"
+  },
+  {
+    "code": "ko",
+    "name": "한국어"
+  },
+  {
+    "code": "ja",
+    "name": "日本語"
+  },
+  {
+    "code": "zh-Hans",
+    "name": "简体中文"
+  },
+  {
+    "code": "zh-Hant",
+    "name": "繁體中文"
+  }
 ];
 
 window.KATAGO_I18N = {
@@ -293,7 +362,7 @@ window.KATAGO_I18N = {
     rights: "All rights reserved.",
     footerPrivacy: "プライバシー"
   },
-  zh: {
+  "zh-Hans": {
     pageTitle: "KataGo 在 Aji 中的运行方式 — 技术细节",
     backToAji: "← 返回 Aji",
     navPrivacy: "隐私政策",
@@ -320,5 +389,257 @@ window.KATAGO_I18N = {
     fbMailSub: "关于 Aji KataGo 的反馈",
     rights: "保留所有权利。",
     footerPrivacy: "隐私政策"
+  },
+  "zh-Hant": {
+    pageTitle: "KataGo 在 Aji 中的運作方式 — 技術細節",
+    backToAji: "← 返回 Aji",
+    navPrivacy: "隱私權政策",
+    badge: "Aji · 技術細節",
+    h1: "KataGo 在 Aji 中的運作方式",
+    lead: "Aji 直接在您的裝置上執行 KataGo，無需雲端伺服器。以下說明程式如何自動設定引擎，以及如何自訂與排除問題。",
+    s1Title: "1. 自動裝置效能測試（GPU 與 CPU）",
+    s1p1: "首次啟動時，Aji 會進行簡短的效能測試，檢測可用的運算後端（GPU 與 CPU）及執行緒數量。",
+    s1p2: "系統會自動為您的硬體選擇最快且最穩定的引擎，您無需自行調整驅動程式或執行緒設定。",
+    s2Title: "2. 分析預設模式：Rapid、Deep 與 Ultra",
+    s2p1: "根據裝置測試結果，Aji 會自動調整三種分析模式，您也可在<strong>設定</strong>中手動覆寫：",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "快速提示與即時對弈回應，耗電量最低。",
+    pDeepTitle: "Deep",
+    pDeepDesc: "兼顧速度與深度的全盤覆盤及變化探索。",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "極致計算深度，適合複雜局面與死活題精算。",
+    s3Title: "3. 診斷日誌與問題排除",
+    s3p1: "不同裝置的 GPU 與驅動差異很大。若 KataGo 速度異常緩慢、無法初始化或閃退，請開啟<strong>設定 → 日誌</strong>匯出診斷日誌。",
+    s3p2: "將日誌寄至 <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> 可協助我們快速定位特定裝置的問題。",
+    s4Title: "4. 致謝",
+    s4p1: "由 <strong>KataGo</strong>（作者 lightvector）於裝置端提供核心棋力支援。",
+    fbBtn: "傳送意見回饋",
+    fbMailSub: "Aji KataGo 意見回饋",
+    rights: "保留所有權利。",
+    footerPrivacy: "隱私權"
+  },
+  "fil": {
+    pageTitle: "Paano Gumagana ang KataGo sa Aji — Mga Teknikal na Detalye",
+    backToAji: "← Bumalik sa Aji",
+    navPrivacy: "Patakaran sa Privacy",
+    badge: "Aji · Mga Teknikal na Detalye",
+    h1: "Paano Gumagana ang KataGo sa Aji",
+    lead: "Direktang pinapatakbo ng Aji ang KataGo sa iyong device nang walang cloud server. Narito kung paano nito awtomatikong isinasaayos ang engine at kung paano mag-troubleshoot.",
+    s1Title: "1. Awtomatikong Benchmark ng Device (GPU vs. CPU)",
+    s1p1: "Sa unang pagbukas, nagpapatakbo ang Aji ng maikling benchmark upang subukan ang mga available na backend (GPU vs. CPU) at bilang ng thread.",
+    s1p2: "Awtomatiko nitong pinipili ang pinakamabilis at pinakamatatag na engine para sa iyong hardware.",
+    s2Title: "2. Mga Preset ng Pagsusuri: Rapid, Deep at Ultra",
+    s2p1: "Batay sa benchmark, awtomatikong inaayos ng Aji ang tatlong preset—at maaari mong baguhin ang alinman sa mga ito sa <strong>Mga Setting</strong>:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "Mabilis na mga mungkahi at tugon sa laro na may kaunting konsumo sa baterya.",
+    pDeepTitle: "Deep",
+    pDeepDesc: "Balanseng pagsusuri ng buong laro at paggalugad ng mga baryasyon.",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "Pinakamalalim na pagbasa para sa mahihirap na posisyon.",
+    s3Title: "3. Mga Diagnostic Log at Pag-troubleshoot",
+    s3p1: "Kung mabagal o hindi gumagana ang KataGo, buksan ang <strong>Mga Setting → Mga Log</strong> upang i-export ang diagnostic log.",
+    s3p2: "Ipadala ang log na iyon sa <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> upang mabilis naming matukoy ang isyu.",
+    s4Title: "4. Mga Kredito",
+    s4p1: "Pinapagana ng <strong>KataGo</strong> (ni lightvector) na tumatakbo mismo sa iyong device.",
+    fbBtn: "Mag-email ng Feedback",
+    fbMailSub: "Aji KataGo Feedback",
+    rights: "Nakalaan ang lahat ng karapatan.",
+    footerPrivacy: "Privacy"
+  },
+  "hi": {
+    pageTitle: "Aji में KataGo कैसे काम करता है — तकनीकी विवरण",
+    backToAji: "← Aji पर वापस जाएँ",
+    navPrivacy: "गोपनीयता नीति",
+    badge: "Aji · तकनीकी विवरण",
+    h1: "Aji में KataGo कैसे काम करता है",
+    lead: "Aji बिना किसी क्लाउड सर्वर के सीधे आपके डिवाइस पर KataGo चलाता है। जानें कि यह इंजन को स्वचालित रूप से कैसे सेट करता है।",
+    s1Title: "1. स्वचालित डिवाइस बेंचमार्क (GPU बनाम CPU)",
+    s1p1: "पहली बार चलाने पर Aji उपलब्ध कंप्यूट बैकएंड (GPU बनाम CPU) और थ्रेड्स की जाँच करने के लिए एक छोटा बेंचमार्क चलाता है।",
+    s1p2: "यह आपके हार्डवेयर के लिए सबसे तेज़ और स्थिर इंजन स्वचालित रूप से चुन लेता है।",
+    s2Title: "2. विश्लेषण प्रीसेट: Rapid, Deep और Ultra",
+    s2p1: "आपके डिवाइस के बेंचमार्क के आधार पर Aji तीन प्रीसेट सेट करता है, जिन्हें आप <strong>सेटिंग्स</strong> में बदल सकते हैं:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "कम बैटरी खपत के साथ तेज़ चाल सुझाव और लाइव उत्तर।",
+    pDeepTitle: "Deep",
+    pDeepDesc: "संपूर्ण गेम समीक्षा और वेरिएशन विश्लेषण के लिए संतुलित मोड।",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "कठिन स्थितियों और त्सुमेगो के लिए अधिकतम गहराई।",
+    s3Title: "3. डायग्नोस्टिक लॉग और समस्या निवारण",
+    s3p1: "यदि KataGo धीमा लगे या क्रैश हो, तो डायग्नोस्टिक लॉग एक्सपोर्ट करने के लिए <strong>सेटिंग्स → लॉग</strong> खोलें।",
+    s3p2: "इस लॉग को <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> पर ईमेल करने से समस्या को जल्दी हल करने में मदद मिलती है।",
+    s4Title: "4. श्रेय",
+    s4p1: "आपके डिवाइस पर <strong>KataGo</strong> (lightvector द्वारा) द्वारा संचालित।",
+    fbBtn: "फ़ीडबैक ईमेल करें",
+    fbMailSub: "Aji KataGo फ़ीडबैक",
+    rights: "सर्वाधिकार सुरक्षित।",
+    footerPrivacy: "गोपनीयता"
+  },
+  "id": {
+    pageTitle: "Cara Kerja KataGo di Aji — Detail Teknis",
+    backToAji: "← Kembali ke Aji",
+    navPrivacy: "Kebijakan Privasi",
+    badge: "Aji · Detail Teknis",
+    h1: "Cara Kerja KataGo di Aji",
+    lead: "Aji menjalankan KataGo langsung di perangkat Anda tanpa server cloud. Berikut cara kerjanya mengonfigurasi mesin secara otomatis.",
+    s1Title: "1. Benchmark Perangkat Otomatis (GPU vs. CPU)",
+    s1p1: "Saat pertama kali dibuka, Aji menjalankan benchmark singkat untuk menguji backend komputasi (GPU vs. CPU) dan jumlah thread.",
+    s1p2: "Aji otomatis memilih mesin tercepat dan paling stabil untuk perangkat keras Anda.",
+    s2Title: "2. Preset Analisis: Rapid, Deep & Ultra",
+    s2p1: "Berdasarkan hasil benchmark, Aji menyetel tiga preset yang dapat Anda ubah di <strong>Pengaturan</strong>:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "Petunjuk langkah cepat dan respons langsung dengan konsumsi baterai minimal.",
+    pDeepTitle: "Deep",
+    pDeepDesc: "Tinjauan permainan lengkap dan eksplorasi variasi yang seimbang.",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "Kedalaman baca maksimal untuk posisi sulit.",
+    s3Title: "3. Log Diagnostik & Pemecahan Masalah",
+    s3p1: "Jika KataGo terasa lambat atau gagal berjalan, buka <strong>Pengaturan → Log</strong> untuk mengekspor log diagnostik.",
+    s3p2: "Mengirim log tersebut ke <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> membantu kami menemukan penyebab masalah perangkat dengan cepat.",
+    s4Title: "4. Kredit",
+    s4p1: "Didukung oleh <strong>KataGo</strong> (oleh lightvector) yang berjalan langsung di perangkat.",
+    fbBtn: "Kirim Masukan",
+    fbMailSub: "Masukan Aji KataGo",
+    rights: "Hak cipta dilindungi.",
+    footerPrivacy: "Privasi"
+  },
+  "nl": {
+    pageTitle: "Hoe KataGo werkt in Aji — Technische details",
+    backToAji: "← Terug naar Aji",
+    navPrivacy: "Privacybeleid",
+    badge: "Aji · Technische details",
+    h1: "Hoe KataGo werkt in Aji",
+    lead: "Aji draait KataGo rechtstreeks op je apparaat zonder cloudserver. Hier lees je hoe de engine automatisch wordt geconfigureerd.",
+    s1Title: "1. Automatische apparaatbenchmark (GPU vs. CPU)",
+    s1p1: "Bij de eerste start voert Aji een korte benchmark uit om beschikbare backends (GPU vs. CPU) en threads te testen.",
+    s1p2: "De snelste en stabielste engine voor jouw hardware wordt automatisch gekozen.",
+    s2Title: "2. Analyse-presets: Rapid, Deep & Ultra",
+    s2p1: "Op basis van de benchmark stelt Aji drie presets af die je handmatig kunt aanpassen in <strong>Instellingen</strong>:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "Snelle zethints en directe antwoorden met minimaal batterijverbruik.",
+    pDeepTitle: "Deep",
+    pDeepDesc: "Gebalanceerde partijanalyse en variantonderzoek.",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "Maximale rekendiepte voor lastige stellingen.",
+    s3Title: "3. Diagnostische logs & probleemoplossing",
+    s3p1: "Als KataGo traag aanvoelt of vastloopt, open <strong>Instellingen → Logs</strong> om het logboek te exporteren.",
+    s3p2: "Mail het logboek naar <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> om apparaatproblemen snel op te sporen.",
+    s4Title: "4. Credits",
+    s4p1: "Aangedreven door <strong>KataGo</strong> (door lightvector) op je apparaat.",
+    fbBtn: "Feedback mailen",
+    fbMailSub: "Aji KataGo Feedback",
+    rights: "Alle rechten voorbehouden.",
+    footerPrivacy: "Privacy"
+  },
+  "pt": {
+    pageTitle: "Como o KataGo funciona no Aji — Detalhes técnicos",
+    backToAji: "← Voltar para o Aji",
+    navPrivacy: "Política de Privacidade",
+    badge: "Aji · Detalhes técnicos",
+    h1: "Como o KataGo funciona no Aji",
+    lead: "O Aji executa o KataGo diretamente no seu dispositivo, sem servidor na nuvem. Veja como o motor é configurado automaticamente.",
+    s1Title: "1. Benchmark automático do dispositivo (GPU vs. CPU)",
+    s1p1: "Na primeira execução, o Aji faz um breve teste para avaliar os backends disponíveis (GPU vs. CPU) e o número de threads.",
+    s1p2: "Ele escolhe automaticamente o motor mais rápido e estável para o seu hardware.",
+    s2Title: "2. Predefinições de análise: Rapid, Deep e Ultra",
+    s2p1: "Com base no teste, o Aji ajusta três modos que você pode alterar manualmente em <strong>Configurações</strong>:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "Dicas rápidas e respostas imediatas com consumo mínimo de bateria.",
+    pDeepTitle: "Deep",
+    pDeepDesc: "Revisão equilibrada da partida completa e exploração de variantes.",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "Profundidade máxima de leitura para posições difíceis.",
+    s3Title: "3. Logs de diagnóstico e solução de problemas",
+    s3p1: "Se o KataGo parecer lento ou falhar, abra <strong>Configurações → Logs</strong> para exportar o registro de diagnóstico.",
+    s3p2: "Enviar o log para <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> ajuda a identificar rapidamente problemas no dispositivo.",
+    s4Title: "4. Créditos",
+    s4p1: "Com tecnologia <strong>KataGo</strong> (por lightvector) executando no dispositivo.",
+    fbBtn: "Enviar Feedback",
+    fbMailSub: "Feedback Aji KataGo",
+    rights: "Todos os direitos reservados.",
+    footerPrivacy: "Privacidade"
+  },
+  "th": {
+    pageTitle: "การทำงานของ KataGo ใน Aji — รายละเอียดทางเทคนิค",
+    backToAji: "← กลับไปที่ Aji",
+    navPrivacy: "นโยบายความเป็นส่วนตัว",
+    badge: "Aji · รายละเอียดทางเทคนิค",
+    h1: "การทำงานของ KataGo ใน Aji",
+    lead: "Aji รัน KataGo บนอุปกรณ์ของคุณโดยตรงโดยไม่ต้องใช้เซิร์ฟเวอร์คลาวด์ นี่คือวิธีตั้งค่าอัตโนมัติและการแก้ไขปัญหา",
+    s1Title: "1. ทดสอบประสิทธิภาพอุปกรณ์อัตโนมัติ (GPU กับ CPU)",
+    s1p1: "เมื่อเปิดใช้งานครั้งแรก Aji จะทดสอบอุปกรณ์สั้นๆ เพื่อตรวจสอบแบ็กเอนด์ (GPU กับ CPU) และจำนวนเธรด",
+    s1p2: "ระบบจะเลือกเอนจินที่เร็วและเสถียรที่สุดสำหรับฮาร์ดแวร์ของคุณโดยอัตโนมัติ",
+    s2Title: "2. โหมดวิเคราะห์: Rapid, Deep และ Ultra",
+    s2p1: "Aji ปรับแต่งโหมดวิเคราะห์ 3 ระดับตามผลทดสอบ ซึ่งคุณปรับเองได้ใน <strong>การตั้งค่า</strong>:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "คำแนะนำรวดเร็วและตอบสนองทันใจโดยประหยัดแบตเตอรี่",
+    pDeepTitle: "Deep",
+    pDeepDesc: "ทบทวนเกมทั้งกระดานและสำรวจรูปแบบอย่างสมดุล",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "ความลึกในการอ่านสูงสุดสำหรับตำแหน่งที่ซับซ้อน",
+    s3Title: "3. บันทึกการวินิจฉัยและการแก้ไขปัญหา",
+    s3p1: "หาก KataGo ช้าผิดปกติหรือทำงานล้มเหลว ให้เปิด <strong>การตั้งค่า → บันทึก</strong> เพื่อส่งออกไฟล์บันทึก",
+    s3p2: "ส่งอีเมลไฟล์ดังกล่าวมาที่ <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> เพื่อช่วยให้เราตรวจสอบปัญหาได้เร็วขึ้น",
+    s4Title: "4. เครดิต",
+    s4p1: "ขับเคลื่อนโดย <strong>KataGo</strong> (โดย lightvector) บนอุปกรณ์ของคุณ",
+    fbBtn: "ส่งอีเมลข้อเสนอแนะ",
+    fbMailSub: "ข้อเสนอแนะ Aji KataGo",
+    rights: "สงวนลิขสิทธิ์",
+    footerPrivacy: "ความเป็นส่วนตัว"
+  },
+  "tr": {
+    pageTitle: "KataGo Aji'de Nasıl Çalışır — Teknik Ayrıntılar",
+    backToAji: "← Aji'ye Dön",
+    navPrivacy: "Gizlilik Politikası",
+    badge: "Aji · Teknik Ayrıntılar",
+    h1: "KataGo Aji'de Nasıl Çalışır",
+    lead: "Aji, KataGo'yu bulut sunucusu olmadan doğrudan cihazınızda çalıştırır. Motorun otomatik yapılandırılması aşağıda açıklanmıştır.",
+    s1Title: "1. Otomatik Cihaz Performans Testi (GPU vs. CPU)",
+    s1p1: "İlk açılışta Aji, kullanılabilir hesaplama motorlarını (GPU vs. CPU) ve iş parçacığı sayısını test eder.",
+    s1p2: "Donanımınız için en hızlı ve en kararlı motoru otomatik olarak seçer.",
+    s2Title: "2. Analiz Ön Ayarları: Rapid, Deep ve Ultra",
+    s2p1: "Teste göre Aji üç ön ayarı optimize eder; bunları <strong>Ayarlar</strong> bölümünden değiştirebilirsiniz:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "Minimum pil tüketimiyle hızlı hamle ipuçları ve anlık yanıtlar.",
+    pDeepTitle: "Deep",
+    pDeepDesc: "Dengeli tam oyun incelemesi ve varyasyon keşfi.",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "Zor pozisyonlar için maksimum okuma derinliği.",
+    s3Title: "3. Tanılama Günlükleri ve Sorun Giderme",
+    s3p1: "KataGo beklenmedik şekilde yavaşsa veya çökerse, günlük dosyasını dışa aktarmak için <strong>Ayarlar → Günlükler</strong>'i açın.",
+    s3p2: "Bu günlüğü <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> adresine göndermek sorunları hızla çözmemize yardımcı olur.",
+    s4Title: "4. Katkıda Bulunanlar",
+    s4p1: "Cihazınızda çalışan <strong>KataGo</strong> (lightvector tarafından) ile güçlendirilmiştir.",
+    fbBtn: "Geri Bildirim Gönder",
+    fbMailSub: "Aji KataGo Geri Bildirimi",
+    rights: "Tüm hakları saklıdır.",
+    footerPrivacy: "Gizlilik"
+  },
+  "vi": {
+    pageTitle: "KataGo hoạt động thế nào trong Aji — Chi tiết kỹ thuật",
+    backToAji: "← Quay lại Aji",
+    navPrivacy: "Chính sách quyền riêng tư",
+    badge: "Aji · Chi tiết kỹ thuật",
+    h1: "KataGo hoạt động thế nào trong Aji",
+    lead: "Aji chạy KataGo trực tiếp trên thiết bị của bạn mà không cần máy chủ đám mây. Dưới đây là cách ứng dụng tự động cấu hình.",
+    s1Title: "1. Tự động đo hiệu năng thiết bị (GPU & CPU)",
+    s1p1: "Khi khởi chạy lần đầu, Aji chạy bài kiểm tra ngắn để đánh giá GPU/CPU và số luồng khả dụng.",
+    s1p2: "Ứng dụng tự động chọn nhân nhanh và ổn định nhất cho phần cứng của bạn.",
+    s2Title: "2. Các mức phân tích: Rapid, Deep & Ultra",
+    s2p1: "Dựa trên kết quả đo, Aji tinh chỉnh 3 chế độ — bạn có thể tùy chỉnh trong <strong>Cài đặt</strong>:",
+    pRapidTitle: "Rapid",
+    pRapidDesc: "Gợi ý nước đi nhanh và phản hồi tức thì, tiết kiệm pin.",
+    pDeepTitle: "Deep",
+    pDeepDesc: "Cân bằng cho việc phân tích toàn ván và các biến hóa.",
+    pUltraTitle: "Ultra",
+    pUltraDesc: "Độ sâu tính toán tối đa cho các thế cờ khó.",
+    s3Title: "3. Nhật ký chẩn đoán & Khắc phục sự cố",
+    s3p1: "Nếu KataGo chạy chậm bất thường hoặc gặp lỗi, hãy mở <strong>Cài đặt → Nhật ký</strong> để xuất tệp nhật ký.",
+    s3p2: "Gửi tệp đó tới <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> giúp chúng tôi xử lý nhanh sự cố theo từng thiết bị.",
+    s4Title: "4. Ghi nhận",
+    s4p1: "Vận hành bởi <strong>KataGo</strong> (của lightvector) ngay trên thiết bị.",
+    fbBtn: "Gửi email phản hồi",
+    fbMailSub: "Phản hồi Aji KataGo",
+    rights: "Bảo lưu mọi quyền.",
+    footerPrivacy: "Quyền riêng tư"
   }
 };
