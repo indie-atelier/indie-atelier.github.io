@@ -113,7 +113,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Anhören (3 Sätze)",
     "downloadZipBtn": "⬇ Herunterladen (.zip)",
     "downloadFullCourseBtn": "⬇ Kompletten Kurs laden (.zip)",
-    "footerPrefix": "Linguae • Kostenlose & werbefreie Software von "
+    "footerPrefix": "Linguae • Kostenlose & werbefreie Software von ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Englisch für Reisende (USA)",
+        "desc": "10 Lektionen: Café ('for here or to go'), Trinkgeld & Steuern, U-Bahn, höfliche Bitten."
+      },
+      "french-travelers-v1": {
+        "title": "Französisch für Reisende",
+        "desc": "10 Lektionen: Bonjour Madame/Monsieur, Bäckerei, Bistro & l'addition, Metro & SNCF, höfliches vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Italienisch für Reisende",
+        "desc": "10 Lektionen: Kaffee al banco, Zugtickets entwerten, Trattoria, Höflichkeitsform Lei/tu, Glossar."
+      },
+      "chinese-travelers-v1": {
+        "title": "Chinesisch (vereinfacht) für Reisende",
+        "desc": "10 Lektionen: Alipay/WeChat QR, Teehäuser, Schärfegrad, U-Bahn & Schnellzug, höfliches 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Japanisch für Reisende",
+        "desc": "10 Lektionen: sumimasen, Konbini-Kasse, IC-Karten & Shinkansen, Ramen, Tax-Free."
+      },
+      "korean-travelers-v1": {
+        "title": "Koreanisch für Reisende",
+        "desc": "10 Lektionen: Jondaetmal-Höflichkeit, Iced Americano & Convenience-Stores, T-money-Karte, Korean BBQ."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Hallo! Kann ich einen großen Iced Latte zum Mitnehmen haben?",
+        "Sehr gern. Noch etwas?",
+        "Nein danke, das ist alles."
+      ],
+      "french-travelers-v1": [
+        "Guten Abend, ich habe eine Reservierung auf den Namen Martin.",
+        "Willkommen! Darf ich bitte Ihren Reisepass sehen?",
+        "Hier bitte. Ist das Frühstück inbegriffen?"
+      ],
+      "italian-travelers-v1": [
+        "Guten Morgen, ich hätte gern einen Cappuccino und ein Croissant, bitte.",
+        "Trinken Sie ihn an der Theke oder am Tisch?",
+        "An der Theke, danke. Zahle ich zuerst an der Kasse?"
+      ],
+      "chinese-travelers-v1": [
+        "Entschuldigung, wie viel kostet das?",
+        "Fünfundzwanzig Yuan. Sie können mit Alipay oder WeChat scannen.",
+        "Okay, ich bezahle mit Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Zwei Erwachsenentickets, bitte.",
+        "Darf ich hier ein Foto machen?",
+        "Ja, aber bitte ohne Blitz."
+      ],
+      "korean-travelers-v1": [
+        "Wo ist die U-Bahn-Station?",
+        "Ich möchte meine T-money-Karte aufladen.",
+        "Fährt dieser Zug nach Myeongdong?"
+      ]
+    }
   },
   "es": {
     "title": "Linguae · Indie Atelier",
@@ -150,7 +208,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Escuchar (3 frases)",
     "downloadZipBtn": "⬇ Descargar (.zip)",
     "downloadFullCourseBtn": "⬇ Descargar curso completo (.zip)",
-    "footerPrefix": "Linguae • Software gratuito y sin anuncios creado por "
+    "footerPrefix": "Linguae • Software gratuito y sin anuncios creado por ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Inglés para viajeros (EE. UU.)",
+        "desc": "10 lecciones: cafetería ('for here or to go'), propinas e impuestos, metro, peticiones corteses."
+      },
+      "french-travelers-v1": {
+        "title": "Francés para viajeros",
+        "desc": "10 lecciones: Bonjour Madame/Monsieur, panadería, bistró y la cuenta, metro y SNCF, trato de vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Italiano para viajeros",
+        "desc": "10 lecciones: café al banco, validar billetes de tren, trattoria, cortesía Lei/tu, glosario."
+      },
+      "chinese-travelers-v1": {
+        "title": "Chino (simplificado) para viajeros",
+        "desc": "10 lecciones: pago QR Alipay/WeChat, teterías, nivel de picante, metro y tren rápido, cortesía 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Japonés para viajeros",
+        "desc": "10 lecciones: sumimasen, caja del konbini, tarjetas IC y Shinkansen, ramen, tax-free."
+      },
+      "korean-travelers-v1": {
+        "title": "Coreano para viajeros",
+        "desc": "10 lecciones: cortesía jondaetmal, café helado y tiendas 24h, tarjeta T-money, barbacoa coreana."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "¡Hola! ¿Me das un café con leche helado grande para llevar?",
+        "Claro. ¿Algo más?",
+        "No gracias, eso es todo."
+      ],
+      "french-travelers-v1": [
+        "Buenas tardes, tengo una reserva a nombre de Martin.",
+        "¡Bienvenido! ¿Puedo ver su pasaporte, por favor?",
+        "Aquí tiene. ¿Está incluido el desayuno?"
+      ],
+      "italian-travelers-v1": [
+        "Buenos días, quisiera un capuchino y un cruasán, por favor.",
+        "¿Lo toma en la barra o en la mesa?",
+        "En la barra, gracias. ¿Pago primero en la caja?"
+      ],
+      "chinese-travelers-v1": [
+        "Disculpe, ¿cuánto cuesta esto?",
+        "Veinticinco yuanes. Puede escanear con Alipay o WeChat.",
+        "De acuerdo, pagaré con Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Dos billetes de adulto, por favor.",
+        "¿Puedo tomar una foto aquí?",
+        "Sí, sin flash por favor."
+      ],
+      "korean-travelers-v1": [
+        "¿Dónde está la estación de metro?",
+        "Quiero recargar mi tarjeta T-money.",
+        "¿Este tren va a Myeongdong?"
+      ]
+    }
   },
   "it": {
     "title": "Linguae · Indie Atelier",
@@ -187,7 +303,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Ascolta (3 frasi)",
     "downloadZipBtn": "⬇ Scarica (.zip)",
     "downloadFullCourseBtn": "⬇ Scarica corso completo (.zip)",
-    "footerPrefix": "Linguae • Software gratuito e senza pubblicità creato da "
+    "footerPrefix": "Linguae • Software gratuito e senza pubblicità creato da ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Inglese per viaggiatori (USA)",
+        "desc": "10 lezioni: caffetteria ('for here or to go'), mance e tasse, metropolitana, richieste cortesi."
+      },
+      "french-travelers-v1": {
+        "title": "Francese per viaggiatori",
+        "desc": "10 lezioni: Bonjour Madame/Monsieur, panetteria, bistrot e il conto, metro e SNCF, uso del vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Italiano per viaggiatori",
+        "desc": "10 lezioni: caffè al banco, convalida biglietti, trattoria, forma di cortesia Lei/tu, glossario."
+      },
+      "chinese-travelers-v1": {
+        "title": "Cinese (semplificato) per viaggiatori",
+        "desc": "10 lezioni: pagamento QR Alipay/WeChat, sale da tè, livello di piccantezza, metro e treni veloci, cortesia 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Giapponese per viaggiatori",
+        "desc": "10 lezioni: sumimasen, cassa del konbini, carte IC e Shinkansen, ramen, tax-free."
+      },
+      "korean-travelers-v1": {
+        "title": "Coreano per viaggiatori",
+        "desc": "10 lezioni: cortesia jondaetmal, caffè freddo e minimarket, carta T-money, barbecue coreano."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Ciao! Posso avere un caffellatte freddo grande da asporto?",
+        "Certo. Qualcos'altro?",
+        "No grazie, è tutto."
+      ],
+      "french-travelers-v1": [
+        "Buonasera, ho una prenotazione a nome Martin.",
+        "Benvenuto! Posso vedere il suo passaporto, per favore?",
+        "Ecco a lei. La colazione è inclusa?"
+      ],
+      "italian-travelers-v1": [
+        "Good morning, I would like a cappuccino and a croissant, please.",
+        "Are you having it at the counter or at a table?",
+        "At the counter, thanks. Should I pay at the register first?"
+      ],
+      "chinese-travelers-v1": [
+        "Mi scusi, quanto costa questo?",
+        "Venticinque yuan. Può scansionare con Alipay o WeChat.",
+        "Va bene, pago con Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Due biglietti per adulti, per favore.",
+        "Posso fare una foto qui?",
+        "Sì, senza flash per favore."
+      ],
+      "korean-travelers-v1": [
+        "Dov'è la stazione della metropolitana?",
+        "Vorrei ricaricare la mia carta T-money.",
+        "Questo treno va a Myeongdong?"
+      ]
+    }
   },
   "pt": {
     "title": "Linguae · Indie Atelier",
@@ -224,7 +398,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Ouvir (3 frases)",
     "downloadZipBtn": "⬇ Baixar (.zip)",
     "downloadFullCourseBtn": "⬇ Baixar curso completo (.zip)",
-    "footerPrefix": "Linguae • Software gratuito e sem anúncios criado por "
+    "footerPrefix": "Linguae • Software gratuito e sem anúncios criado por ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Inglês para viajantes (EUA)",
+        "desc": "10 lições: cafeteria ('for here or to go'), gorjetas e impostos, metrô, pedidos educados."
+      },
+      "french-travelers-v1": {
+        "title": "Francês para viajantes",
+        "desc": "10 lições: Bonjour Madame/Monsieur, padaria, bistrô e a conta, metrô e SNCF, tratamento com vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Italiano para viajantes",
+        "desc": "10 lições: café al banco, validar bilhetes de trem, trattoria, cortesia Lei/tu, glossário."
+      },
+      "chinese-travelers-v1": {
+        "title": "Chinês (simplificado) para viajantes",
+        "desc": "10 lições: pagamento QR Alipay/WeChat, casas de chá, nível de pimenta, metrô e trem-bala, cortesia 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Japonês para viajantes",
+        "desc": "10 lições: sumimasen, caixa do konbini, cartões IC e Shinkansen, ramen, tax-free."
+      },
+      "korean-travelers-v1": {
+        "title": "Coreano para viajantes",
+        "desc": "10 lições: cortesia jondaetmal, café gelado e lojas de conveniência, cartão T-money, churrasco coreano."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Oi! Posso pedir um latte gelado grande para viagem?",
+        "Com certeza. Mais alguma coisa?",
+        "Não, obrigado, é só isso."
+      ],
+      "french-travelers-v1": [
+        "Boa noite, tenho uma reserva no nome de Martin.",
+        "Bem-vindo! Posso ver seu passaporte, por favor?",
+        "Aqui está. O café da manhã está incluído?"
+      ],
+      "italian-travelers-v1": [
+        "Bom dia, gostaria de um cappuccino e um croissant, por favor.",
+        "Vai tomar no balcão ou na mesa?",
+        "No balcão, obrigado. Pago primeiro no caixa?"
+      ],
+      "chinese-travelers-v1": [
+        "Com licença, quanto custa isto?",
+        "Vinte e cinco yuans. Você pode escanear com Alipay ou WeChat.",
+        "Certo, vou pagar com Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Dois bilhetes de adulto, por favor.",
+        "Posso tirar uma foto aqui?",
+        "Sim, sem flash, por favor."
+      ],
+      "korean-travelers-v1": [
+        "Onde fica a estação de metrô?",
+        "Quero recarregar meu cartão T-money.",
+        "Este trem vai para Myeongdong?"
+      ]
+    }
   },
   "nl": {
     "title": "Linguae · Indie Atelier",
@@ -261,7 +493,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Luisteren (3 zinnen)",
     "downloadZipBtn": "⬇ Downloaden (.zip)",
     "downloadFullCourseBtn": "⬇ Volledige cursus (.zip)",
-    "footerPrefix": "Linguae • Gratis & reclamevrije software van "
+    "footerPrefix": "Linguae • Gratis & reclamevrije software van ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Engels voor reizigers (VS)",
+        "desc": "10 lessen: koffiebar ('for here or to go'), fooien & btw, metro, beleefde verzoeken."
+      },
+      "french-travelers-v1": {
+        "title": "Frans voor reizigers",
+        "desc": "10 lessen: Bonjour Madame/Monsieur, bakkerij, bistro & rekening, metro & SNCF, beleefd vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Italiaans voor reizigers",
+        "desc": "10 lessen: koffie al banco, treinkaartjes afstempelen, trattoria, beleefdheid Lei/tu, woordenlijst."
+      },
+      "chinese-travelers-v1": {
+        "title": "Chinees (vereenvoudigd) voor reizigers",
+        "desc": "10 lessen: Alipay/WeChat QR, theehuizen, pittigheid, metro & hogesnelheidstrein, beleefd 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Japans voor reizigers",
+        "desc": "10 lessen: sumimasen, konbini-kassa, IC-kaarten & Shinkansen, ramen, taxfree."
+      },
+      "korean-travelers-v1": {
+        "title": "Koreaans voor reizigers",
+        "desc": "10 lessen: jondaetmal-beleefdheid, ijskoffie & gemakswinkels, T-money-kaart, Koreaanse BBQ."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Hallo! Mag ik een grote ijskoffie latte om mee te nemen?",
+        "Natuurlijk. Anders nog iets?",
+        "Nee bedankt, dat was het."
+      ],
+      "french-travelers-v1": [
+        "Goedenavond, ik heb een reservering op naam van Martin.",
+        "Welkom! Mag ik uw paspoort zien, alstublieft?",
+        "Alstublieft. Is het ontbijt inbegrepen?"
+      ],
+      "italian-travelers-v1": [
+        "Goedemorgen, ik wil graag een cappuccino en een croissant, alstublieft.",
+        "Neemt u het aan de bar of aan tafel?",
+        "Aan de bar, dank u. Betaal ik eerst bij de kassa?"
+      ],
+      "chinese-travelers-v1": [
+        "Pardon, hoeveel kost dit?",
+        "Vijfentwintig yuan. U kunt scannen met Alipay of WeChat.",
+        "Oké, ik betaal met Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Twee kaartjes voor volwassenen, alstublieft.",
+        "Mag ik hier een foto maken?",
+        "Ja, graag zonder flits."
+      ],
+      "korean-travelers-v1": [
+        "Waar is het metrostation?",
+        "Ik wil mijn T-money-kaart opwaarderen.",
+        "Gaat deze trein naar Myeongdong?"
+      ]
+    }
   },
   "pl": {
     "title": "Linguae · Indie Atelier",
@@ -298,7 +588,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Posłuchaj (3 zdania)",
     "downloadZipBtn": "⬇ Pobierz (.zip)",
     "downloadFullCourseBtn": "⬇ Pobierz cały kurs (.zip)",
-    "footerPrefix": "Linguae • Darmowe oprogramowanie bez reklam od "
+    "footerPrefix": "Linguae • Darmowe oprogramowanie bez reklam od ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Angielski dla podróżnych (USA)",
+        "desc": "10 lekcji: kawiarnia ('for here or to go'), napiwki i podatki, metro, uprzejme prośby."
+      },
+      "french-travelers-v1": {
+        "title": "Francuski dla podróżnych",
+        "desc": "10 lekcji: Bonjour Madame/Monsieur, piekarnia, bistro i rachunek, metro i SNCF, forma vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Włoski dla podróżnych",
+        "desc": "10 lekcji: kawa al banco, kasowanie biletów, trattoria, zwroty Lei/tu, słowniczek."
+      },
+      "chinese-travelers-v1": {
+        "title": "Chiński (uproszczony) dla podróżnych",
+        "desc": "10 lekcji: płatności QR Alipay/WeChat, herbaciarnie, ostrość dań, metro i szybka kolej, grzecznościowe 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Japoński dla podróżnych",
+        "desc": "10 lekcji: sumimasen, kasa w konbini, karty IC i Shinkansen, ramen, tax-free."
+      },
+      "korean-travelers-v1": {
+        "title": "Koreański dla podróżnych",
+        "desc": "10 lekcji: uprzejmość jondaetmal, mrożona kawa i sklepy, karta T-money, koreański grill."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Cześć! Poproszę dużą mrożoną latte na wynos.",
+        "Oczywiście. Coś jeszcze?",
+        "Nie, dziękuję, to wszystko."
+      ],
+      "french-travelers-v1": [
+        "Dobry wieczór, mam rezerwację na nazwisko Martin.",
+        "Witamy! Czy mogę prosić o paszport?",
+        "Proszę bardzo. Czy śniadanie jest wliczone?"
+      ],
+      "italian-travelers-v1": [
+        "Dzień dobry, poproszę cappuccino i croissanta.",
+        "Podać przy barze czy do stolika?",
+        "Przy barze, dziękuję. Czy najpierw płacę w kasie?"
+      ],
+      "chinese-travelers-v1": [
+        "Przepraszam, ile to kosztuje?",
+        "Dwadzieścia pięć juanów. Może pan zapłacić Alipay lub WeChat.",
+        "Dobrze, zapłacę przez Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Poproszę dwa bilety dla dorosłych.",
+        "Czy mogę zrobić tu zdjęcie?",
+        "Tak, proszę tylko bez lampy błyskowej."
+      ],
+      "korean-travelers-v1": [
+        "Gdzie jest stacja metra?",
+        "Chcę doładować moją kartę T-money.",
+        "Czy ten pociąg jedzie do Myeongdong?"
+      ]
+    }
   },
   "ru": {
     "title": "Linguae · Indie Atelier",
@@ -335,7 +683,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Слушать (3 фразы)",
     "downloadZipBtn": "⬇ Скачать (.zip)",
     "downloadFullCourseBtn": "⬇ Скачать весь курс (.zip)",
-    "footerPrefix": "Linguae • Бесплатное ПО без рекламы от "
+    "footerPrefix": "Linguae • Бесплатное ПО без рекламы от ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Английский для путешествий (США)",
+        "desc": "10 уроков: кофейня ('for here or to go'), чаевые и налоги, метро, вежливые просьбы."
+      },
+      "french-travelers-v1": {
+        "title": "Французский для путешествий",
+        "desc": "10 уроков: Bonjour Madame/Monsieur, булочная, бистро и счёт, метро и SNCF, вежливое vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Итальянский для путешествий",
+        "desc": "10 уроков: кофе al banco, компостирование билетов, траттория, вежливое Lei/tu, словарь."
+      },
+      "chinese-travelers-v1": {
+        "title": "Китайский (упрощённый) для путешествий",
+        "desc": "10 уроков: оплата QR Alipay/WeChat, чайные, острота блюд, метро и скоростные поезда, вежливое 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Японский для путешествий",
+        "desc": "10 уроков: sumimasen, касса в комбини, карты IC и синкансэн, рамэн, tax-free."
+      },
+      "korean-travelers-v1": {
+        "title": "Корейский для путешествий",
+        "desc": "10 уроков: вежливость чондэтмаль, айс-американо и круглосуточные магазины, карта T-money, корейское барбекю."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Здравствуйте! Можно большой айс-латте с собой?",
+        "Конечно. Что-нибудь ещё?",
+        "Нет, спасибо, это всё."
+      ],
+      "french-travelers-v1": [
+        "Добрый вечер, у меня бронь на имя Мартен.",
+        "Добро пожаловать! Можно ваш паспорт, пожалуйста?",
+        "Вот, пожалуйста. Завтрак включён?"
+      ],
+      "italian-travelers-v1": [
+        "Доброе утро, мне, пожалуйста, капучино и круассан.",
+        "Будете за стойкой или за столиком?",
+        "За стойкой, спасибо. Сначала оплатить на кассе?"
+      ],
+      "chinese-travelers-v1": [
+        "Извините, сколько это стоит?",
+        "Двадцать пять юаней. Можно отсканировать Alipay или WeChat.",
+        "Хорошо, я оплачу через Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Два взрослых билета, пожалуйста.",
+        "Можно здесь сфотографировать?",
+        "Да, только без вспышки, пожалуйста."
+      ],
+      "korean-travelers-v1": [
+        "Где станция метро?",
+        "Я хочу пополнить карту T-money.",
+        "Этот поезд идёт до Мёндона?"
+      ]
+    }
   },
   "tr": {
     "title": "Linguae · Indie Atelier",
@@ -372,7 +778,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Dinle (3 cümle)",
     "downloadZipBtn": "⬇ İndir (.zip)",
     "downloadFullCourseBtn": "⬇ Tüm kursu indir (.zip)",
-    "footerPrefix": "Linguae • Ücretsiz ve reklamsız yazılım: "
+    "footerPrefix": "Linguae • Ücretsiz ve reklamsız yazılım: ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Gezginler için İngilizce (ABD)",
+        "desc": "10 ders: kahve dükkanı ('for here or to go'), bahşiş ve vergiler, metro, kibar istekler."
+      },
+      "french-travelers-v1": {
+        "title": "Gezginler için Fransızca",
+        "desc": "10 ders: Bonjour Madame/Monsieur, fırın, bistro ve hesap, metro ve SNCF, kibar vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Gezginler için İtalyanca",
+        "desc": "10 ders: al banco kahve, tren bileti onaylama, trattoria, Lei/tu nezaketi, sözlük."
+      },
+      "chinese-travelers-v1": {
+        "title": "Gezginler için Çince (Basitleştirilmiş)",
+        "desc": "10 ders: Alipay/WeChat QR ödeme, çay evleri, acılık derecesi, metro ve hızlı tren, kibar 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Gezginler için Japonca",
+        "desc": "10 ders: sumimasen, konbini kasası, IC kartları ve Shinkansen, ramen, tax-free."
+      },
+      "korean-travelers-v1": {
+        "title": "Gezginler için Korece",
+        "desc": "10 ders: jondaetmal nezaketi, buzlu Americano ve marketler, T-money kartı, Kore barbeküsü."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Merhaba! Paket olarak büyük boy buzlu latte alabilir miyim?",
+        "Tabii. Başka bir şey?",
+        "Hayır teşekkürler, bu kadar."
+      ],
+      "french-travelers-v1": [
+        "İyi akşamlar, Martin adına bir rezervasyonum var.",
+        "Hoş geldiniz! Pasaportunuzu görebilir miyim lütfen?",
+        "Buyurun. Kahvaltı dahil mi?"
+      ],
+      "italian-travelers-v1": [
+        "Günaydın, bir kapuçino ve bir kruvasan rica ediyorum.",
+        "Barda mı yoksa masada mı alacaksınız?",
+        "Barda, teşekkürler. Önce kasada mı ödeyeyim?"
+      ],
+      "chinese-travelers-v1": [
+        "Afedersiniz, bunun fiyatı nedir?",
+        "Yirmi beş yuan. Alipay veya WeChat ile okutabilirsiniz.",
+        "Tamam, Alipay ile ödeyeceğim."
+      ],
+      "japanese-travelers-v1": [
+        "İki yetişkin bileti, lütfen.",
+        "Burada fotoğraf çekebilir miyim?",
+        "Evet, lütfen flaşsız çekin."
+      ],
+      "korean-travelers-v1": [
+        "Metro istasyonu nerede?",
+        "T-money kartıma bakiye yüklemek istiyorum.",
+        "Bu tren Myeongdong'a gidiyor mu?"
+      ]
+    }
   },
   "vi": {
     "title": "Linguae · Indie Atelier",
@@ -409,7 +873,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Nghe thử (3 câu)",
     "downloadZipBtn": "⬇ Tải xuống (.zip)",
     "downloadFullCourseBtn": "⬇ Tải toàn bộ khóa học (.zip)",
-    "footerPrefix": "Linguae • Phần mềm miễn phí & không quảng cáo của "
+    "footerPrefix": "Linguae • Phần mềm miễn phí & không quảng cáo của ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Tiếng Anh du lịch (Mỹ)",
+        "desc": "10 bài: quán cà phê ('for here or to go'), tiền boa & thuế, tàu điện ngầm, cách nói lịch sự."
+      },
+      "french-travelers-v1": {
+        "title": "Tiếng Pháp du lịch",
+        "desc": "10 bài: Bonjour Madame/Monsieur, tiệm bánh, quán ăn & tính tiền, tàu điện & SNCF, đại từ vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Tiếng Ý du lịch",
+        "desc": "10 bài: cà phê al banco, dập vé tàu, quán trattoria, xưng hô Lei/tu, từ điển tích hợp."
+      },
+      "chinese-travelers-v1": {
+        "title": "Tiếng Trung (Giản thể) du lịch",
+        "desc": "10 bài: thanh toán QR Alipay/WeChat, quán trà, mức độ cay, tàu điện & tàu cao tốc, lịch sự 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Tiếng Nhật du lịch",
+        "desc": "10 bài: sumimasen, quầy thu ngân konbini, thẻ IC & Shinkansen, ramen, miễn thuế."
+      },
+      "korean-travelers-v1": {
+        "title": "Tiếng Hàn du lịch",
+        "desc": "10 bài: kính ngữ jondaetmal, cà phê đá & cửa hàng tiện lợi, thẻ T-money, thịt nướng Hàn Quốc."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Chào bạn! Cho mình một ly latte đá cỡ lớn mang đi nhé?",
+        "Được chứ. Bạn cần thêm gì không?",
+        "Không cảm ơn, vậy thôi ạ."
+      ],
+      "french-travelers-v1": [
+        "Chào buổi tối, tôi có đặt phòng tên Martin.",
+        "Chào mừng! Cho tôi xem hộ chiếu của bạn được không?",
+        "Đây ạ. Đã bao gồm bữa sáng chưa?"
+      ],
+      "italian-travelers-v1": [
+        "Chào buổi sáng, cho tôi một cappuccino và một bánh sừng bò.",
+        "Bạn dùng tại quầy hay tại bàn?",
+        "Tại quầy, cảm ơn. Tôi thanh toán ở quầy thu ngân trước nhé?"
+      ],
+      "chinese-travelers-v1": [
+        "Xin lỗi, cái này bao nhiêu tiền?",
+        "Hai mươi lăm tệ. Bạn có thể quét Alipay hoặc WeChat.",
+        "Được, tôi trả bằng Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Cho tôi hai vé người lớn.",
+        "Tôi chụp ảnh ở đây được không?",
+        "Được, nhưng vui lòng tắt đèn flash nhé."
+      ],
+      "korean-travelers-v1": [
+        "Ga tàu điện ngầm ở đâu vậy?",
+        "Tôi muốn nạp tiền vào thẻ T-money.",
+        "Tàu này có đi Myeongdong không?"
+      ]
+    }
   },
   "id": {
     "title": "Linguae · Indie Atelier",
@@ -446,7 +968,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Dengarkan (3 frasa)",
     "downloadZipBtn": "⬇ Unduh (.zip)",
     "downloadFullCourseBtn": "⬇ Unduh kursus penuh (.zip)",
-    "footerPrefix": "Linguae • Perangkat lunak gratis & tanpa iklan oleh "
+    "footerPrefix": "Linguae • Perangkat lunak gratis & tanpa iklan oleh ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Bahasa Inggris untuk Wisatawan (AS)",
+        "desc": "10 pelajaran: kedai kopi ('for here or to go'), tip & pajak, kereta bawah tanah, permintaan sopan."
+      },
+      "french-travelers-v1": {
+        "title": "Bahasa Prancis untuk Wisatawan",
+        "desc": "10 pelajaran: Bonjour Madame/Monsieur, toko roti, bistro & tagihan, metro & SNCF, kata sopan vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Bahasa Italia untuk Wisatawan",
+        "desc": "10 pelajaran: kopi al banco, validasi tiket kereta, trattoria, kesopanan Lei/tu, glosarium."
+      },
+      "chinese-travelers-v1": {
+        "title": "Bahasa Mandarin (Sederhana) untuk Wisatawan",
+        "desc": "10 pelajaran: bayar QR Alipay/WeChat, kedai teh, tingkat pedas, MRT & kereta cepat, sopan 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Bahasa Jepang untuk Wisatawan",
+        "desc": "10 pelajaran: sumimasen, kasir konbini, kartu IC & Shinkansen, ramen, bebas pajak."
+      },
+      "korean-travelers-v1": {
+        "title": "Bahasa Korea untuk Wisatawan",
+        "desc": "10 pelajaran: kesopanan jondaetmal, es kopi & minimarket, kartu T-money, BBQ Korea."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Halo! Boleh pesan es latte besar untuk dibawa pulang?",
+        "Tentu. Ada lagi?",
+        "Tidak terima kasih, itu saja."
+      ],
+      "french-travelers-v1": [
+        "Selamat malam, saya punya reservasi atas nama Martin.",
+        "Selamat datang! Boleh lihat paspor Anda?",
+        "Ini dia. Apakah sarapan sudah termasuk?"
+      ],
+      "italian-travelers-v1": [
+        "Selamat pagi, saya pesan satu cappuccino dan satu croissant.",
+        "Minum di konter atau di meja?",
+        "Di konter saja, terima kasih. Bayar di kasir dulu?"
+      ],
+      "chinese-travelers-v1": [
+        "Permisi, ini harganya berapa?",
+        "Dua puluh lima yuan. Bisa scan pakai Alipay atau WeChat.",
+        "Baik, saya bayar pakai Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Dua tiket dewasa, tolong.",
+        "Bolehkah saya foto di sini?",
+        "Boleh, tapi tanpa flash ya."
+      ],
+      "korean-travelers-v1": [
+        "Di mana stasiun kereta bawah tanah?",
+        "Saya mau isi ulang kartu T-money saya.",
+        "Apakah kereta ini menuju Myeongdong?"
+      ]
+    }
   },
   "fil": {
     "title": "Linguae · Indie Atelier",
@@ -483,7 +1063,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 Pakinggan (3 parirala)",
     "downloadZipBtn": "⬇ I-download (.zip)",
     "downloadFullCourseBtn": "⬇ I-download ang buong kurso (.zip)",
-    "footerPrefix": "Linguae • Libre at walang ads na software ng "
+    "footerPrefix": "Linguae • Libre at walang ads na software ng ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "Ingles para sa mga Manlalakbay (US)",
+        "desc": "10 aralin: coffee shop ('for here or to go'), tip at buwis, subway, magagalang na hiling."
+      },
+      "french-travelers-v1": {
+        "title": "Pranses para sa mga Manlalakbay",
+        "desc": "10 aralin: Bonjour Madame/Monsieur, panaderya, bistro at bayarin, metro at SNCF, magalang na vous."
+      },
+      "italian-travelers-v1": {
+        "title": "Italyano para sa mga Manlalakbay",
+        "desc": "10 aralin: kape al banco, pag-validate ng tiket sa tren, trattoria, Lei/tu, glosaryo."
+      },
+      "chinese-travelers-v1": {
+        "title": "Tsino (Pinasimple) para sa mga Manlalakbay",
+        "desc": "10 aralin: Alipay/WeChat QR pay, tea shop, antas ng anghang, subway at high-speed rail, 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "Hapon para sa mga Manlalakbay",
+        "desc": "10 aralin: sumimasen, tanong sa konbini, IC card at Shinkansen, ramen, tax-free."
+      },
+      "korean-travelers-v1": {
+        "title": "Koreano para sa mga Manlalakbay",
+        "desc": "10 aralin: paggalang na jondaetmal, iced Americano at convenience store, T-money card, Korean BBQ."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "Hi! Puwede ba akong umorder ng malaking iced latte na take-out?",
+        "Sige. May iba pa ba?",
+        "Wala na salamat, iyon lang."
+      ],
+      "french-travelers-v1": [
+        "Magandang gabi, may reserbasyon ako sa pangalang Martin.",
+        "Maligayang pagdating! Puwede ko bang makita ang pasaporte mo?",
+        "Heto na. Kasama na ba ang almusal?"
+      ],
+      "italian-travelers-v1": [
+        "Magandang umaga, gusto ko ng isang cappuccino at croissant.",
+        "Sa counter o sa mesa mo ba iinumin?",
+        "Sa counter na lang, salamat. Magbabayad muna ba ako sa kahera?"
+      ],
+      "chinese-travelers-v1": [
+        "Paumanhin, magkano ito?",
+        "Dalawampu't limang yuan. Puwedeng mag-scan gamit ang Alipay o WeChat.",
+        "Sige, magbabayad ako gamit ang Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "Dalawang tiket para sa matanda, pakiusap.",
+        "Puwede ba akong kumuha ng litrato rito?",
+        "Oo, walang flash lang sana."
+      ],
+      "korean-travelers-v1": [
+        "Nasaan ang istasyon ng subway?",
+        "Gusto kong magpa-load ng T-money card ko.",
+        "Papunta ba sa Myeongdong ang treng ito?"
+      ]
+    }
   },
   "hi": {
     "title": "Linguae · Indie Atelier",
@@ -520,7 +1158,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 सुनें (3 वाक्य)",
     "downloadZipBtn": "⬇ डाउनलोड (.zip)",
     "downloadFullCourseBtn": "⬇ पूरा कोर्स डाउनलोड (.zip)",
-    "footerPrefix": "Linguae • मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर — "
+    "footerPrefix": "Linguae • मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर — ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "यात्रियों के लिए अंग्रेज़ी (US)",
+        "desc": "10 पाठ: कॉफ़ी शॉप ('for here or to go'), टिप व टैक्स, सबवे, विनम्र अनुरोध।"
+      },
+      "french-travelers-v1": {
+        "title": "यात्रियों के लिए फ़्रेंच",
+        "desc": "10 पाठ: Bonjour Madame/Monsieur, बेकरी, बिस्ट्रो व बिल, मेट्रो व SNCF, विनम्र vous।"
+      },
+      "italian-travelers-v1": {
+        "title": "यात्रियों के लिए इतालवी",
+        "desc": "10 पाठ: al banco कॉफ़ी, ट्रेन टिकट सत्यापन, ट्रैतोरिया, Lei/tu शिष्टाचार, शब्दकोश।"
+      },
+      "chinese-travelers-v1": {
+        "title": "यात्रियों के लिए चीनी (सरलीकृत)",
+        "desc": "10 पाठ: Alipay/WeChat QR भुगतान, टी शॉप, तीखापन, मेट्रो व हाई-स्पीड ट्रेन, विनम्र 请问।"
+      },
+      "japanese-travelers-v1": {
+        "title": "यात्रियों के लिए जापानी",
+        "desc": "10 पाठ: sumimasen, कोन्बिनी काउंटर, IC कार्ड व शिंकानसेन, रामेन, टैक्स-फ़्री।"
+      },
+      "korean-travelers-v1": {
+        "title": "यात्रियों के लिए कोरियाई",
+        "desc": "10 पाठ: jondaetmal शिष्टाचार, आइस्ड अमेरिकानो व सुविधा स्टोर, T-money कार्ड, कोरियन BBQ।"
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "नमस्ते! क्या मुझे ले जाने के लिए एक बड़ा आइस्ड लाते मिल सकता है?",
+        "ज़रूर। और कुछ?",
+        "नहीं धन्यवाद, बस इतना ही।"
+      ],
+      "french-travelers-v1": [
+        "शुभ संध्या, मेरे पास मार्टिन के नाम से बुकिंग है।",
+        "स्वागत है! क्या मैं आपका पासपोर्ट देख सकता हूँ?",
+        "यह लीजिए। क्या नाश्ता शामिल है?"
+      ],
+      "italian-travelers-v1": [
+        "सुप्रभात, मुझे एक कैपुचीनो और एक क्रोइसैन चाहिए।",
+        "क्या आप इसे काउंटर पर लेंगे या टेबल पर?",
+        "काउंटर पर, धन्यवाद। क्या पहले कैशियर को भुगतान करना होगा?"
+      ],
+      "chinese-travelers-v1": [
+        "माफ़ कीजिए, यह कितने का है?",
+        "पच्चीस युआन। आप Alipay या WeChat से स्कैन कर सकते हैं।",
+        "ठीक है, मैं Alipay से भुगतान करूँगा।"
+      ],
+      "japanese-travelers-v1": [
+        "कृपया दो वयस्क टिकट दीजिए।",
+        "क्या मैं यहाँ फ़ोटो ले सकता हूँ?",
+        "हाँ, कृपया बिना फ़्लैश के।"
+      ],
+      "korean-travelers-v1": [
+        "सबवे स्टेशन कहाँ है?",
+        "मैं अपना T-money कार्ड रिचार्ज करना चाहता हूँ।",
+        "क्या यह ट्रेन म्योंगडोंग जाती है?"
+      ]
+    }
   },
   "th": {
     "title": "Linguae · Indie Atelier",
@@ -557,7 +1253,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 ฟังตัวอย่าง (3 ประโยค)",
     "downloadZipBtn": "⬇ ดาวน์โหลด (.zip)",
     "downloadFullCourseBtn": "⬇ ดาวน์โหลดทั้งคอร์ส (.zip)",
-    "footerPrefix": "Linguae • ซอฟต์แวร์ฟรีและไม่มีโฆษณา โดย "
+    "footerPrefix": "Linguae • ซอฟต์แวร์ฟรีและไม่มีโฆษณา โดย ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "ภาษาอังกฤษสำหรับนักเดินทาง (US)",
+        "desc": "10 บท: ร้านกาแฟ ('for here or to go') ทิปและภาษี รถไฟใต้ดิน คำขอสุภาพ"
+      },
+      "french-travelers-v1": {
+        "title": "ภาษาฝรั่งเศสสำหรับนักเดินทาง",
+        "desc": "10 บท: Bonjour Madame/Monsieur ร้านเบเกอรี บิสโทรและเช็กบิล เมโทรและ SNCF คำสุภาพ vous"
+      },
+      "italian-travelers-v1": {
+        "title": "ภาษาอิตาลีสำหรับนักเดินทาง",
+        "desc": "10 บท: กาแฟ al banco การตอกบัตรรถไฟ ร้านอาหาร คำสุภาพ Lei/tu และคำศัพท์"
+      },
+      "chinese-travelers-v1": {
+        "title": "ภาษาจีน (ตัวย่อ) สำหรับนักเดินทาง",
+        "desc": "10 บท: สแกนจ่าย Alipay/WeChat ร้านชา ระดับความเผ็ด รถไฟใต้ดินและความเร็วสูง คำสุภาพ 请问"
+      },
+      "japanese-travelers-v1": {
+        "title": "ภาษาญี่ปุ่นสำหรับนักเดินทาง",
+        "desc": "10 บท: sumimasen แคชเชียร์ร้านสะดวกซื้อ บัตร IC และชินคันเซ็น ราเมน ปลอดภาษี"
+      },
+      "korean-travelers-v1": {
+        "title": "ภาษาเกาหลีสำหรับนักเดินทาง",
+        "desc": "10 บท: คำสุภาพ jondaetmal อเมริกาโนเย็นและร้านสะดวกซื้อ บัตร T-money ปิ้งย่างเกาหลี"
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "สวัสดีครับ ขอไอซ์ลาเต้แก้วใหญ่กลับบ้านหนึ่งแก้วครับ",
+        "ได้เลยครับ รับอะไรเพิ่มไหมครับ?",
+        "ไม่ครับ ขอบคุณ แค่นี้ครับ"
+      ],
+      "french-travelers-v1": [
+        "สวัสดีตอนเย็น ฉันจองไว้ในชื่อมาร์แตง",
+        "ยินดีต้อนรับ! ขอดูพาสปอร์ตหน่อยได้ไหมครับ?",
+        "นี่ครับ รวมอาหารเช้าด้วยไหมครับ?"
+      ],
+      "italian-travelers-v1": [
+        "สวัสดีตอนเช้า ขอคาปูชิโน่กับครัวซองต์อย่างละหนึ่งครับ",
+        "ทานที่เคาน์เตอร์หรือที่โต๊ะดีครับ?",
+        "ที่เคาน์เตอร์ครับ ขอบคุณ ต้องจ่ายที่แคชเชียร์ก่อนไหมครับ?"
+      ],
+      "chinese-travelers-v1": [
+        "ขอโทษครับ อันนี้ราคาเท่าไหร่?",
+        "ยี่สิบห้าหยวนครับ สแกนจ่ายด้วย Alipay หรือ WeChat ได้เลย",
+        "โอเค ผมจ่ายด้วย Alipay ครับ"
+      ],
+      "japanese-travelers-v1": [
+        "ตั๋วผู้ใหญ่สองใบครับ",
+        "ถ่ายรูปตรงนี้ได้ไหมครับ?",
+        "ได้ครับ แต่รบกวนงดใช้แฟลชนะครับ"
+      ],
+      "korean-travelers-v1": [
+        "สถานีรถไฟใต้ดินอยู่ที่ไหนครับ?",
+        "ฉันอยากเติมเงินบัตร T-money ครับ",
+        "รถไฟขบวนนี้ไปมยองดงไหมครับ?"
+      ]
+    }
   },
   "ko": {
     "title": "Linguae · Indie Atelier",
@@ -594,7 +1348,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 들어보기 (3문장)",
     "downloadZipBtn": "⬇ 다운로드 (.zip)",
     "downloadFullCourseBtn": "⬇ 전체 코스 다운로드 (.zip)",
-    "footerPrefix": "Linguae • 무료 및 광고 없는 소프트웨어 — "
+    "footerPrefix": "Linguae • 무료 및 광고 없는 소프트웨어 — ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "여행자를 위한 영어 (미국)",
+        "desc": "10개 레슨: 카페('for here or to go'), 팁과 세금, 지하철, 정중한 요청."
+      },
+      "french-travelers-v1": {
+        "title": "여행자를 위한 프랑스어",
+        "desc": "10개 레슨: Bonjour Madame/Monsieur, 빵집, 비스트로와 계산서, 메트로 & SNCF, 존댓말 vous."
+      },
+      "italian-travelers-v1": {
+        "title": "여행자를 위한 이탈리아어",
+        "desc": "10개 레슨: 바(al banco) 커피, 기차표 개찰, 트라토리아, 존댓말 Lei/tu, 내장 단어장."
+      },
+      "chinese-travelers-v1": {
+        "title": "여행자를 위한 중국어(간체)",
+        "desc": "10개 레슨: 알리페이/위챗 QR 결제, 찻집, 매운 정도, 지하철과 고속철도, 공손한 请问."
+      },
+      "japanese-travelers-v1": {
+        "title": "여행자를 위한 일본어",
+        "desc": "10개 레슨: 스미마센, 편의점 계산대, IC 카드와 신칸센, 라멘, 면세."
+      },
+      "korean-travelers-v1": {
+        "title": "여행자를 위한 한국어",
+        "desc": "10개 레슨: 존댓말 예절, 아이스 아메리카노와 편의점, 티머니 카드, 한국식 바비큐."
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "안녕하세요! 테이크아웃으로 큰 아이스 라떼 한 잔 주실 수 있나요?",
+        "네, 그럼요. 더 필요한 건 없으세요?",
+        "아니요, 감사합니다. 그게 다예요."
+      ],
+      "french-travelers-v1": [
+        "안녕하세요, 마르탱(Martin) 이름으로 예약했습니다.",
+        "환영합니다! 여권을 좀 볼 수 있을까요?",
+        "여기 있습니다. 조식도 포함되어 있나요?"
+      ],
+      "italian-travelers-v1": [
+        "안녕하세요, 카푸치노 한 잔과 크루아상 하나 주세요.",
+        "바에서 드시겠어요, 테이블에서 드시겠어요?",
+        "바에서 마실게요, 감사합니다. 계산대에서 먼저 결제할까요?"
+      ],
+      "chinese-travelers-v1": [
+        "실례지만 이거 얼마예요?",
+        "25위안입니다. 알리페이나 위챗으로 스캔하시면 됩니다.",
+        "네, 알리페이로 결제할게요."
+      ],
+      "japanese-travelers-v1": [
+        "어른 두 장 부탁합니다.",
+        "여기서 사진 찍어도 되나요?",
+        "네, 플래시는 끄고 찍어 주세요."
+      ],
+      "korean-travelers-v1": [
+        "Where is the subway station?",
+        "I want to top up my T-money card.",
+        "Does this train go to Myeongdong?"
+      ]
+    }
   },
   "ja": {
     "title": "Linguae · Indie Atelier",
@@ -631,7 +1443,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 試聴する（3フレーズ）",
     "downloadZipBtn": "⬇ ダウンロード (.zip)",
     "downloadFullCourseBtn": "⬇ 全コースをダウンロード (.zip)",
-    "footerPrefix": "Linguae • 無料・広告なしのソフトウェア — "
+    "footerPrefix": "Linguae • 無料・広告なしのソフトウェア — ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "旅行者のための英語（米国）",
+        "desc": "全10課：カフェ（'for here or to go'）、チップと税金、地下鉄、丁寧な依頼。"
+      },
+      "french-travelers-v1": {
+        "title": "旅行者のためのフランス語",
+        "desc": "全10課：Bonjour Madame/Monsieur、パン屋、ビストロとお会計、メトロ＆SNCF、敬語 vous。"
+      },
+      "italian-travelers-v1": {
+        "title": "旅行者のためのイタリア語",
+        "desc": "全10課：立ち飲み（al banco）コーヒー、切符の刻印、トラットリア、敬称 Lei/tu、用語集。"
+      },
+      "chinese-travelers-v1": {
+        "title": "旅行者のための中国語（簡体字）",
+        "desc": "全10課：Alipay/WeChat QR決済、茶館、辛さ指定、地下鉄と高速鉄道、丁寧な「请问」。"
+      },
+      "japanese-travelers-v1": {
+        "title": "旅行者のための日本語",
+        "desc": "全10課：「すみません」、コンビニのレジ、ICカード＆新幹線、ラーメン、免税。"
+      },
+      "korean-travelers-v1": {
+        "title": "旅行者のための韓国語",
+        "desc": "全10課：敬語（존댓말）、アイスアメリカーノとコンビニ、T-moneyカード、韓国焼肉。"
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "こんにちは！持ち帰りで大きいアイスラテをひとつください。",
+        "かしこまりました。他にご注文は？",
+        "いいえ、これだけです。ありがとう。"
+      ],
+      "french-travelers-v1": [
+        "こんばんは、マルタン（Martin）の名前で予約しています。",
+        "ようこそ！パスポートを拝見できますか？",
+        "はい、どうぞ。朝食は含まれていますか？"
+      ],
+      "italian-travelers-v1": [
+        "おはようございます、カプチーノとクロワッサンをひとつずつお願いします。",
+        "カウンターとテーブルのどちらになさいますか？",
+        "カウンターでお願いします。先にレジで支払いますか？"
+      ],
+      "chinese-travelers-v1": [
+        "すみません、これはいくらですか？",
+        "25元です。Alipay か WeChat でスキャンできます。",
+        "わかりました、Alipay で払います。"
+      ],
+      "japanese-travelers-v1": [
+        "Two adult tickets, please.",
+        "May I take a photo here?",
+        "Yes, no flash please."
+      ],
+      "korean-travelers-v1": [
+        "地下鉄の駅はどこですか？",
+        "T-money カードにチャージしたいです。",
+        "この電車は明洞（ミョンドン）に行きますか？"
+      ]
+    }
   },
   "zh-Hans": {
     "title": "Linguae · Indie Atelier",
@@ -668,7 +1538,65 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 试听（3 句）",
     "downloadZipBtn": "⬇ 下载 (.zip)",
     "downloadFullCourseBtn": "⬇ 下载完整课程 (.zip)",
-    "footerPrefix": "Linguae • 免费且无广告的软件 — "
+    "footerPrefix": "Linguae • 免费且无广告的软件 — ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "旅行英语（美国）",
+        "desc": "10 课：咖啡店（堂食或外带）、小费与税费、地铁街区、礼貌请求。"
+      },
+      "french-travelers-v1": {
+        "title": "旅行法语",
+        "desc": "10 课：Bonjour Madame/Monsieur、面包店、小酒馆与买单、地铁与 SNCF、敬语 vous。"
+      },
+      "italian-travelers-v1": {
+        "title": "旅行意大利语",
+        "desc": "10 课：吧台站饮咖啡、火车票打孔、小餐馆、敬称 Lei/tu、内置词汇表。"
+      },
+      "chinese-travelers-v1": {
+        "title": "旅行中文（简体）",
+        "desc": "10 课：支付宝/微信扫码支付、茶馆、辣度表达、地铁与高铁、礼貌用语“请问”。"
+      },
+      "japanese-travelers-v1": {
+        "title": "旅行日语",
+        "desc": "10 课：sumimasen、便利店收银问答、IC 卡与新干线、拉面、免税。"
+      },
+      "korean-travelers-v1": {
+        "title": "旅行韩语",
+        "desc": "10 课：敬语表达、冰美式与便利店、T-money 交通卡、韩式烤肉。"
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "你好！请给我一杯大杯冰拿铁带走。",
+        "好的。还要点别的吗？",
+        "不用了谢谢，就这些。"
+      ],
+      "french-travelers-v1": [
+        "晚上好，我用 Martin 的名字预订了。",
+        "欢迎！请问可以看一下您的护照吗？",
+        "给您。请问包含早餐吗？"
+      ],
+      "italian-travelers-v1": [
+        "早上好，我要一杯卡布奇诺和一个牛角包。",
+        "请问在吧台喝还是在桌边喝？",
+        "在吧台喝，谢谢。我需要先去收银台结账吗？"
+      ],
+      "chinese-travelers-v1": [
+        "Excuse me, how much is this?",
+        "Twenty-five yuan. You can scan with Alipay or WeChat.",
+        "Okay, I'll pay with Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "请给我两张成人票。",
+        "请问这里可以拍照吗？",
+        "可以，请不要开闪光灯。"
+      ],
+      "korean-travelers-v1": [
+        "请问地铁站在哪里？",
+        "我想给我的 T-money 卡充值。",
+        "这趟列车去明洞吗？"
+      ]
+    }
   },
   "zh-Hant": {
     "title": "Linguae · Indie Atelier",
@@ -705,6 +1633,64 @@ window.LINGUAE_I18N = {
     "listenSamplesBtn": "🔊 試聽（3 句）",
     "downloadZipBtn": "⬇ 下載 (.zip)",
     "downloadFullCourseBtn": "⬇ 下載完整課程 (.zip)",
-    "footerPrefix": "Linguae • 免費且無廣告的軟體 — "
+    "footerPrefix": "Linguae • 免費且無廣告的軟體 — ",
+    "courseMeta": {
+      "english-travelers-v1": {
+        "title": "旅遊英語（美國）",
+        "desc": "10 課：咖啡廳（內用或外帶）、小費與稅金、地鐵街區、禮貌請求。"
+      },
+      "french-travelers-v1": {
+        "title": "旅遊法語",
+        "desc": "10 課：Bonjour Madame/Monsieur、麵包店、餐酒館與結帳、地鐵與 SNCF、敬語 vous。"
+      },
+      "italian-travelers-v1": {
+        "title": "旅遊義大利語",
+        "desc": "10 課：吧台咖啡、火車票打票、小餐館、敬稱 Lei/tu、內建詞彙表。"
+      },
+      "chinese-travelers-v1": {
+        "title": "旅遊中文（簡體）",
+        "desc": "10 課：支付寶/微信掃碼支付、茶館、辣度選擇、地鐵與高鐵、禮貌用語「請問」。"
+      },
+      "japanese-travelers-v1": {
+        "title": "旅遊日語",
+        "desc": "10 課：sumimasen、便利商店結帳、IC 卡與新幹線、拉麵、免稅。"
+      },
+      "korean-travelers-v1": {
+        "title": "旅遊韓語",
+        "desc": "10 課：敬語表達、冰美式與便利商店、T-money 卡、韓式烤肉。"
+      }
+    },
+    "sampleTrans": {
+      "english-travelers-v1": [
+        "你好！請給我一杯大杯冰拿鐵外帶。",
+        "好的。還要點別的嗎？",
+        "不用了謝謝，就這些。"
+      ],
+      "french-travelers-v1": [
+        "晚上好，我用 Martin 的名字預訂了。",
+        "歡迎！請問可以看一下您的護照嗎？",
+        "給您。請問包含早餐嗎？"
+      ],
+      "italian-travelers-v1": [
+        "早安，我要一杯卡布奇諾和一個可頌。",
+        "請問在吧台喝還是在桌邊喝？",
+        "在吧台喝，謝謝。我需要先去櫃檯結帳嗎？"
+      ],
+      "chinese-travelers-v1": [
+        "Excuse me, how much is this?",
+        "Twenty-five yuan. You can scan with Alipay or WeChat.",
+        "Okay, I'll pay with Alipay."
+      ],
+      "japanese-travelers-v1": [
+        "請給我兩張成人票。",
+        "請問這裡可以拍照嗎？",
+        "可以，請不要開閃光燈。"
+      ],
+      "korean-travelers-v1": [
+        "請問地鐵站在哪裡？",
+        "我想幫我的 T-money 卡儲值。",
+        "這班列車有到明洞嗎？"
+      ]
+    }
   }
 };

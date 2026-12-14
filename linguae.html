@@ -784,24 +784,41 @@
       audio.play().catch(stopSampleAudio);
     }
 
+    function getCourseMeta(c, dict, code) {
+      const isFr = code === "fr";
+      return (dict.courseMeta && dict.courseMeta[c.id]) || {
+        title: isFr ? c.titleFr : c.titleEn,
+        desc: isFr ? c.descFr : c.descEn
+      };
+    }
+
     function openSampleModal(courseId) {
       const c = COURSES.find((x) => x.id === courseId);
       if (!c) return;
       stopSampleAudio();
       const isFr = _currentLang === "fr";
-      const dict = I18N[_currentLang];
-      document.getElementById("sampleModalTitle").textContent = `${c.flag} ${isFr ? c.titleFr : c.titleEn}`;
+      const dict = Object.assign({}, I18N.en, I18N[_currentLang] || {});
+      const meta = getCourseMeta(c, dict, _currentLang);
+      const sameLang = c.lang === _currentLang || (c.lang === "zh" && (_currentLang === "zh-Hans" || _currentLang === "zh-Hant"));
+      const transLang = sameLang ? (c.lang === "en" ? "fr" : "en") : _currentLang;
+      const transDict = I18N[transLang] || I18N.en;
+      const transList = transDict.sampleTrans && transDict.sampleTrans[c.id];
+
+      document.getElementById("sampleModalTitle").textContent = `${c.flag} ${meta.title}`;
       const list = document.getElementById("sampleModalList");
-      list.innerHTML = c.samples.map((s) => `
+      list.innerHTML = c.samples.map((s, i) => {
+        const transText = transLang === "fr" ? s.fr : (transLang === "en" ? s.en : ((transList && transList[i]) || s.en));
+        return `
         <div class="sample-row">
           <div>
             <div class="sample-native">${s.text}</div>
             ${s.rom ? `<div class="sample-rom">${s.rom}</div>` : ""}
-            <div class="sample-trans">${isFr ? s.fr : s.en}</div>
+            <div class="sample-trans">${transText}</div>
           </div>
           <button class="play-btn" type="button" aria-label="Play" onclick="toggleSampleAudio('${s.src}', this)">▶</button>
         </div>
-      `).join("");
+      `;
+      }).join("");
       const dl = document.getElementById("sampleModalDownload");
       dl.href = `${COURSE_BASE}${c.id}.zip`;
       dl.textContent = `${dict.downloadFullCourseBtn} (${isFr ? c.sizeFr : c.sizeEn})`;
@@ -817,22 +834,25 @@
       const grid = document.getElementById("coursesGrid");
       if (!grid) return;
       const isFr = code === "fr";
-      const dict = I18N[code];
-      grid.innerHTML = COURSES.map((c) => `
+      const dict = Object.assign({}, I18N.en, I18N[code] || {});
+      grid.innerHTML = COURSES.map((c) => {
+        const meta = getCourseMeta(c, dict, code);
+        return `
         <div class="course-card">
           <div>
             <div class="course-head">
-              <div class="course-title"><span>${c.flag}</span><span>${isFr ? c.titleFr : c.titleEn}</span></div>
+              <div class="course-title"><span>${c.flag}</span><span>${meta.title}</span></div>
               <span class="course-size">${isFr ? c.sizeFr : c.sizeEn}</span>
             </div>
-            <p class="course-desc" style="margin-top:8px;">${isFr ? c.descFr : c.descEn}</p>
+            <p class="course-desc" style="margin-top:8px;">${meta.desc}</p>
           </div>
           <div class="course-actions">
             <button class="course-btn" type="button" onclick="openSampleModal('${c.id}')">${dict.listenSamplesBtn}</button>
             <a class="course-btn primary" href="${COURSE_BASE}${c.id}.zip" target="_blank" rel="noopener">${dict.downloadZipBtn}</a>
           </div>
         </div>
-      `).join("");
+      `;
+      }).join("");
     }
 
     function renderPlatformDownloads(dict) {
