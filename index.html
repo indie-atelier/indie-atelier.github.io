@@ -503,13 +503,27 @@
           </div>
         </div>
         <ul class="features">
-          <li data-i18n="liF1">Importez vos manuels (PDF ou photos) et le lexique du livre avec OCR local ou Gemini Vision</li>
-          <li data-i18n="liF2">Prononciation hors-ligne (VITS) ou voix studio Google Cloud Chirp 3 HD en vitesse 1.0× et 0.75×</li>
-          <li data-i18n="liF3">Fiches, quiz, paires, dictée, grammaire, écoute répétée et suivi quotidien (répétition espacée)</li>
+          <li data-i18n="liF1">Apprenez directement à partir de vos propres supports — une simple leçon ou un manuel entier (PDF, photos, Anki, texte)</li>
+          <li data-i18n="liF2">Écoutez chaque mot et chaque phrase avec une voix naturelle (hors ligne ou Google Cloud HD, en 1.0× et 0.75×)</li>
+          <li data-i18n="liF3">Entraînez-vous avec fiches, quiz, paires, dictée, dialogues, grammaire et suivi quotidien</li>
         </ul>
         <div class="actions">
-          <span class="btn btn-soon" data-i18n="comingSoon">⏳ Bientôt disponible (PC &amp; Android)</span>
+          <a id="dl-linguae" class="btn btn-teal" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Télécharger Windows (.exe · 202 Mo)</span>
+          </a>
+          <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="linguae.html" data-i18n="discoverApp">Découvrir →</a>
+        </div>
+        <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:11.5px; color:var(--muted);">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
+        <div id="linuxbox-linguae" style="display:none; font-size:12px; color:var(--muted);">
+          <div data-i18n="debHint">Installation (Debian, Ubuntu, Mint) :</div>
+          <code id="cmd-linguae" style="display:block; background:var(--elevated); border:1px solid var(--border); border-radius:8px; padding:6px 10px; margin:4px 0; color:var(--text); user-select:all; overflow-x:auto;"></code>
+          <a id="tar-linguae" href="#" style="text-decoration:underline; text-underline-offset:3px;"></a>
+        </div>
+        <div class="meta-links">
+          <a id="alt-dl-linguae" href="#" style="display:none"></a>
+          <span id="alt-sep-linguae" style="display:none">·</span>
         </div>
       </article>
 
@@ -640,6 +654,11 @@
         linux: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Aji-linux-x64.deb", ext: ".deb", sizeMb: 277, cmd: "sudo apt install ./Aji-linux-x64.deb",
                  tar: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/Aji-linux-x64.tar.gz", sizeMb: 291 } }
       },
+      linguae: {
+        win: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe", ext: ".exe", sizeMb: 202 },
+        linux: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb", ext: ".deb", sizeMb: 192, cmd: "sudo apt install ./Linguae-linux-x64.deb",
+                 tar: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz", sizeMb: 203 } }
+      },
       singnote: {
         win: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/windows-apps/SingNote-Setup.exe", ext: ".exe", sizeMb: 548 },
         linux: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/SingNote-linux-x64.deb", ext: ".deb", sizeMb: 631, cmd: "sudo apt install ./SingNote-linux-x64.deb",
@@ -688,9 +707,9 @@
         "esF3": "A-B loop, 50–125% speed without pitch shift, calibrated mic, and HyVibe 2 looper export",
         "esDl": "Download Windows (.exe · v1.0.0)",
         "liTag": "Foreign Languages · Textbooks, Voices & Quizzes",
-        "liF1": "Import textbooks (PDF or photos) and book glossaries with local OCR or Gemini Vision",
-        "liF2": "Offline pronunciation (VITS) or Google Cloud Chirp 3 HD voices at 1.0× and 0.75×",
-        "liF3": "Flashcards, quizzes, pairs, dictation, grammar, audio repeat, and daily spaced review",
+        "liF1": "Learn directly from your own materials — a single lesson or a full textbook (PDF, photos, Anki, text)",
+        "liF2": "Listen to every word and sentence with natural voices (offline or Google Cloud HD, at 1.0× and 0.75×)",
+        "liF3": "Practice with flashcards, quizzes, pairs, dictation, dialogues, grammar, and daily review",
         "discoverApp": "Learn more →",
         "comingSoon": "⏳ Coming soon (PC & Android)",
         "comingSoonPc": "⏳ Coming soon (Windows PC)",
@@ -722,9 +741,9 @@
       "esF3": "Boucle A-B, vitesse 50–125 % sans changer le pitch, micro calibré et export Looper HyVibe 2",
       "esDl": "Télécharger Windows (.exe · v1.0.0)",
       "liTag": "Langues étrangères · Manuels, Voix & Quiz",
-      "liF1": "Importez vos manuels (PDF ou photos) et le lexique du livre avec OCR local ou Gemini Vision",
-      "liF2": "Prononciation hors-ligne (VITS) ou voix studio Google Cloud Chirp 3 HD en vitesse 1.0× et 0.75×",
-      "liF3": "Fiches, quiz, paires, dictée, grammaire, écoute répétée et suivi quotidien (répétition espacée)",
+      "liF1": "Apprenez directement à partir de vos propres supports — une simple leçon ou un manuel entier (PDF, photos, Anki, texte)",
+      "liF2": "Écoutez chaque mot et chaque phrase avec une voix naturelle (hors ligne ou Google Cloud HD, en 1.0× et 0.75×)",
+      "liF3": "Entraînez-vous avec fiches, quiz, paires, dictée, dialogues, grammaire et suivi quotidien",
       "discoverApp": "Découvrir →",
       "comingSoon": "⏳ Bientôt disponible (PC & Android)",
       "comingSoonPc": "⏳ Bientôt disponible (Windows PC)",
@@ -740,7 +759,7 @@
     }
 
     function updateDownloads(dict) {
-      ["aji", "singnote", "tiradia"].forEach(app => {
+      ["aji", "linguae", "singnote", "tiradia"].forEach(app => {
         const cfg = DOWNLOADS[app];
         const primaryOs = cfg[visitorDesktopOs] ? visitorDesktopOs : "win";
         const secondaryOs = primaryOs === "linux" ? "win" : "linux";
@@ -776,14 +795,13 @@
             altSep.style.display = "inline";
             let tarEl = document.getElementById("alt-tar-" + app);
             if (secondaryOs === "linux") {
-              const tarName = app === "aji" ? "Aji-linux-x64.tar.gz" : (app === "singnote" ? "SingNote-Linux-x64.tar.gz" : "Tiradia-linux-x64.tar.gz");
               if (!tarEl) {
                 tarEl = document.createElement("a");
                 tarEl.id = "alt-tar-" + app;
                 tarEl.style.marginLeft = "6px";
                 altLink.insertAdjacentElement("afterend", tarEl);
               }
-              tarEl.href = "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linux-apps/" + tarName;
+              tarEl.href = secondary.tar.url;
               tarEl.textContent = "(.tar.gz)";
               tarEl.style.display = "inline";
             } else if (tarEl) {
