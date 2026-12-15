@@ -470,15 +470,15 @@
           Listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, dialogues, and grammar drills.
         </p>
         <div class="cta-row" id="primaryCta">
-          <a id="btn-win" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe" data-i18n="btnWin">⬇ Download for Windows (.exe · 202 MB)</a>
-          <a id="btn-linux-deb" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb" data-i18n="btnLinuxDeb" style="display:none;">⬇ Download for Linux (.deb · 192 MB)</a>
-          <a id="btn-linux-tar" class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz" data-i18n="btnLinuxTar" style="display:none;">⬇ Linux (.tar.gz · 203 MB)</a>
+          <a id="btn-win" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-0.1.0.exe" data-i18n="btnWin">⬇ Download for Windows (.exe · 209 MB)</a>
+          <a id="btn-linux-deb" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae_0.1.0-1_amd64.deb" data-i18n="btnLinuxDeb" style="display:none;">⬇ Download for Linux (.deb · 193 MB)</a>
+          <a id="btn-linux-tar" class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" data-i18n="btnLinuxTar" style="display:none;">⬇ Linux (.tar.gz · 204 MB)</a>
           <span id="btn-android-soon" class="btn-soon" data-i18n="btnAndroidSoon" style="display:none;">⏳ Android (Google Play closed testing) — Coming soon</span>
         </div>
         <p class="other-formats" id="otherFormats"></p>
         <div class="step-note" data-i18n-html="stepNote">
           <strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br />
-          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Linguae-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.
+          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./linguae_0.1.0-1_amd64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.
         </div>
       </div>
 
@@ -647,9 +647,9 @@
     const _platform = _isAndroid ? "android" : _isLinux ? "linux" : "win";
 
     const RELEASES = {
-      win: { label: "Windows (.exe · 202 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-Setup.exe" },
-      deb: { label: "Linux (.deb · 192 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.deb" },
-      tar: { label: "Linux (.tar.gz · 203 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-linux-x64.tar.gz" }
+      win: { label: "Windows (.exe · 209 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-0.1.0.exe" },
+      deb: { label: "Linux (.deb · 193 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae_0.1.0-1_amd64.deb" },
+      tar: { label: "Linux (.tar.gz · 204 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" }
     };
 
     const COURSE_BASE = "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-courses/";
