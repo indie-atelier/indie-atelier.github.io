@@ -493,8 +493,8 @@
           </div>
         </div>
         <div class="app-media">
-          <div class="shot-frame phone" onclick="openLightbox('assets/screenshots/linguae_practice_light.jpg', 'Linguae — Pratique')">
-            <img src="assets/screenshots/linguae_practice_light.jpg" alt="Linguae — Pratique (Clair)" loading="lazy" />
+          <div id="frame-linguae" class="shot-frame phone" onclick="openLightboxFor('linguae')">
+            <img id="img-linguae" src="assets/screenshots/linguae_practice_fr.jpg" alt="Linguae — Pratique" loading="lazy" />
           </div>
           <div class="shot-toggle">
             <button class="active" type="button">PC · Android</button>
@@ -815,9 +815,24 @@
       tiradia: isMobileViewport() ? "android" : "pc"
     };
 
+    const APP_SHOT_LANGS = {
+      aji: ["en", "fr", "de", "it", "es", "zh", "ko", "ja", "ru", "pl", "uk"],
+      singnote: ["de", "en", "es", "fil", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"],
+      tiradia: ["de", "en", "es", "fil", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"],
+      linguae: ["de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"]
+    };
+
+    function resolveShotLang(app, lang) {
+      const supported = APP_SHOT_LANGS[app] || ["en"];
+      if (supported.includes(lang)) return lang;
+      if (app === "aji" && (lang === "zh-Hans" || lang === "zh-Hant")) return "zh";
+      return "en";
+    }
+
     function shotSrc(app) {
+      const shotLang = resolveShotLang(app, currentLang);
+      if (app === "linguae") return `assets/screenshots/linguae_practice_${shotLang}.jpg`;
       const plat = platformPref[app] || "pc";
-      const shotLang = ["en", "fr", "ko"].includes(currentLang) ? currentLang : "en";
       return `assets/screenshots/${app}_${plat}_${shotLang}.jpg`;
     }
 
@@ -833,6 +848,8 @@
         if (btnPc) btnPc.classList.toggle("active", plat === "pc");
         if (btnAnd) btnAnd.classList.toggle("active", plat === "android");
       });
+      const imgLinguae = document.getElementById("img-linguae");
+      if (imgLinguae) imgLinguae.src = shotSrc("linguae");
     }
 
     function setPlatform(app, plat) {

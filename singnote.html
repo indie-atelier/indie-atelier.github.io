@@ -410,14 +410,14 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/singnote_import_en.jpg" alt="SingNote import songs and .lrc or Whisper lyrics" loading="lazy" />
+            <img id="shot-singnote-import" src="assets/screenshots/singnote_import_en.jpg" alt="SingNote import songs and .lrc or Whisper lyrics" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap1">1. Import songs &amp; .lrc / Whisper lyrics</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/singnote_songs_en.jpg" alt="SingNote songs and takes library" loading="lazy" />
+            <img id="shot-singnote-songs" src="assets/screenshots/singnote_songs_en.jpg" alt="SingNote songs and takes library" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap2">2. Songs &amp; takes library</div>
         </div>
@@ -517,11 +517,16 @@
       if (btnFb && dict.fbMailSub) {
         btnFb.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.fbMailSub);
       }
+      const snShotLangs = ["de", "en", "es", "fil", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"];
+      const shotLang = snShotLangs.includes(code) ? code : "en";
       const img = document.getElementById("hero-shot-img");
       if (img) {
-        const shotLang = ["en", "fr", "ko"].includes(code) ? code : "en";
-        img.src = _isAndroid ? "assets/screenshots/singnote_modes_en.jpg" : `assets/screenshots/singnote_pc_${shotLang}.jpg`;
+        img.src = _isAndroid ? `assets/screenshots/singnote_modes_${shotLang}.jpg` : `assets/screenshots/singnote_pc_${shotLang}.jpg`;
       }
+      const sImp = document.getElementById("shot-singnote-import");
+      if (sImp) sImp.src = `assets/screenshots/singnote_import_${shotLang}.jpg`;
+      const sSongs = document.getElementById("shot-singnote-songs");
+      if (sSongs) sSongs.src = `assets/screenshots/singnote_songs_${shotLang}.jpg`;
     }
 
     function openLightbox(src, alt) {

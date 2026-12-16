@@ -410,21 +410,21 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/tiradia_romeo_en.jpg" alt="Tiradia Romeo and Juliet script and character view" loading="lazy" />
+            <img id="shot-tiradia-romeo" src="assets/screenshots/tiradia_romeo_en.jpg" alt="Tiradia Romeo and Juliet script and character view" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap1">1. Script &amp; character view</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/tiradia_prompter_en.jpg" alt="Tiradia run-through and hidden lines prompter mode" loading="lazy" />
+            <img id="shot-tiradia-prompter" src="assets/screenshots/tiradia_prompter_en.jpg" alt="Tiradia run-through and hidden lines prompter mode" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap2">2. Run-through &amp; cue memorization</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/tiradia_voices_en.jpg" alt="Tiradia local natural voices and character setup" loading="lazy" />
+            <img id="shot-tiradia-voices" src="assets/screenshots/tiradia_voices_en.jpg" alt="Tiradia local natural voices and character setup" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap3">3. Local natural voices &amp; character setup</div>
         </div>
@@ -525,11 +525,18 @@
       if (btnFb && dict.fbMailSub) {
         btnFb.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.fbMailSub);
       }
+      const trShotLangs = ["de", "en", "es", "fil", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"];
+      const shotLang = trShotLangs.includes(code) ? code : "en";
       const img = document.getElementById("hero-shot-img");
       if (img) {
-        const shotLang = ["en", "fr", "ko"].includes(code) ? code : "en";
         img.src = _isAndroid ? `assets/screenshots/tiradia_android_${shotLang}.jpg` : `assets/screenshots/tiradia_pc_${shotLang}.jpg`;
       }
+      const sRomeo = document.getElementById("shot-tiradia-romeo");
+      if (sRomeo) sRomeo.src = `assets/screenshots/tiradia_romeo_${shotLang}.jpg`;
+      const sPrompter = document.getElementById("shot-tiradia-prompter");
+      if (sPrompter) sPrompter.src = `assets/screenshots/tiradia_prompter_${shotLang}.jpg`;
+      const sVoices = document.getElementById("shot-tiradia-voices");
+      if (sVoices) sVoices.src = `assets/screenshots/tiradia_voices_${shotLang}.jpg`;
     }
 
     function openLightbox(src, alt) {

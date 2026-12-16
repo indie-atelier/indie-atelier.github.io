@@ -410,21 +410,21 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/aji_play_en.jpg" alt="Aji Play mode with live clock against KataGo" loading="lazy" />
+            <img id="shot-aji-play" src="assets/screenshots/aji_play_en.jpg" alt="Aji Play mode with live clock against KataGo" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap1">1. Play (created game) with clock</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/aji_pro_en.jpg" alt="Aji Pro Games library" loading="lazy" />
+            <img id="shot-aji-pro" src="assets/screenshots/aji_pro_en.jpg" alt="Aji Pro Games library" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap2">2. Pro Games library</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img src="assets/screenshots/aji_tsumego_en.jpg" alt="Aji Tsumego life-and-death puzzles" loading="lazy" />
+            <img id="shot-aji-tsumego" src="assets/screenshots/aji_tsumego_en.jpg" alt="Aji Tsumego life-and-death puzzles" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap3">3. Tsumego puzzles</div>
         </div>
@@ -526,11 +526,20 @@
       if (btnFb && dict.fbMailSub) {
         btnFb.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.fbMailSub);
       }
+      const ajiShotLangs = ["en", "fr", "de", "it", "es", "zh", "ko", "ja", "ru", "pl", "uk"];
+      const shotLang = ajiShotLangs.includes(code)
+        ? code
+        : ((code === "zh-Hans" || code === "zh-Hant") ? "zh" : "en");
       const img = document.getElementById("hero-shot-img");
       if (img) {
-        const shotLang = ["en", "fr", "ko"].includes(code) ? code : "en";
         img.src = _isAndroid ? `assets/screenshots/aji_android_${shotLang}.jpg` : `assets/screenshots/aji_pc_${shotLang}.jpg`;
       }
+      const sPlay = document.getElementById("shot-aji-play");
+      if (sPlay) sPlay.src = `assets/screenshots/aji_play_${shotLang}.jpg`;
+      const sPro = document.getElementById("shot-aji-pro");
+      if (sPro) sPro.src = `assets/screenshots/aji_pro_${shotLang}.jpg`;
+      const sTsu = document.getElementById("shot-aji-tsumego");
+      if (sTsu) sTsu.src = `assets/screenshots/aji_tsumego_${shotLang}.jpg`;
     }
 
     function openLightbox(src, alt) {
