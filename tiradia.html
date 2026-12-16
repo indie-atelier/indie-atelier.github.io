@@ -401,7 +401,7 @@
       </div>
 
       <div class="hero-shot">
-        <img id="hero-shot-img" src="assets/screenshots/tiradia_pc_en.jpg" alt="Tiradia" onclick="openLightbox(this.src, this.alt)" />
+        <img id="hero-shot-img" src="assets/screenshots/tiradia_pc_en.png" alt="Tiradia" onclick="openLightbox(this.src, this.alt)" />
       </div>
     </section>
 
@@ -529,7 +529,7 @@
       const shotLang = trShotLangs.includes(code) ? code : "en";
       const img = document.getElementById("hero-shot-img");
       if (img) {
-        img.src = _isAndroid ? `assets/screenshots/tiradia_android_${shotLang}.jpg` : `assets/screenshots/tiradia_pc_${shotLang}.jpg`;
+        img.src = _isAndroid ? `assets/screenshots/tiradia_android_${shotLang}.jpg` : `assets/screenshots/tiradia_pc_${shotLang}.png`;
       }
       const sRomeo = document.getElementById("shot-tiradia-romeo");
       if (sRomeo) sRomeo.src = `assets/screenshots/tiradia_romeo_${shotLang}.jpg`;

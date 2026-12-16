@@ -483,16 +483,16 @@
       </div>
 
       <div class="screenshots-trio">
-        <div id="shot-linguae-sentence" class="phone-shot" data-shot="assets/screenshots/linguae_sentence_en.jpg">
-          <img src="assets/screenshots/linguae_sentence_en.jpg" alt="Linguae — Library (Light)" />
+        <div id="shot-linguae-sentence" class="phone-shot" data-shot="assets/screenshots/linguae_sentence_en.png">
+          <img src="assets/screenshots/linguae_sentence_en.png" alt="Linguae — Library (Light)" />
           <span class="zoom-hint" data-i18n="zoomLight">🔍 Light</span>
         </div>
-        <div id="shot-linguae-quiz" class="phone-shot" data-shot="assets/screenshots/linguae_quiz_en.jpg">
-          <img src="assets/screenshots/linguae_quiz_en.jpg" alt="Linguae — Quiz" />
-          <span class="zoom-hint" data-i18n="zoomLight">🔍 Light</span>
+        <div id="shot-linguae-quiz" class="phone-shot" data-shot="assets/screenshots/linguae_quiz_en.png">
+          <img src="assets/screenshots/linguae_quiz_en.png" alt="Linguae — Quiz (Dark)" />
+          <span class="zoom-hint" data-i18n="zoomDark">🔍 Dark</span>
         </div>
-        <div id="shot-linguae-phrases" class="phone-shot" data-shot="assets/screenshots/linguae_phrases_en.jpg">
-          <img src="assets/screenshots/linguae_phrases_en.jpg" alt="Linguae — Phrases (Light)" />
+        <div id="shot-linguae-phrases" class="phone-shot" data-shot="assets/screenshots/linguae_phrases_en.png">
+          <img src="assets/screenshots/linguae_phrases_en.png" alt="Linguae — Phrases (Light)" />
           <span class="zoom-hint" data-i18n="zoomLight">🔍 Light</span>
         </div>
       </div>
@@ -912,9 +912,9 @@
       const lgShotLangs = ["de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"];
       const shotLang = lgShotLangs.includes(code) ? code : "en";
       [
-        ["shot-linguae-sentence", `assets/screenshots/linguae_sentence_${shotLang}.jpg`],
-        ["shot-linguae-quiz", `assets/screenshots/linguae_quiz_${shotLang}.jpg`],
-        ["shot-linguae-phrases", `assets/screenshots/linguae_phrases_${shotLang}.jpg`]
+        ["shot-linguae-sentence", `assets/screenshots/linguae_sentence_${shotLang}.png`],
+        ["shot-linguae-quiz", `assets/screenshots/linguae_quiz_${shotLang}.png`],
+        ["shot-linguae-phrases", `assets/screenshots/linguae_phrases_${shotLang}.png`]
       ].forEach(([id, src]) => {
         const box = document.getElementById(id);
         if (box) {

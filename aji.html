@@ -401,7 +401,7 @@
       </div>
 
       <div class="hero-shot">
-        <img id="hero-shot-img" src="assets/screenshots/aji_pc_en.jpg" alt="Aji" onclick="openLightbox(this.src, this.alt)" />
+        <img id="hero-shot-img" src="assets/screenshots/aji_pc_en.png" alt="Aji" onclick="openLightbox(this.src, this.alt)" />
       </div>
     </section>
 
@@ -410,21 +410,21 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-aji-play" src="assets/screenshots/aji_play_en.jpg" alt="Aji Play mode with live clock against KataGo" loading="lazy" />
+            <img id="shot-aji-play" src="assets/screenshots/aji_play_en.png" alt="Aji Play mode with live clock against KataGo" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap1">1. Play (created game) with clock</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-aji-pro" src="assets/screenshots/aji_pro_en.jpg" alt="Aji Pro Games library" loading="lazy" />
+            <img id="shot-aji-pro" src="assets/screenshots/aji_pro_en.png" alt="Aji Pro Games library" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap2">2. Pro Games library</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-aji-tsumego" src="assets/screenshots/aji_tsumego_en.jpg" alt="Aji Tsumego life-and-death puzzles" loading="lazy" />
+            <img id="shot-aji-tsumego" src="assets/screenshots/aji_tsumego_en.png" alt="Aji Tsumego life-and-death puzzles" loading="lazy" />
           </div>
           <div class="gallery-caption" data-i18n="cap3">3. Tsumego puzzles</div>
         </div>
@@ -532,14 +532,14 @@
         : ((code === "zh-Hans" || code === "zh-Hant") ? "zh" : "en");
       const img = document.getElementById("hero-shot-img");
       if (img) {
-        img.src = _isAndroid ? `assets/screenshots/aji_android_${shotLang}.jpg` : `assets/screenshots/aji_pc_${shotLang}.jpg`;
+        img.src = _isAndroid ? `assets/screenshots/aji_android_${shotLang}.png` : `assets/screenshots/aji_pc_${shotLang}.png`;
       }
       const sPlay = document.getElementById("shot-aji-play");
-      if (sPlay) sPlay.src = `assets/screenshots/aji_play_${shotLang}.jpg`;
+      if (sPlay) sPlay.src = `assets/screenshots/aji_play_${shotLang}.png`;
       const sPro = document.getElementById("shot-aji-pro");
-      if (sPro) sPro.src = `assets/screenshots/aji_pro_${shotLang}.jpg`;
+      if (sPro) sPro.src = `assets/screenshots/aji_pro_${shotLang}.png`;
       const sTsu = document.getElementById("shot-aji-tsumego");
-      if (sTsu) sTsu.src = `assets/screenshots/aji_tsumego_${shotLang}.jpg`;
+      if (sTsu) sTsu.src = `assets/screenshots/aji_tsumego_${shotLang}.png`;
     }
 
     function openLightbox(src, alt) {

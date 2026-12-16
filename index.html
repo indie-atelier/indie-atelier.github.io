@@ -494,7 +494,7 @@
         </div>
         <div class="app-media">
           <div id="frame-linguae" class="shot-frame phone" onclick="openLightboxFor('linguae')">
-            <img id="img-linguae" src="assets/screenshots/linguae_practice_fr.jpg" alt="Linguae — Pratique" loading="lazy" />
+            <img id="img-linguae" src="assets/screenshots/linguae_practice_fr.png" alt="Linguae — Pratique" loading="lazy" />
           </div>
           <div class="shot-toggle">
             <button class="active" type="button">PC · Android</button>
@@ -831,9 +831,10 @@
 
     function shotSrc(app) {
       const shotLang = resolveShotLang(app, currentLang);
-      if (app === "linguae") return `assets/screenshots/linguae_practice_${shotLang}.jpg`;
+      if (app === "linguae") return `assets/screenshots/linguae_practice_${shotLang}.png`;
       const plat = platformPref[app] || "pc";
-      return `assets/screenshots/${app}_${plat}_${shotLang}.jpg`;
+      const ext = (app === "tiradia" && plat === "android") ? "jpg" : "png";
+      return `assets/screenshots/${app}_${plat}_${shotLang}.${ext}`;
     }
 
     function updateScreenshots() {
