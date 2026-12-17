@@ -106,7 +106,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Free &amp; ad-free software created by <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy Policy</a> • Demo included: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "fr": {
     "title": "Easy Strings pour Windows · Indie Atelier",
@@ -136,7 +136,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Un outil gratuit et sans publicité créé par <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Confidentialité</a> • Démo incluse : « Matt's Blues » — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 Mo)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 Mo)",
-    "macNote": "macOS : ouvrez le .dmg, glissez dans Applications, puis clic droit → Ouvrir au premier lancement."
+    "macNote": "macOS : ouvrez le .dmg, glissez dans Applications, double-cliquez une fois sur l'app (avertissement → OK), puis Réglages Système → Confidentialité et sécurité → Ouvrir quand même."
   },
   "de": {
     "title": "Easy Strings für Windows · Indie Atelier",
@@ -166,7 +166,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Kostenlose & werbefreie Software von <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Datenschutz</a> • Demo: „Matt's Blues“ — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "es": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -196,7 +196,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Software gratuito y sin anuncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidad</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "it": {
     "title": "Easy Strings per Windows · Indie Atelier",
@@ -226,7 +226,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Software gratuito e senza pubblicità di <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "pt": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -256,7 +256,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Software gratuito e sem anúncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidade</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "nl": {
     "title": "Easy Strings voor Windows · Indie Atelier",
@@ -286,7 +286,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Gratis &amp; reclamevrije software van <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "pl": {
     "title": "Easy Strings dla Windows · Indie Atelier",
@@ -316,7 +316,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Darmowe oprogramowanie bez reklam od <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Prywatność</a> • Demo: „Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "ru": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -346,7 +346,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Бесплатное ПО без рекламы от <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфиденциальность</a> • Демо: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "tr": {
     "title": "Windows için Easy Strings · Indie Atelier",
@@ -376,7 +376,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Ücretsiz ve reklamsız yazılım — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Gizlilik</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "vi": {
     "title": "Easy Strings cho Windows · Indie Atelier",
@@ -406,7 +406,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Phần mềm miễn phí &amp; không quảng cáo của <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Quyền riêng tư</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "id": {
     "title": "Easy Strings untuk Windows · Indie Atelier",
@@ -436,7 +436,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Perangkat lunak gratis &amp; tanpa iklan oleh <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privasi</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "uk": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -466,7 +466,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Безкоштовне ПЗ без реклами від <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфіденційність</a> • Демо: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "hi": {
     "title": "Windows के लिए Easy Strings · Indie Atelier",
@@ -496,7 +496,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">गोपनीयता</a> • डेमो: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "th": {
     "title": "Easy Strings สำหรับ Windows · Indie Atelier",
@@ -526,7 +526,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • ซอฟต์แวร์ฟรีและไม่มีโฆษณา โดย <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">ความเป็นส่วนตัว</a> • เดโม: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "ko": {
     "title": "Windows용 Easy Strings · Indie Atelier",
@@ -556,7 +556,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 무료 및 광고 없는 소프트웨어 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">개인정보 처리방침</a> • 데모: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "ja": {
     "title": "Windows 版 Easy Strings · Indie Atelier",
@@ -586,7 +586,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 無料・広告なしのソフトウェア — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">プライバシー</a> • デモ：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "zh-Hans": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -616,7 +616,7 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 免费且无广告的软件 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隐私政策</a> • 内置演示：“Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   },
   "zh-Hant": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -646,6 +646,6 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 免費且無廣告的軟體 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隱私權政策</a> • 內建示範：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
   }
 };

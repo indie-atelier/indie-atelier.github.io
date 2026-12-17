@@ -408,7 +408,7 @@
           <strong>Android (Closed Test):</strong> Email me the address linked to your Google Play Store account → I add you to the tester list and send your Play Store install link.<br />
           <strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br />
           <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Aji-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive anywhere and run the executable.<br />
-          <strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, then Right-click → <em>Open</em> on first launch.
+          <strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>.
         </div>
       </div>
 
@@ -546,14 +546,14 @@
         : ((code === "zh-Hans" || code === "zh-Hant") ? "zh" : "en");
       const img = document.getElementById("hero-shot-img");
       if (img) {
-        img.src = _isAndroid ? `assets/screenshots/aji_android_${shotLang}.png` : `assets/screenshots/aji_pc_${code}.png`;
+        img.src = _isAndroid ? `assets/screenshots/aji_android_${code}.png` : `assets/screenshots/aji_pc_${code}.png`;
       }
       const sPlay = document.getElementById("shot-aji-play");
-      if (sPlay) sPlay.src = `assets/screenshots/aji_play_${shotLang}.png`;
+      if (sPlay) sPlay.src = `assets/screenshots/aji_play_${code}.png`;
       const sPro = document.getElementById("shot-aji-pro");
-      if (sPro) sPro.src = `assets/screenshots/aji_pro_${shotLang}.png`;
+      if (sPro) sPro.src = `assets/screenshots/aji_pro_${code}.png`;
       const sTsu = document.getElementById("shot-aji-tsumego");
-      if (sTsu) sTsu.src = `assets/screenshots/aji_tsumego_${shotLang}.png`;
+      if (sTsu) sTsu.src = `assets/screenshots/aji_tsumego_${code}.png`;
     }
 
     function openLightbox(src, alt) {
