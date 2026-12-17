@@ -218,6 +218,11 @@
       height: 100%;
       object-fit: contain;
       display: block;
+      cursor: zoom-in;
+      transition: transform 0.18s ease;
+    }
+    .shot-box img:hover {
+      transform: scale(1.02);
     }
     .mockup {
       width: 100%;
@@ -410,14 +415,14 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-singnote-import" src="assets/screenshots/singnote_import_en.png" alt="SingNote import songs and .lrc or Whisper lyrics" loading="lazy" />
+            <img id="shot-singnote-import" src="assets/screenshots/singnote_import_en.png" alt="SingNote import songs and .lrc or Whisper lyrics" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap1">1. Import songs &amp; .lrc / Whisper lyrics</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-singnote-songs" src="assets/screenshots/singnote_songs_en.png" alt="SingNote songs and takes library" loading="lazy" />
+            <img id="shot-singnote-songs" src="assets/screenshots/singnote_songs_en.png" alt="SingNote songs and takes library" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap2">2. Songs &amp; takes library</div>
         </div>

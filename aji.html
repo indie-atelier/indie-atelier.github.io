@@ -218,6 +218,11 @@
       height: 100%;
       object-fit: contain;
       display: block;
+      cursor: zoom-in;
+      transition: transform 0.18s ease;
+    }
+    .shot-box img:hover {
+      transform: scale(1.02);
     }
     .mockup {
       width: 100%;
@@ -410,21 +415,21 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-aji-play" src="assets/screenshots/aji_play_en.png" alt="Aji Play mode with live clock against KataGo" loading="lazy" />
+            <img id="shot-aji-play" src="assets/screenshots/aji_play_en.png" alt="Aji Play mode with live clock against KataGo" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap1">1. Play (created game) with clock</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-aji-pro" src="assets/screenshots/aji_pro_en.png" alt="Aji Pro Games library" loading="lazy" />
+            <img id="shot-aji-pro" src="assets/screenshots/aji_pro_en.png" alt="Aji Pro Games library" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap2">2. Pro Games library</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-aji-tsumego" src="assets/screenshots/aji_tsumego_en.png" alt="Aji Tsumego life-and-death puzzles" loading="lazy" />
+            <img id="shot-aji-tsumego" src="assets/screenshots/aji_tsumego_en.png" alt="Aji Tsumego life-and-death puzzles" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap3">3. Tsumego puzzles</div>
         </div>

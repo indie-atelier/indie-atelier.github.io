@@ -218,6 +218,11 @@
       height: 100%;
       object-fit: contain;
       display: block;
+      cursor: zoom-in;
+      transition: transform 0.18s ease;
+    }
+    .shot-box img:hover {
+      transform: scale(1.02);
     }
     .mockup {
       width: 100%;
@@ -410,21 +415,21 @@
       <div class="gallery-grid">
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-tiradia-romeo" src="assets/screenshots/tiradia_romeo_en.png" alt="Tiradia Romeo and Juliet script and character view" loading="lazy" />
+            <img id="shot-tiradia-romeo" src="assets/screenshots/tiradia_romeo_en.png" alt="Tiradia Romeo and Juliet script and character view" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap1">1. Script &amp; character view</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-tiradia-prompter" src="assets/screenshots/tiradia_prompter_en.png" alt="Tiradia run-through and hidden lines prompter mode" loading="lazy" />
+            <img id="shot-tiradia-prompter" src="assets/screenshots/tiradia_prompter_en.png" alt="Tiradia run-through and hidden lines prompter mode" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap2">2. Run-through &amp; cue memorization</div>
         </div>
 
         <div class="gallery-item">
           <div class="shot-box">
-            <img id="shot-tiradia-voices" src="assets/screenshots/tiradia_voices_en.png" alt="Tiradia local natural voices and character setup" loading="lazy" />
+            <img id="shot-tiradia-voices" src="assets/screenshots/tiradia_voices_en.png" alt="Tiradia local natural voices and character setup" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
           </div>
           <div class="gallery-caption" data-i18n="cap3">3. Local natural voices &amp; character setup</div>
         </div>
