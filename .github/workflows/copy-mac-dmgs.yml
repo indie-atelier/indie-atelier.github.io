@@ -1,0 +1,39 @@
+name: Copy macOS DMGs to Releases
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  copy-dmgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download DMGs from mac-dmg-builder (mac-dmgs-test)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dmgs
+          gh release download mac-dmgs-test \
+            --repo indie-atelier/mac-dmg-builder \
+            --pattern "*.dmg" \
+            --dir dmgs
+          ls -lh dmgs/
+
+      - name: Upload DMGs to app installer releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          upload_pair() {
+            local tag="$1" f1="$2" f2="$3"
+            if ! gh release view "$tag" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+              gh release create "$tag" --repo "${{ github.repository }}" --title "$tag" --notes "Desktop installers"
+            fi
+            gh release upload "$tag" "dmgs/$f1" "dmgs/$f2" --repo "${{ github.repository }}" --clobber
+          }
+          upload_pair aji-installers         Aji-macos-arm64.dmg         Aji-macos-x64.dmg
+          upload_pair easystrings-installers EasyStrings-macos-arm64.dmg EasyStrings-macos-x64.dmg
+          upload_pair linguae-installers     Linguae-macos-arm64.dmg     Linguae-macos-x64.dmg
+          upload_pair singnote-installers    SingNote-macos-arm64.dmg    SingNote-macos-x64.dmg
+          upload_pair tiradia-installers     Tiradia-macos-arm64.dmg     Tiradia-macos-x64.dmg
