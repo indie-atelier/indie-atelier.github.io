@@ -833,8 +833,7 @@
       const shotLang = resolveShotLang(app, currentLang);
       if (app === "linguae") return `assets/screenshots/linguae_practice_${shotLang}.png`;
       const plat = platformPref[app] || "pc";
-      const ext = (app === "tiradia" && plat === "android") ? "jpg" : "png";
-      return `assets/screenshots/${app}_${plat}_${shotLang}.${ext}`;
+      return `assets/screenshots/${app}_${plat}_${shotLang}.png`;
     }
 
     function updateScreenshots() {
