@@ -135,6 +135,8 @@
       transition: transform 0.12s, background 0.15s;
     }
     .btn-download:hover { background: #a13f20; transform: translateY(-1px); }
+    .btn-download.secondary { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
+    .btn-download.secondary:hover { background: rgba(183, 75, 39, 0.08); border-color: var(--terracotta); }
     .meta-note { font-size: 12.5px; color: var(--muted); }
 
     .screenshot-frame {
@@ -248,12 +250,19 @@
           et travaillez avec un manche dynamique, une portée rythmique + tablature 6 cordes synchronisées, les paroles et un retour micro calibré.
         </p>
         <div class="cta-row">
-          <a class="btn-download" data-i18n="btnWin" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-Setup.exe">
+          <a id="btn-win" class="btn-download" data-i18n="btnWin" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-Setup.exe">
             ⬇ Télécharger pour Windows (.exe)
           </a>
-          <span class="meta-note" data-i18n="metaNote">Version 1.0.0 • Installateur autonome Windows 10/11</span>
+          <a id="btn-mac-arm64" class="btn-download secondary" data-i18n="btnMacArm" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-macos-arm64.dmg">
+            ⬇ macOS · Apple Silicon (.dmg · 384 MB)
+          </a>
+          <a id="btn-mac-x64" class="btn-download secondary" data-i18n="btnMacX64" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-macos-x64.dmg">
+            ⬇ macOS · Intel (.dmg · 401 MB)
+          </a>
+          <span class="meta-note" data-i18n="metaNote">Version 1.0.0 • Windows 10/11 &amp; macOS</span>
         </div>
         <p class="smartscreen-note" data-i18n="smartscreen" style="font-size:12px; color:var(--muted); margin:10px 0 0;">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
+        <p class="smartscreen-note" data-i18n="macNote" style="font-size:12px; color:var(--muted); margin:4px 0 0;">macOS : ouvrez le .dmg, glissez dans Applications, puis clic droit → Ouvrir au premier lancement.</p>
       </div>
 
       <div class="screenshot-frame" id="screenshotTrigger" title="Cliquer pour agrandir">
@@ -309,6 +318,19 @@
 
   <script src="locales/easystrings-i18n.js"></script>
   <script>
+    (function highlightOs() {
+      const _ua = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || navigator.platform || "").toLowerCase();
+      const _osParam = new URLSearchParams(window.location.search).get("os");
+      const _isMac = _osParam ? _osParam === "mac" : (!_ua.includes("android") && !_ua.includes("linux") && (_ua.includes("mac") || _ua.includes("darwin")));
+      const bw = document.getElementById("btn-win");
+      const ba = document.getElementById("btn-mac-arm64");
+      const bx = document.getElementById("btn-mac-x64");
+      if (_isMac && ba && bx) {
+        ba.classList.remove("secondary");
+        bx.classList.remove("secondary");
+        if (bw) bw.classList.add("secondary");
+      }
+    })();
     function normalizeLang(tag) {
       const l = String(tag || "").toLowerCase().replace("_", "-");
       if (!l) return "en";

@@ -396,12 +396,19 @@
           <a id="btn-linux-tar" class="btn btn-outline" data-i18n="btnLinuxTar" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-Linux-x64.tar.gz">
             Linux (.tar.gz · 631 MB)
           </a>
+          <a id="btn-mac-arm64" class="btn btn-outline" data-i18n="btnMacArm" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-macos-arm64.dmg">
+            macOS · Apple Silicon (.dmg · 550 MB)
+          </a>
+          <a id="btn-mac-x64" class="btn btn-outline" data-i18n="btnMacX64" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-macos-x64.dmg">
+            macOS · Intel (.dmg · 575 MB)
+          </a>
         </div>
 
         <div class="step-note" data-i18n-html="stepNote">
           <strong>Android (Closed Test):</strong> Email me the address linked to your Google Play Store account → I add you to the tester list and send your Play Store install link.<br />
           <strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br />
-          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./SingNote-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive anywhere and run the executable (or <code>install.sh</code> for GTK/WebKit and a menu shortcut).
+          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./SingNote-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive anywhere and run the executable (or <code>install.sh</code> for GTK/WebKit and a menu shortcut).<br />
+          <strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, then Right-click → <em>Open</em> on first launch.
         </div>
       </div>
 
@@ -471,16 +478,18 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     const _ua = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || navigator.platform || "").toLowerCase();
-    const _isAndroid = _ua.includes("android");
-    const _isLinux = !_isAndroid && _ua.includes("linux");
+    const _osParam = new URLSearchParams(window.location.search).get("os");
+    const _isAndroid = _osParam ? _osParam === "android" : _ua.includes("android");
+    const _isLinux = _osParam ? _osParam === "linux" : (!_isAndroid && _ua.includes("linux"));
+    const _isMac = _osParam ? _osParam === "mac" : (!_isAndroid && !_isLinux && (_ua.includes("mac") || _ua.includes("darwin")));
     (function () {
       const accent = "btn-terracotta";
-      const ids = ["btn-android", "btn-win", "btn-linux-deb", "btn-linux-tar"];
+      const ids = ["btn-android", "btn-win", "btn-linux-deb", "btn-linux-tar", "btn-mac-arm64", "btn-mac-x64"];
       ids.forEach(id => {
         const el = document.getElementById(id);
         if (el) { el.classList.remove(accent); el.classList.add("btn-outline"); }
       });
-      const active = _isAndroid ? ["btn-android"] : _isLinux ? ["btn-linux-deb", "btn-linux-tar"] : ["btn-win"];
+      const active = _isAndroid ? ["btn-android"] : _isLinux ? ["btn-linux-deb", "btn-linux-tar"] : _isMac ? ["btn-mac-arm64", "btn-mac-x64"] : ["btn-win"];
       active.forEach(id => {
         const el = document.getElementById(id);
         if (el) { el.classList.remove("btn-outline"); el.classList.add(accent); }

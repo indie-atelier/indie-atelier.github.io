@@ -473,12 +473,15 @@
           <a id="btn-win" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-0.1.0.exe" data-i18n="btnWin">⬇ Download for Windows (.exe · 209 MB)</a>
           <a id="btn-linux-deb" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae_0.1.0-1_amd64.deb" data-i18n="btnLinuxDeb" style="display:none;">⬇ Download for Linux (.deb · 193 MB)</a>
           <a id="btn-linux-tar" class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" data-i18n="btnLinuxTar" style="display:none;">⬇ Linux (.tar.gz · 204 MB)</a>
+          <a id="btn-mac-arm64" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-arm64.dmg" data-i18n="btnMacArm" style="display:none;">⬇ Download for macOS · Apple Silicon (.dmg · 215 MB)</a>
+          <a id="btn-mac-x64" class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-x64.dmg" data-i18n="btnMacX64" style="display:none;">⬇ macOS · Intel (.dmg · 216 MB)</a>
           <span id="btn-android-soon" class="btn-soon" data-i18n="btnAndroidSoon" style="display:none;">⏳ Android (Google Play closed testing) — Coming soon</span>
         </div>
         <p class="other-formats" id="otherFormats"></p>
         <div class="step-note" data-i18n-html="stepNote">
           <strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br />
-          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./linguae_0.1.0-1_amd64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.
+          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./linguae_0.1.0-1_amd64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.<br />
+          <strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, then Right-click → <em>Open</em> on first launch.
         </div>
       </div>
 
@@ -576,10 +579,12 @@
         btnWin: "⬇ Download for Windows (.exe · 202 MB)",
         btnLinuxDeb: "⬇ Download for Linux (.deb · 192 MB)",
         btnLinuxTar: "⬇ Linux (.tar.gz · 203 MB)",
+          btnMacArm: "⬇ Download for macOS · Apple Silicon (.dmg · 215 MB)",
+          btnMacX64: "⬇ macOS · Intel (.dmg · 216 MB)",
         btnAndroidSoon: "⏳ Android (Google Play closed testing) — Coming soon",
         otherPrefix: "Other formats:",
         androidSoonShort: "Android (soon)",
-        stepNote: "<strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Linguae-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.",
+        stepNote: "<strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Linguae-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, then Right-click → <em>Open</em> on first launch.",
         zoomLight: "🔍 Light",
         zoomDark: "🔍 Dark",
         featuresTitle: "Key Features",
@@ -613,10 +618,12 @@
         btnWin: "⬇ Télécharger pour Windows (.exe · 202 Mo)",
         btnLinuxDeb: "⬇ Télécharger pour Linux (.deb · 192 Mo)",
         btnLinuxTar: "⬇ Linux (.tar.gz · 203 Mo)",
+          btnMacArm: "⬇ Télécharger pour macOS · Apple Silicon (.dmg · 215 Mo)",
+          btnMacX64: "⬇ macOS · Intel (.dmg · 216 Mo)",
         btnAndroidSoon: "⏳ Android (test fermé Google Play) — Bientôt",
         otherPrefix: "Autres formats :",
         androidSoonShort: "Android (bientôt)",
-        stepNote: "<strong>Windows :</strong> si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>.<br /><strong>Linux :</strong> installez le <code>.deb</code> avec <code>sudo apt install ./Linguae-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable.",
+        stepNote: "<strong>Windows :</strong> si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>.<br /><strong>Linux :</strong> installez le <code>.deb</code> avec <code>sudo apt install ./Linguae-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable.<br /><strong>macOS :</strong> ouvrez le <code>.dmg</code>, glissez dans Applications, puis clic droit → <em>Ouvrir</em> au premier lancement.",
         zoomLight: "🔍 Clair",
         zoomDark: "🔍 Sombre",
         featuresTitle: "Fonctionnalités principales",
@@ -642,14 +649,18 @@
     };
 
     const _ua = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || navigator.platform || "").toLowerCase();
-    const _isAndroid = _ua.includes("android");
-    const _isLinux = !_isAndroid && _ua.includes("linux");
-    const _platform = _isAndroid ? "android" : _isLinux ? "linux" : "win";
+    const _osParam = new URLSearchParams(window.location.search).get("os");
+    const _isAndroid = _osParam ? _osParam === "android" : _ua.includes("android");
+    const _isLinux = _osParam ? _osParam === "linux" : (!_isAndroid && _ua.includes("linux"));
+    const _isMac = _osParam ? _osParam === "mac" : (!_isAndroid && !_isLinux && (_ua.includes("mac") || _ua.includes("darwin")));
+    const _platform = _isAndroid ? "android" : _isLinux ? "linux" : _isMac ? "mac" : "win";
 
     const RELEASES = {
       win: { label: "Windows (.exe · 209 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-0.1.0.exe" },
       deb: { label: "Linux (.deb · 193 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae_0.1.0-1_amd64.deb" },
-      tar: { label: "Linux (.tar.gz · 204 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" }
+      tar: { label: "Linux (.tar.gz · 204 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" },
+      macArm: { label: "macOS Apple Silicon (.dmg · 215 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-arm64.dmg" },
+      macX64: { label: "macOS Intel (.dmg · 216 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-x64.dmg" }
     };
 
     const COURSE_BASE = "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-courses/";
@@ -859,10 +870,14 @@
       const btnWin = document.getElementById("btn-win");
       const btnDeb = document.getElementById("btn-linux-deb");
       const btnTar = document.getElementById("btn-linux-tar");
+      const btnMacArm = document.getElementById("btn-mac-arm64");
+      const btnMacX64 = document.getElementById("btn-mac-x64");
       const btnAnd = document.getElementById("btn-android-soon");
       if (btnWin) btnWin.style.display = _platform === "win" ? "inline-flex" : "none";
       if (btnDeb) btnDeb.style.display = _platform === "linux" ? "inline-flex" : "none";
       if (btnTar) btnTar.style.display = _platform === "linux" ? "inline-flex" : "none";
+      if (btnMacArm) btnMacArm.style.display = _platform === "mac" ? "inline-flex" : "none";
+      if (btnMacX64) btnMacX64.style.display = _platform === "mac" ? "inline-flex" : "none";
       if (btnAnd) btnAnd.style.display = _platform === "android" ? "inline-flex" : "none";
 
       const otherEl = document.getElementById("otherFormats");
@@ -872,6 +887,10 @@
       if (_platform !== "linux") {
         links.push(`<a href="${RELEASES.deb.url}">${RELEASES.deb.label}</a>`);
         links.push(`<a href="${RELEASES.tar.url}">${RELEASES.tar.label}</a>`);
+      }
+      if (_platform !== "mac") {
+        links.push(`<a href="${RELEASES.macArm.url}">${RELEASES.macArm.label}</a>`);
+        links.push(`<a href="${RELEASES.macX64.url}">${RELEASES.macX64.label}</a>`);
       }
       if (_platform !== "android") links.push(`<span>${dict.androidSoonShort}</span>`);
       otherEl.innerHTML = `${dict.otherPrefix} ${links.join(" · ")}`;

@@ -103,7 +103,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Noise-calibrated mic, Green/Orange/Red pitch tracking with scale snap, vocal/whistle dictation, and WAV guitar take recording saved in your Library.",
     "f6Title": "Themes, HyVibe 2 & CUDA GPU",
     "f6Desc": "Dark and Light themes (Linen / Sand), built-in quick guide, 16-bit / 44.1 kHz WAV Looper export for Lag HyVibe 2, and NVIDIA CUDA GPU acceleration installable from Settings.",
-    "footerHtml": "Easy Strings • Free &amp; ad-free software created by <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy Policy</a> • Demo included: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Free &amp; ad-free software created by <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy Policy</a> • Demo included: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "fr": {
     "title": "Easy Strings pour Windows · Indie Atelier",
@@ -130,7 +133,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Calibrage micro anti-bruit, suivi Vert/Orange/Rouge avec aimantation de gamme, dictée vocale/sifflement et enregistrement de vos prises guitare WAV dans la Bibliothèque.",
     "f6Title": "Thèmes, HyVibe 2 & GPU CUDA",
     "f6Desc": "Thèmes Sombre et Clair (Lin / Sable), guide rapide intégré, export Looper WAV 16-bit / 44.1 kHz pour Lag HyVibe 2, et accélération GPU NVIDIA CUDA installable depuis les Options.",
-    "footerHtml": "Easy Strings • Un outil gratuit et sans publicité créé par <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Confidentialité</a> • Démo incluse : « Matt's Blues » — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Un outil gratuit et sans publicité créé par <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Confidentialité</a> • Démo incluse : « Matt's Blues » — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 Mo)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 Mo)",
+    "macNote": "macOS : ouvrez le .dmg, glissez dans Applications, puis clic droit → Ouvrir au premier lancement."
   },
   "de": {
     "title": "Easy Strings für Windows · Indie Atelier",
@@ -157,7 +163,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Rauschkalibriertes Mikrofon, Grün/Orange/Rot-Erkennung mit Skalen-Einrastung, Stimm-/Pfeif-Diktat und WAV-Gitarrenaufnahmen in der Bibliothek.",
     "f6Title": "Themes, HyVibe 2 & CUDA-GPU",
     "f6Desc": "Dunkles und helles Design, Kurzanleitung, 16-Bit/44,1-kHz-WAV-Looper-Export für Lag HyVibe 2 sowie NVIDIA-CUDA-GPU-Beschleunigung.",
-    "footerHtml": "Easy Strings • Kostenlose & werbefreie Software von <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Datenschutz</a> • Demo: „Matt's Blues“ — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Kostenlose & werbefreie Software von <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Datenschutz</a> • Demo: „Matt's Blues“ — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "es": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -184,7 +193,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Calibración antirruido, seguimiento Verde/Naranja/Rojo, dictado vocal/silbido y grabación de tomas de guitarra WAV en tu Biblioteca.",
     "f6Title": "Temas, HyVibe 2 y GPU CUDA",
     "f6Desc": "Temas Oscuro y Claro, guía integrada, exportación Looper WAV 16-bit / 44.1 kHz para Lag HyVibe 2 y aceleración GPU NVIDIA CUDA.",
-    "footerHtml": "Easy Strings • Software gratuito y sin anuncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidad</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Software gratuito y sin anuncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidad</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "it": {
     "title": "Easy Strings per Windows · Indie Atelier",
@@ -211,7 +223,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Calibrazione antirumore, tracciamento Verde/Arancione/Rosso, dettatura vocale/fischio e registrazione WAV delle tue take nella Libreria.",
     "f6Title": "Temi, HyVibe 2 e GPU CUDA",
     "f6Desc": "Temi Scuro e Chiaro, guida rapida integrata, export Looper WAV 16-bit / 44.1 kHz per Lag HyVibe 2 e accelerazione GPU NVIDIA CUDA.",
-    "footerHtml": "Easy Strings • Software gratuito e senza pubblicità di <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Software gratuito e senza pubblicità di <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "pt": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -238,7 +253,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Calibragem antirruído, rastreamento Verde/Laranja/Vermelho, ditado vocal/assobio e gravação de takes WAV na Biblioteca.",
     "f6Title": "Temas, HyVibe 2 e GPU CUDA",
     "f6Desc": "Temas Escuro e Claro, guia integrado, exportação Looper WAV 16-bit / 44.1 kHz para Lag HyVibe 2 e aceleração GPU NVIDIA CUDA.",
-    "footerHtml": "Easy Strings • Software gratuito e sem anúncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidade</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Software gratuito e sem anúncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidade</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "nl": {
     "title": "Easy Strings voor Windows · Indie Atelier",
@@ -265,7 +283,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Ruiskalibratie, Groen/Oranje/Rood-herkenning, zang-/fluitdictee en WAV-gitaaropnames in je bibliotheek.",
     "f6Title": "Thema's, HyVibe 2 & CUDA-GPU",
     "f6Desc": "Donker en licht thema, ingebouwde gids, 16-bit / 44.1 kHz WAV Looper-export voor Lag HyVibe 2 en NVIDIA CUDA GPU-versnelling.",
-    "footerHtml": "Easy Strings • Gratis &amp; reclamevrije software van <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Gratis &amp; reclamevrije software van <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "pl": {
     "title": "Easy Strings dla Windows · Indie Atelier",
@@ -292,7 +313,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Kalibracja szumów, śledzenie gry (Zielony/Pomarańczowy/Czerwony), dyktando głosowe/gwizdanie i zapis nagrań WAV w Bibliotece.",
     "f6Title": "Motywy, HyVibe 2 i GPU CUDA",
     "f6Desc": "Motyw ciemny i jasny, wbudowany przewodnik, eksport WAV 16-bit / 44.1 kHz dla Lag HyVibe 2 oraz akceleracja GPU NVIDIA CUDA.",
-    "footerHtml": "Easy Strings • Darmowe oprogramowanie bez reklam od <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Prywatność</a> • Demo: „Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Darmowe oprogramowanie bez reklam od <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Prywatność</a> • Demo: „Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "ru": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -319,7 +343,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Шумоподавление микрофона, отслеживание игры, голосовой/свистовой ввод и запись гитарных дублей WAV в Библиотеку.",
     "f6Title": "Темы, HyVibe 2 и GPU CUDA",
     "f6Desc": "Тёмная и светлая темы, встроенное руководство, экспорт WAV 16-bit / 44.1 kHz для Lag HyVibe 2 и ускорение NVIDIA CUDA GPU.",
-    "footerHtml": "Easy Strings • Бесплатное ПО без рекламы от <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфиденциальность</a> • Демо: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Бесплатное ПО без рекламы от <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфиденциальность</a> • Демо: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "tr": {
     "title": "Windows için Easy Strings · Indie Atelier",
@@ -346,7 +373,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Gürültü kalibrasyonlu mikrofon, Yeşil/Turuncu/Kırmızı takip, ses/ıslık diktesi ve Kitaplığa WAV gitar kaydı.",
     "f6Title": "Temalar, HyVibe 2 ve CUDA GPU",
     "f6Desc": "Koyu ve Açık temalar, yerleşik hızlı kılavuz, Lag HyVibe 2 için 16-bit / 44.1 kHz WAV Looper dışa aktarma ve NVIDIA CUDA GPU hızlandırma.",
-    "footerHtml": "Easy Strings • Ücretsiz ve reklamsız yazılım — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Gizlilik</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Ücretsiz ve reklamsız yazılım — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Gizlilik</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "vi": {
     "title": "Easy Strings cho Windows · Indie Atelier",
@@ -373,7 +403,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Micro lọc ồn, theo dõi Xanh/Cam/Đỏ, nhập nốt bằng giọng/huýt sáo và thu bản guitar WAV vào Thư viện.",
     "f6Title": "Giao diện, HyVibe 2 & CUDA GPU",
     "f6Desc": "Giao diện Tối và Sáng, hướng dẫn nhanh tích hợp, xuất WAV Looper 16-bit / 44.1 kHz cho Lag HyVibe 2 và tăng tốc GPU NVIDIA CUDA.",
-    "footerHtml": "Easy Strings • Phần mềm miễn phí &amp; không quảng cáo của <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Quyền riêng tư</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Phần mềm miễn phí &amp; không quảng cáo của <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Quyền riêng tư</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "id": {
     "title": "Easy Strings untuk Windows · Indie Atelier",
@@ -400,7 +433,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Kalibrasi anti-bising, pelacakan Hijau/Oranye/Merah, dikte suara/siulan, dan perekaman take gitar WAV ke Pustaka.",
     "f6Title": "Tema, HyVibe 2 & GPU CUDA",
     "f6Desc": "Tema Gelap dan Terang, panduan cepat bawaan, ekspor WAV Looper 16-bit / 44.1 kHz untuk Lag HyVibe 2, dan akselerasi GPU NVIDIA CUDA.",
-    "footerHtml": "Easy Strings • Perangkat lunak gratis &amp; tanpa iklan oleh <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privasi</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Perangkat lunak gratis &amp; tanpa iklan oleh <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privasi</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "uk": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -427,7 +463,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "Шумокалібрований мікрофон, індикація Зелений/Помаранчевий/Червоний, вокальне/свистове диктування та запис гітарних дублів WAV у бібліотеку.",
     "f6Title": "Теми, HyVibe 2 та CUDA GPU",
     "f6Desc": "Темна й світла теми, вбудований посібник, експорт WAV Looper 16-bit / 44.1 kHz для Lag HyVibe 2 і прискорення NVIDIA CUDA GPU.",
-    "footerHtml": "Easy Strings • Безкоштовне ПЗ без реклами від <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфіденційність</a> • Демо: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • Безкоштовне ПЗ без реклами від <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфіденційність</a> • Демо: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "hi": {
     "title": "Windows के लिए Easy Strings · Indie Atelier",
@@ -454,7 +493,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "नॉइज़-कैलिब्रेटेड माइक, ग्रीन/ऑरेंज/रेड ट्रैकिंग, वॉयस/सीटी डिक्टेशन और लाइब्रेरी में WAV गिटार रिकॉर्डिंग।",
     "f6Title": "थीम, HyVibe 2 और CUDA GPU",
     "f6Desc": "डार्क और लाइट थीम, अंतर्निहित गाइड, Lag HyVibe 2 के लिए 16-bit / 44.1 kHz WAV लूपर एक्सपोर्ट और NVIDIA CUDA GPU त्वरण।",
-    "footerHtml": "Easy Strings • मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">गोपनीयता</a> • डेमो: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">गोपनीयता</a> • डेमो: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "th": {
     "title": "Easy Strings สำหรับ Windows · Indie Atelier",
@@ -481,7 +523,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "ไมค์ตัดเสียงรบกวน ติดตามโน้ต เขียว/ส้ม/แดง ป้อนโน้ตด้วยเสียง/ผิวปาก และบันทึกเทคกีตาร์ WAV ลงคลัง",
     "f6Title": "ธีม HyVibe 2 และ CUDA GPU",
     "f6Desc": "ธีมมืดและสว่าง คู่มือในตัว ส่งออก WAV Looper 16-bit / 44.1 kHz สำหรับ Lag HyVibe 2 และเร่งความเร็วด้วย NVIDIA CUDA GPU",
-    "footerHtml": "Easy Strings • ซอฟต์แวร์ฟรีและไม่มีโฆษณา โดย <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">ความเป็นส่วนตัว</a> • เดโม: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • ซอฟต์แวร์ฟรีและไม่มีโฆษณา โดย <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">ความเป็นส่วนตัว</a> • เดโม: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "ko": {
     "title": "Windows용 Easy Strings · Indie Atelier",
@@ -508,7 +553,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "노이즈 보정 마이크, 초록/주황/빨강 음정 추적, 음성/휘파람 입력 및 라이브러리에 WAV 기타 연주 녹음을 저장합니다.",
     "f6Title": "테마, HyVibe 2 & CUDA GPU",
     "f6Desc": "다크/라이트 테마, 내장 빠른 가이드, Lag HyVibe 2용 16-bit / 44.1 kHz WAV 루퍼 내보내기 및 NVIDIA CUDA GPU 가속을 지원합니다.",
-    "footerHtml": "Easy Strings • 무료 및 광고 없는 소프트웨어 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">개인정보 처리방침</a> • 데모: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • 무료 및 광고 없는 소프트웨어 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">개인정보 처리방침</a> • 데모: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "ja": {
     "title": "Windows 版 Easy Strings · Indie Atelier",
@@ -535,7 +583,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "ノイズ校正マイク、緑/橙/赤のピッチ追従、声/口笛入力、ライブラリへの WAV ギター録音に対応。",
     "f6Title": "テーマ・HyVibe 2・CUDA GPU",
     "f6Desc": "ダーク/ライトテーマ、内蔵クイックガイド、Lag HyVibe 2 用 16-bit / 44.1 kHz WAV ルーパー出力、NVIDIA CUDA GPU アクセラレーション。",
-    "footerHtml": "Easy Strings • 無料・広告なしのソフトウェア — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">プライバシー</a> • デモ：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • 無料・広告なしのソフトウェア — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">プライバシー</a> • デモ：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "zh-Hans": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -562,7 +613,10 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "降噪麦克风校准、绿/橙/红音高追踪、人声/口哨记谱，并将 WAV 吉他录音保存至曲库。",
     "f6Title": "主题、HyVibe 2 与 CUDA GPU",
     "f6Desc": "深色与浅色主题、内置快速指南、适配 Lag HyVibe 2 的 16-bit / 44.1 kHz WAV 循环导出，以及 NVIDIA CUDA GPU 加速。",
-    "footerHtml": "Easy Strings • 免费且无广告的软件 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隐私政策</a> • 内置演示：“Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • 免费且无广告的软件 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隐私政策</a> • 内置演示：“Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   },
   "zh-Hant": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -589,6 +643,9 @@ window.EASYSTRINGS_I18N = {
     "f5Desc": "降噪麥克風校準、綠/橙/紅音高追蹤、人聲/口哨記譜，並將 WAV 吉他錄音儲存至曲庫。",
     "f6Title": "主題、HyVibe 2 與 CUDA GPU",
     "f6Desc": "深色與淺色主題、內建快速指南、支援 Lag HyVibe 2 的 16-bit / 44.1 kHz WAV 循環匯出，以及 NVIDIA CUDA GPU 加速。",
-    "footerHtml": "Easy Strings • 免費且無廣告的軟體 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隱私權政策</a> • 內建示範：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)"
+    "footerHtml": "Easy Strings • 免費且無廣告的軟體 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隱私權政策</a> • 內建示範：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)",
+    "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
+    "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
+    "macNote": "macOS: Open the .dmg, drag to Applications, then Right-click → Open on first launch."
   }
 };
