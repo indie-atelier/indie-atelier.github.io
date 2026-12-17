@@ -493,11 +493,12 @@
           </div>
         </div>
         <div class="app-media">
-          <div id="frame-linguae" class="shot-frame phone" onclick="openLightboxFor('linguae')">
-            <img id="img-linguae" src="assets/screenshots/linguae_practice_fr.png" alt="Linguae — Pratique" loading="lazy" />
+          <div id="frame-linguae" class="shot-frame" onclick="openLightboxFor('linguae')">
+            <img id="img-linguae" src="assets/screenshots/linguae_pc_fr.png" alt="Linguae — Pratique" loading="lazy" />
           </div>
           <div class="shot-toggle">
-            <button class="active" type="button">PC · Android</button>
+            <button id="plat-linguae-pc" class="active" type="button" onclick="setPlatform('linguae','pc')">PC</button>
+            <button id="plat-linguae-android" type="button" onclick="setPlatform('linguae','android')">Android</button>
           </div>
         </div>
         <ul class="features">
@@ -812,32 +813,39 @@
     const platformPref = {
       aji: isMobileViewport() ? "android" : "pc",
       singnote: isMobileViewport() ? "android" : "pc",
-      tiradia: isMobileViewport() ? "android" : "pc"
+      tiradia: isMobileViewport() ? "android" : "pc",
+      linguae: isMobileViewport() ? "android" : "pc"
     };
 
     const APP_SHOT_LANGS = {
-      aji: ["en", "fr", "de", "it", "es", "zh", "ko", "ja", "ru", "pl", "uk"],
-      singnote: ["de", "en", "es", "fil", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"],
-      tiradia: ["de", "en", "es", "fil", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"],
+      aji_android: ["en", "fr", "de", "it", "es", "zh", "ko", "ja", "ru", "pl", "uk"],
+      aji_pc: ["de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "uk", "vi", "zh-Hans", "zh-Hant"],
+      singnote: ["de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "uk", "vi", "zh-Hans", "zh-Hant"],
+      tiradia: ["de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "uk", "vi", "zh-Hans", "zh-Hant"],
       linguae: ["de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"]
     };
 
-    function resolveShotLang(app, lang) {
-      const supported = APP_SHOT_LANGS[app] || ["en"];
+    function resolveShotLang(app, lang, plat) {
+      const key = (app === "aji") ? (plat === "android" ? "aji_android" : "aji_pc") : app;
+      const supported = APP_SHOT_LANGS[key] || ["en"];
       if (supported.includes(lang)) return lang;
-      if (app === "aji" && (lang === "zh-Hans" || lang === "zh-Hant")) return "zh";
+      if (app === "aji" && plat === "android" && (lang === "zh-Hans" || lang === "zh-Hant")) return "zh";
       return "en";
     }
 
     function shotSrc(app) {
-      const shotLang = resolveShotLang(app, currentLang);
-      if (app === "linguae") return `assets/screenshots/linguae_practice_${shotLang}.png`;
       const plat = platformPref[app] || "pc";
+      const shotLang = resolveShotLang(app, currentLang, plat);
+      if (app === "linguae") {
+        return plat === "android"
+          ? `assets/screenshots/linguae_practice_${shotLang}.png`
+          : `assets/screenshots/linguae_pc_${shotLang}.png`;
+      }
       return `assets/screenshots/${app}_${plat}_${shotLang}.png`;
     }
 
     function updateScreenshots() {
-      ["aji", "singnote", "tiradia"].forEach(app => {
+      ["aji", "singnote", "tiradia", "linguae"].forEach(app => {
         const plat = platformPref[app];
         const frame = document.getElementById("frame-" + app);
         const img = document.getElementById("img-" + app);
@@ -848,8 +856,6 @@
         if (btnPc) btnPc.classList.toggle("active", plat === "pc");
         if (btnAnd) btnAnd.classList.toggle("active", plat === "android");
       });
-      const imgLinguae = document.getElementById("img-linguae");
-      if (imgLinguae) imgLinguae.src = shotSrc("linguae");
     }
 
     function setPlatform(app, plat) {

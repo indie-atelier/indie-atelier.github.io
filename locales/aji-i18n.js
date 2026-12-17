@@ -16,10 +16,6 @@ window.AJI_LANGS = [
     "name": "Español"
   },
   {
-    "code": "fil",
-    "name": "Filipino"
-  },
-  {
     "code": "fr",
     "name": "Français"
   },
@@ -489,40 +485,6 @@ window.AJI_I18N = {
     androidMailBody: "您好，\n\n我希望在 Android 上測試 Aji。\n我綁定 Google Play 商店帳號的電子郵件是：",
     rights: "保留所有權利。",
     footerFree: "免費且無廣告的軟體。"
-  },
-  "fil": {
-    pageTitle: "Aji — Larong Go · Laro, KataGo Analysis at Tsumego",
-    navAllApps: "← Lahat ng app",
-    navScreenshots: "Mga Screenshot",
-    navIncluded: "Mga Tampok",
-    navFeedback: "Feedback",
-    navPrivacy: "Patakaran sa Privacy",
-    appTag: "Android · Windows · Linux · Larong Go",
-    heroTagline: "Maglaro laban sa built-in na KataGo AI, suriin ang laro gamit ang AI, at magsagot ng Tsumego.",
-    btnAndroid: "Android · Closed Test",
-    btnWin: "Windows (.exe · 324 MB)",
-    btnLinuxDeb: "Linux (.deb · 277 MB)",
-    btnLinuxTar: "Linux (.tar.gz · 291 MB)",
-    stepNote: "<strong>Android (Closed Test):</strong> I-email ang address na naka-link sa iyong Google Play Store account → idaragdag kita sa tester list at ipapadala ang install link.<br /><strong>Windows:</strong> Kung lumabas ang SmartScreen, i-click ang <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> I-install ang <code>.deb</code> gamit ang <code>sudo apt install ./Aji-linux-x64.deb</code>, o i-extract ang <code>.tar.gz</code> at patakbuhin ang executable.",
-    secScreenshots: "Mga Screenshot",
-    cap1: "1. Paglalaro na may orasan",
-    cap2: "2. Library ng mga Pro Game",
-    cap3: "3. Mga palaisipang Tsumego",
-    secIncluded: "Mga Tampok",
-    inc1: "Pagsusuri ng laro gamit ang KataGo AI, interactive na 2D game tree, mga baryasyon, marka sa board, komento sa SGF at pag-export ng Kifu (PNG, JPEG, PDF)",
-    inc2: "Library ng mga pro game: ina-update araw-araw, kasama ang mga sikat na laban",
-    inc3: "Maglaro laban sa built-in na KataGo AI o ibang manlalaro (9×9, 13×13, 19×19, handicap & komi)",
-    inc4: "Mga online Go server (IGS, OGS, Fox, KGS): maglaro, manood ng live, at kumuha ng mga laro",
-    inc5: "Mga palaisipang Tsumego, Daily 5 challenge, at mga thematic pack (Opening, Middle-game, Endgame) na may SGF variation trees",
-    inc6: "Smart KataGo setup: sinusuri ang device upang piliin ang pinakamahusay na engine (GPU o CPU) at inaayos ang mga preset na Rapid, Deep, at Ultra (<a href=\"katago.html\">Mga detalye ng KataGo →</a>)",
-    fbTitle: "Feedback",
-    fbBody: "Kumusta ang pagsusuri ng KataGo AI at paglalaro? May mabagal o nakakalito ba? Mag-email sa akin nang direkta.",
-    fbBtn: "Mag-email ng Feedback",
-    fbMailSub: "Feedback sa Aji",
-    androidMailSub: "Android Closed Test - Aji",
-    androidMailBody: "Kumusta,\n\nNais kong subukan ang Aji sa Android.\nAng email address na naka-link sa aking Google Play Store account ay: ",
-    rights: "Nakalaan ang lahat ng karapatan.",
-    footerFree: "Libre at walang ads na software."
   },
   "hi": {
     pageTitle: "Aji — गो गेम · खेल, KataGo विश्लेषण और त्सुमेगो",

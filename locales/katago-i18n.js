@@ -16,10 +16,6 @@ window.KATAGO_LANGS = [
     "name": "Español"
   },
   {
-    "code": "fil",
-    "name": "Filipino"
-  },
-  {
     "code": "fr",
     "name": "Français"
   },
@@ -417,34 +413,6 @@ window.KATAGO_I18N = {
     fbMailSub: "Aji KataGo 意見回饋",
     rights: "保留所有權利。",
     footerPrivacy: "隱私權"
-  },
-  "fil": {
-    pageTitle: "Paano Gumagana ang KataGo sa Aji — Mga Teknikal na Detalye",
-    backToAji: "← Bumalik sa Aji",
-    navPrivacy: "Patakaran sa Privacy",
-    badge: "Aji · Mga Teknikal na Detalye",
-    h1: "Paano Gumagana ang KataGo sa Aji",
-    lead: "Direktang pinapatakbo ng Aji ang KataGo sa iyong device nang walang cloud server. Narito kung paano nito awtomatikong isinasaayos ang engine at kung paano mag-troubleshoot.",
-    s1Title: "1. Awtomatikong Benchmark ng Device (GPU vs. CPU)",
-    s1p1: "Sa unang pagbukas, nagpapatakbo ang Aji ng maikling benchmark upang subukan ang mga available na backend (GPU vs. CPU) at bilang ng thread.",
-    s1p2: "Awtomatiko nitong pinipili ang pinakamabilis at pinakamatatag na engine para sa iyong hardware.",
-    s2Title: "2. Mga Preset ng Pagsusuri: Rapid, Deep at Ultra",
-    s2p1: "Batay sa benchmark, awtomatikong inaayos ng Aji ang tatlong preset—at maaari mong baguhin ang alinman sa mga ito sa <strong>Mga Setting</strong>:",
-    pRapidTitle: "Rapid",
-    pRapidDesc: "Mabilis na mga mungkahi at tugon sa laro na may kaunting konsumo sa baterya.",
-    pDeepTitle: "Deep",
-    pDeepDesc: "Balanseng pagsusuri ng buong laro at paggalugad ng mga baryasyon.",
-    pUltraTitle: "Ultra",
-    pUltraDesc: "Pinakamalalim na pagbasa para sa mahihirap na posisyon.",
-    s3Title: "3. Mga Diagnostic Log at Pag-troubleshoot",
-    s3p1: "Kung mabagal o hindi gumagana ang KataGo, buksan ang <strong>Mga Setting → Mga Log</strong> upang i-export ang diagnostic log.",
-    s3p2: "Ipadala ang log na iyon sa <a href=\"mailto:indieatelier1@gmail.com?subject=Aji%20KataGo%20Log\">indieatelier1@gmail.com</a> upang mabilis naming matukoy ang isyu.",
-    s4Title: "4. Mga Kredito",
-    s4p1: "Pinapagana ng <strong>KataGo</strong> (ni lightvector) na tumatakbo mismo sa iyong device.",
-    fbBtn: "Mag-email ng Feedback",
-    fbMailSub: "Aji KataGo Feedback",
-    rights: "Nakalaan ang lahat ng karapatan.",
-    footerPrivacy: "Privacy"
   },
   "hi": {
     pageTitle: "Aji में KataGo कैसे काम करता है — तकनीकी विवरण",

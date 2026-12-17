@@ -537,7 +537,7 @@
         : ((code === "zh-Hans" || code === "zh-Hant") ? "zh" : "en");
       const img = document.getElementById("hero-shot-img");
       if (img) {
-        img.src = _isAndroid ? `assets/screenshots/aji_android_${shotLang}.png` : `assets/screenshots/aji_pc_${shotLang}.png`;
+        img.src = _isAndroid ? `assets/screenshots/aji_android_${shotLang}.png` : `assets/screenshots/aji_pc_${code}.png`;
       }
       const sPlay = document.getElementById("shot-aji-play");
       if (sPlay) sPlay.src = `assets/screenshots/aji_play_${shotLang}.png`;

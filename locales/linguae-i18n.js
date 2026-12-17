@@ -16,8 +16,8 @@ window.LINGUAE_LANGS = [
     "name": "Español"
   },
   {
-    "code": "fil",
-    "name": "Filipino"
+    "code": "uk",
+    "name": "Українська"
   },
   {
     "code": "fr",
@@ -1028,98 +1028,98 @@ window.LINGUAE_I18N = {
       ]
     }
   },
-  "fil": {
+  "uk": {
     "title": "Linguae · Indie Atelier",
-    "navAllApps": "← Lahat ng app",
-    "navFeatures": "Mga Tampok",
-    "navCourses": "Mga Kurso",
-    "navPrivacy": "Privacy",
+    "navAllApps": "← Усі додатки",
+    "navFeatures": "Можливості",
+    "navCourses": "Курси",
+    "navPrivacy": "Конфіденційність",
     "badge": "Windows · Linux · Android",
-    "lead": "Matuto ng wika nang direkta mula sa iyong sariling mga materyales — isang aralin o buong aklat-aralin. Pakinggan ang bawat salita at pangungusap nang may natural na pagbigkas, at magsanay gamit ang flashcards, pagsusulit, pagpapares, diktasyon, diyalogo, at gramatika.",
-    "btnWin": "⬇ I-download para sa Windows (.exe · 209 MB)",
-    "btnLinuxDeb": "⬇ I-download para sa Linux (.deb · 193 MB)",
-    "btnLinuxTar": "⬇ Linux (.tar.gz · 204 MB)",
-    "btnAndroidSoon": "⏳ Android (Google Play closed testing) — Malapit na",
-    "otherPrefix": "Iba pang format:",
-    "androidSoonShort": "Android (malapit na)",
-    "stepNote": "<strong>Windows:</strong> Kung lumabas ang SmartScreen, i-click ang <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> I-install ang <code>.deb</code> gamit ang <code>sudo apt install ./linguae_0.1.0-1_amd64.deb</code> o i-extract ang <code>.tar.gz</code> at patakbuhin.",
-    "zoomLight": "🔍 Maliwanag",
-    "zoomDark": "🔍 Madilim",
-    "featuresTitle": "Mga Pangunahing Tampok",
-    "f1Title": "Multi-Format Import (Aklat o Aralin)",
-    "f1Desc": "Mag-import mula sa Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF, larawan ng pahina (lokal na OCR o Gemini Vision), o na-paste na teksto.",
-    "f2Title": "Interface sa 20 Wika",
-    "f2Desc": "Interface sa 20 wika (auto-detected + Arabic RTL). Idagdag ang iyong sariling wika ng pagsasalin sa isang click.",
-    "f3Title": "Built-in na Boses, Diyalogo at Chirp 3 HD",
-    "f3Desc": "Pakinggan sa normal (1.0×) o mabagal (0.85×) na bilis gamit ang built-in na VITS o Google Cloud Chirp 3 HD na boses.",
-    "f4Title": "Pagsusulit, Diktasyon at Pag-tap ng Salita",
-    "f4Desc": "Flashcards, multiple-choice, pagpapares, fill-in-the-blank, pagbuo ng pangungusap, diyalogo, at interaktibong diktasyon.",
-    "f5Title": "Gramatika, Pagsusulit at Spaced Repetition",
-    "f5Desc": "Awtomatikong pagkuha ng gramatika, may markang pagsusulit, estratehiya sa pag-aaral, at araw-araw na pagrepaso.",
-    "f6Title": "Maliwanag/Madilim na Tema at Pag-export",
-    "f6Desc": "Maliwanag at madilim na tema, built-in na gabay, 20 wika ng interface, at pag-export (JSON / CSV).",
-    "coursesTitle": "Panimulang Kurso",
-    "coursesLead": "Subukan ang Linguae gamit ang 10-araling gabay sa paglalakbay na may audio ng Google Voices. I-download ang <code>.zip</code> at i-import sa Linguae (<strong>Library → Import</strong>).",
-    "listenSamplesBtn": "🔊 Pakinggan (3 parirala)",
-    "downloadZipBtn": "⬇ I-download (.zip)",
-    "downloadFullCourseBtn": "⬇ I-download ang buong kurso (.zip)",
-    "footerPrefix": "Linguae • Libre at walang ads na software ng ",
+    "lead": "Вивчайте мову безпосередньо за власними матеріалами — одним уроком або цілим підручником. Слухайте кожне слово й речення з природною вимовою та тренуйтеся з картками, вікторинами, парами, диктантом, діалогами й граматикою.",
+    "btnWin": "⬇ Завантажити для Windows (.exe · 209 МБ)",
+    "btnLinuxDeb": "⬇ Завантажити для Linux (.deb · 193 МБ)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 204 МБ)",
+    "btnAndroidSoon": "⏳ Android (закрите тестування Google Play) — Незабаром",
+    "otherPrefix": "Інші формати:",
+    "androidSoonShort": "Android (незабаром)",
+    "stepNote": "<strong>Windows:</strong> Якщо з'явиться SmartScreen, натисніть <em>Докладніше</em> → <em>Виконати в будь-якому разі</em>.<br /><strong>Linux:</strong> Встановіть <code>.deb</code> через <code>sudo apt install ./linguae_0.1.0-1_amd64.deb</code> або розпакуйте <code>.tar.gz</code> і запустіть.",
+    "zoomLight": "🔍 Світла",
+    "zoomDark": "🔍 Темна",
+    "featuresTitle": "Основні можливості",
+    "f1Title": "Імпорт із різних форматів (книга чи урок)",
+    "f1Desc": "Імпортуйте з Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF, фото сторінок (локальне OCR або Gemini Vision) чи вставленого тексту.",
+    "f2Title": "Інтерфейс 19 мовами та ваша мова перекладу",
+    "f2Desc": "Інтерфейс 19 мовами з автовизначенням. Додайте власну мову перекладу в один клік.",
+    "f3Title": "Вбудовані голоси, діалоги та Chirp 3 HD",
+    "f3Desc": "Слухайте у звичайній (1.0×) або повільній (0.85×) швидкості з вбудованими голосами VITS чи Google Cloud Chirp 3 HD.",
+    "f4Title": "Вікторини, диктант і дотик до слова",
+    "f4Desc": "Картки, вибір варіанта, пари, заповнення пропусків, складання речень, діалоги та інтерактивний диктант.",
+    "f5Title": "Граматика, тести та інтервальне повторення",
+    "f5Desc": "Автоматичне виділення граматики, оцінювані вікторини, стратегії навчання та щоденне інтервальне повторення.",
+    "f6Title": "Світла/темна тема та експорт",
+    "f6Desc": "Світла й темна теми, вбудована довідка, інтерфейс 19 мовами та експорт уроків (JSON / CSV).",
+    "coursesTitle": "Стартові курси",
+    "coursesLead": "Спробуйте Linguae з 10-уроків путівниками для мандрівників з аудіо Google Voices. Завантажте <code>.zip</code> і імпортуйте в Linguae (<strong>Бібліотека → Імпорт</strong>).",
+    "listenSamplesBtn": "🔊 Прослухати (3 фрази)",
+    "downloadZipBtn": "⬇ Завантажити (.zip)",
+    "downloadFullCourseBtn": "⬇ Завантажити повний курс (.zip)",
+    "footerPrefix": "Linguae • Безкоштовне ПЗ без реклами від ",
     "courseMeta": {
       "english-travelers-v1": {
-        "title": "Ingles para sa mga Manlalakbay (US)",
-        "desc": "10 aralin: coffee shop (dine-in o take-out), tip at buwis, subway, magagalang na hiling…"
+        "title": "Англійська для мандрівників (США)",
+        "desc": "10 уроків: кав'ярня (на місці чи з собою), чайові й податки, метро, ввічливі прохання…"
       },
       "french-travelers-v1": {
-        "title": "Pranses para sa mga Manlalakbay",
-        "desc": "10 aralin: magalang na pagbati, panaderya, bistro at bayarin, metro at tren, pormal na pananalita…"
+        "title": "Французька для мандрівників",
+        "desc": "10 уроків: ввічливі вітання, пекарня, бістро і рахунок, метро й поїзди, ввічливе звертання…"
       },
       "italian-travelers-v1": {
-        "title": "Italyano para sa mga Manlalakbay",
-        "desc": "10 aralin: kape sa counter, pag-validate ng tiket sa tren, tradisyonal na kainan, pormal/impormal, glosaryo…"
+        "title": "Італійська для мандрівників",
+        "desc": "10 уроків: кава біля стійки, компостування квитків, традиційна траторія, форми ввічливості, глосарій…"
       },
       "chinese-travelers-v1": {
-        "title": "Tsino (Pinasimple) para sa mga Manlalakbay",
-        "desc": "10 aralin: Alipay/WeChat QR pay, tea shop, antas ng anghang, subway at high-speed rail, magagalang na hiling…"
+        "title": "Китайська (спрощена) для мандрівників",
+        "desc": "10 уроків: оплата QR Alipay/WeChat, чайні, рівень гостроти, метро й швидкісні поїзди…"
       },
       "japanese-travelers-v1": {
-        "title": "Hapon para sa mga Manlalakbay",
-        "desc": "10 aralin: magagalang na parirala, convenience store, transit card at bullet train, ramen, tax-free…"
+        "title": "Японська для мандрівників",
+        "desc": "10 уроків: ввічливі фрази, конбіні, проїзні картки та сінкансен, рамен, tax-free…"
       },
       "korean-travelers-v1": {
-        "title": "Koreano para sa mga Manlalakbay",
-        "desc": "10 aralin: magalang na pananalita, iced coffee at convenience store, transit card, Korean BBQ…"
+        "title": "Корейська для мандрівників",
+        "desc": "10 уроків: ввічливе мовлення, айс-кава та мінімаркети, транспортна картка, корейське барбекю…"
       }
     },
     "sampleTrans": {
       "english-travelers-v1": [
-        "Hi! Puwede ba akong umorder ng malaking iced latte na take-out?",
-        "Sige. May iba pa ba?",
-        "Wala na salamat, iyon lang."
+        "Привіт! Можна мені великий айс-лате з собою?",
+        "Звісно. Щось іще?",
+        "Ні, дякую, це все."
       ],
       "french-travelers-v1": [
-        "Magandang gabi, may reserbasyon ako sa pangalang Martin.",
-        "Maligayang pagdating! Puwede ko bang makita ang pasaporte mo?",
-        "Heto na. Kasama na ba ang almusal?"
+        "Добрий вечір, у мене бронювання на ім'я Мартін.",
+        "Ласкаво просимо! Можна побачити ваш паспорт, будь ласка?",
+        "Ось, будь ласка. Сніданок включено?"
       ],
       "italian-travelers-v1": [
-        "Magandang umaga, gusto ko ng isang cappuccino at croissant.",
-        "Sa counter o sa mesa mo ba iinumin?",
-        "Sa counter na lang, salamat. Magbabayad muna ba ako sa kahera?"
+        "Доброго ранку, я хотів би капучино та круасан, будь ласка.",
+        "Біля стійки чи за столиком?",
+        "Біля стійки, дякую. Платити спочатку на касі?"
       ],
       "chinese-travelers-v1": [
-        "Paumanhin, magkano ito?",
-        "Dalawampu't limang yuan. Puwedeng mag-scan gamit ang Alipay o WeChat.",
-        "Sige, magbabayad ako gamit ang Alipay."
+        "Перепрошую, скільки це коштує?",
+        "Двадцять п'ять юанів. Можете оплатити через Alipay або WeChat.",
+        "Добре, я оплачу через Alipay."
       ],
       "japanese-travelers-v1": [
-        "Dalawang tiket para sa matanda, pakiusap.",
-        "Puwede ba akong kumuha ng litrato rito?",
-        "Oo, walang flash lang sana."
+        "Два дорослих квитки, будь ласка.",
+        "Чи можна тут фотографувати?",
+        "Так, але без спалаху, будь ласка."
       ],
       "korean-travelers-v1": [
-        "Nasaan ang istasyon ng subway?",
-        "Gusto kong magpa-load ng T-money card ko.",
-        "Papunta ba sa Myeongdong ang treng ito?"
+        "Де знаходиться станція метро?",
+        "Я хочу поповнити свою картку T-money.",
+        "Цей поїзд іде до Мьондона?"
       ]
     }
   },

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linguae — Guide gratuit des clés API (Gemini &amp; Google Voice)</title>
+  <link rel="icon" type="image/png" href="assets/icons/linguae.png" />
+  <style>
+    :root {
+      --bg: #F7F3EB;
+      --surface: #FFFFFF;
+      --elevated: #EFEAE0;
+      --text: #1E1914;
+      --muted: #665C50;
+      --border: #E5DEC9;
+      --terracotta: #B84A27;
+      --ochre: #C87D1A;
+      --teal: #1B6462;
+      --teal-soft: #E5F3F2;
+      --warn-soft: #FDF3E1;
+      --shadow: 0 8px 28px rgba(30, 25, 20, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 8px; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pill-link {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .pill-link:hover { border-color: var(--terracotta); color: var(--terracotta); }
+    .lang-btn {
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--terracotta);
+      background: var(--terracotta);
+      color: #fff;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: clamp(26px, 4vw, 34px); line-height: 1.2; margin-bottom: 10px; }
+    .lead { color: var(--muted); font-size: 16px; margin-bottom: 22px; }
+    .free-banner {
+      background: var(--teal-soft);
+      border: 1px solid #B9DFDC;
+      border-left: 5px solid var(--teal);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+    }
+    .free-banner strong { color: var(--teal); }
+    .free-banner ul { margin: 8px 0 0 18px; font-size: 14.5px; }
+    .quick-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+    .quick-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .quick-card:hover { transform: translateY(-2px); border-color: var(--terracotta); }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+    .badge.ochre { background: var(--warn-soft); color: #8A5108; }
+    section.guide-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 24px;
+      margin-bottom: 30px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 76px;
+    }
+    section.guide-section h2 { font-size: 23px; margin-bottom: 6px; }
+    .section-sub { color: var(--muted); font-size: 14.5px; margin-bottom: 22px; }
+    .step {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 18px 0;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 740px) { .step { grid-template-columns: 1fr; } }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      margin-right: 8px;
+    }
+    .step h3 { font-size: 16.5px; margin-bottom: 6px; display: flex; align-items: center; }
+    .step p { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
+    .cta-btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--terracotta);
+      color: #fff;
+      font-weight: 600;
+      font-size: 13.5px;
+      padding: 8px 14px;
+      border-radius: 10px;
+    }
+    .cta-btn:hover { opacity: 0.92; }
+    .note-box {
+      background: var(--warn-soft);
+      border: 1px solid #EED5A3;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13.5px;
+      color: #5D3907;
+      margin-top: 6px;
+    }
+    /* Crisp schematic UI mockups */
+    .mockup {
+      background: #FAF9F6;
+      border: 1px solid #D9D2C5;
+      border-radius: 12px;
+      overflow: hidden;
+      font-size: 12.5px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    }
+    .mockup-bar {
+      background: #ECE7DC;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: #5C5449;
+      border-bottom: 1px solid #D9D2C5;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #C8BFB0; display: inline-block; }
+    .mockup-body { padding: 14px; }
+    .ui-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+    .ui-btn {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 12px;
+      background: #1A73E8;
+      color: #fff;
+    }
+    .ui-btn.highlight {
+      outline: 3px solid #D93025;
+      outline-offset: 2px;
+      box-shadow: 0 0 0 5px rgba(217, 48, 37, 0.16);
+    }
+    .ui-btn.ghost { background: #EFECE6; color: #3A342D; font-weight: 600; }
+    .ui-field {
+      background: #fff;
+      border: 1px solid #CFC8BA;
+      border-radius: 6px;
+      padding: 6px 9px;
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      color: #2B2620;
+    }
+    .ui-menu {
+      background: #fff;
+      border: 1px solid #CFC8BA;
+      border-radius: 8px;
+      padding: 6px;
+      margin-top: 8px;
+      width: 190px;
+    }
+    .ui-menu-item { padding: 5px 8px; border-radius: 5px; font-size: 12px; }
+    .ui-menu-item.highlight { background: #FCE8E6; color: #A50E0E; font-weight: 700; border: 1.5px solid #D93025; }
+    .faq { background: var(--elevated); border-radius: 16px; padding: 20px 22px; }
+    .faq h2 { font-size: 19px; margin-bottom: 12px; }
+    .faq-item { margin-bottom: 12px; font-size: 14px; }
+    .faq-item strong { color: var(--terracotta); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+    footer a { color: var(--terracotta); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="linguae.html">
+        <img src="assets/icons/linguae.png" alt="Linguae" />
+        <span>Linguae · Indie Atelier</span>
+      </a>
+      <div class="nav-actions">
+        <a class="pill-link" href="#gemini">1. Gemini API</a>
+        <a class="pill-link" href="#voice">2. Google Voice</a>
+        <a class="pill-link" href="#faq">FAQ</a>
+        <button class="lang-btn" id="langToggle" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1 data-i18n="title">Configurer vos clés API gratuites</h1>
+    <p class="lead" data-i18n="lead">
+      Linguae stocke vos clés uniquement sur votre appareil (aucun serveur intermédiaire). En quelques minutes, vous débloquez l'import PDF/photo intelligent, l'assistant grammatical et les voix naturelles HD — gratuitement.
+    </p>
+
+    <div class="free-banner">
+      <strong data-i18n="freeTitle">100 % gratuit pour un usage personnel</strong>
+      <ul>
+        <li data-i18n="freeGemini"><strong>Gemini (Google AI Studio) :</strong> niveau gratuit sans carte bancaire (des centaines de requêtes par jour).</li>
+        <li data-i18n="freeVoice"><strong>Google Voice (Chirp 3 HD) :</strong> 1 million de caractères gratuits chaque mois, et Linguae met en cache chaque MP3 localement (chaque phrase n'est générée qu'une seule fois → <strong>0 €/mois</strong> en pratique).</li>
+      </ul>
+    </div>
+
+    <div class="quick-cards">
+      <a class="quick-card" href="#gemini">
+        <span class="badge" data-i18n="geminiBadge">~1 min · Sans carte bancaire</span>
+        <h3>1. Gemini API (Google AI Studio)</h3>
+        <p style="font-size:14px;color:var(--muted)" data-i18n="geminiCardDesc">Import PDF &amp; photos, traductions contextuelles, assistant grammatical et quiz intelligents.</p>
+      </a>
+      <a class="quick-card" href="#voice">
+        <span class="badge ochre" data-i18n="voiceBadge">~4 min · Quota gratuit 1M car./mois</span>
+        <h3>2. Google Cloud Voice (Chirp 3 HD)</h3>
+        <p style="font-size:14px;color:var(--muted)" data-i18n="voiceCardDesc">Voix neurales naturelles (homme &amp; femme) pour toutes les langues, mises en cache MP3 hors ligne.</p>
+      </a>
+    </div>
+
+    <!-- SECTION 1: GEMINI -->
+    <section class="guide-section" id="gemini">
+      <h2 data-i18n="gTitle">1. Obtenir une clé Gemini (Google AI Studio)</h2>
+      <p class="section-sub" data-i18n="gSub">Rapide, gratuit et sans carte bancaire. Ne passez pas par Google Cloud : utilisez directement Google AI Studio.</p>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">1</span><span data-i18n="gS1Title">Ouvrir Google AI Studio</span></h3>
+          <p data-i18n="gS1Text">Cliquez sur le bouton ci-dessous et connectez-vous avec votre compte Google habituel (Gmail).</p>
+          <a class="cta-btn" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener" data-i18n="gS1Btn">Ouvrir Google AI Studio ↗</a>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> aistudio.google.com/apikey</div>
+          <div class="mockup-body">
+            <div class="ui-row">
+              <strong>Google AI Studio · API keys</strong>
+              <span class="ui-btn highlight">+ Create API key</span>
+            </div>
+            <div style="font-size:11.5px;color:#666" data-i18n="gM1Note">Cliquez simplement sur « Create API key ».</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">2</span><span data-i18n="gS2Title">Créer la clé (niveau gratuit)</span></h3>
+          <p data-i18n="gS2Text">Cliquez sur <strong>« Create API key »</strong> (ou « Créer une clé API »). Si Google propose un bouton « Set up billing », <strong>ignorez-le</strong> : le niveau gratuit (« Free of charge ») suffit largement.</p>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> API key created</div>
+          <div class="mockup-body">
+            <div class="ui-row">
+              <span class="ui-field" style="flex:1">AIzaSyB9xK...7qLmN2p</span>
+              <span class="ui-btn highlight">Copy</span>
+            </div>
+            <div style="font-size:11.5px;color:#1B6462;font-weight:600">Plan: Free of charge ✓</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">3</span><span data-i18n="gS3Title">Coller dans Linguae et tester</span></h3>
+          <p data-i18n="gS3Text">Dans Linguae, ouvrez <strong>Réglages → Services IA → Gemini</strong>, collez la clé (commençant par <code>AIza…</code>) puis cliquez sur <strong>Tester</strong>. Un message vert confirme que tout fonctionne.</p>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> Linguae · Réglages</div>
+          <div class="mockup-body">
+            <div class="ui-row">
+              <span class="ui-field" style="flex:1">AIzaSyB9xK...7qLmN2p</span>
+              <span class="ui-btn highlight" style="background:#B84A27">Tester</span>
+            </div>
+            <div style="font-size:11.5px;color:#1B6462;font-weight:700">✓ Gemini OK</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: GOOGLE VOICE -->
+    <section class="guide-section" id="voice">
+      <h2 data-i18n="vTitle">2. Obtenir une clé Google Voice (Chirp 3 HD)</h2>
+      <p class="section-sub" data-i18n="vSub">Cette clé passe par Google Cloud Console. Suivez les 5 étapes dans l'ordre avec nos liens directs pour éviter de vous perdre dans les menus.</p>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">1</span><span data-i18n="vS1Title">Créer un projet Google Cloud</span></h3>
+          <p data-i18n="vS1Text">Connectez-vous à Google Cloud Console, cliquez sur le sélecteur de projet en haut à gauche puis sur <strong>« Nouveau projet »</strong> (ex. nommez-le <code>Linguae</code>) et validez.</p>
+          <a class="cta-btn" href="https://console.cloud.google.com/projectcreate" target="_blank" rel="noopener" data-i18n="vS1Btn">Créer un projet ↗</a>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> console.cloud.google.com</div>
+          <div class="mockup-body">
+            <div style="font-weight:700;margin-bottom:6px">New Project</div>
+            <div class="ui-field" style="margin-bottom:8px">Linguae</div>
+            <span class="ui-btn highlight">CREATE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">2</span><span data-i18n="vS2Title">Activer le profil gratuit (vérification Google)</span></h3>
+          <p data-i18n="vS2Text">Google Cloud demande d'associer un profil de facturation (carte bancaire) pour vérifier que vous n'êtes pas un robot.</p>
+          <div class="note-box" data-i18n="vS2Note">
+            <strong>Ce qu'il faut savoir :</strong> Google offre <strong>1 million de caractères gratuits par mois</strong>. Au-delà de 1 million dans le même mois, Google facturerait par défaut les caractères supplémentaires. En pratique, avec le cache MP3 de Linguae (<strong>1 manuel complet ≈ 10 000–20 000 car.</strong>, soit ~1 à 2 % du quota gratuit), vous restez à <strong>0 €</strong> — plus le garde-fou intégré à Linguae (arrêt auto à 900 000 car./mois) et le plafond dur ci-dessous.
+          </div>
+          <div class="note-box" style="background:#E5F3F2;border-color:#B9DFDC;color:#124846" data-i18n="vS2Cap">
+            <strong>Verrouiller à 0 € côté Google (recommandé) :</strong> dans <em>Cloud Text-to-Speech API → Quotas et limites du système</em>, modifiez <strong>Characters per day</strong> à <strong>30 000</strong> (30 000 × 31 = 930 000/mois &lt; 1M). Google bloquera tout dépassement au lieu de facturer, même si vous partagez la clé sur plusieurs appareils.
+          </div>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> Cloud Billing</div>
+          <div class="mockup-body">
+            <div style="font-weight:700;color:#1B6462;margin-bottom:4px">Free tier: 1,000,000 chars / month</div>
+            <div style="font-size:11.5px;color:#555" data-i18n="vM2Note">1 manuel complet ≈ 10 000–20 000 car. au total (~1 à 2 % du quota gratuit).</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">3</span><span data-i18n="vS3Title">Activer « Cloud Text-to-Speech API »</span></h3>
+          <p data-i18n="vS3Text">C'est l'étape la plus souvent oubliée ! Ouvrez le lien direct ci-dessous, vérifiez que votre projet <code>Linguae</code> est sélectionné en haut, puis cliquez sur le bouton bleu <strong>« ACTIVER » (ENABLE)</strong>.</p>
+          <a class="cta-btn" href="https://console.cloud.google.com/apis/library/texttospeech.googleapis.com" target="_blank" rel="noopener" data-i18n="vS3Btn">Ouvrir Cloud Text-to-Speech API ↗</a>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> API Library · Cloud Text-to-Speech</div>
+          <div class="mockup-body">
+            <div style="font-weight:700;margin-bottom:8px">Cloud Text-to-Speech API</div>
+            <span class="ui-btn highlight">ENABLE / ACTIVER</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">4</span><span data-i18n="vS4Title">Créer la clé API</span></h3>
+          <p data-i18n="vS4Text">Ouvrez la page <strong>Identifiants (Credentials)</strong>, cliquez en haut sur <strong>« + Créer des identifiants »</strong> puis choisissez <strong>« Clé API » (API key)</strong>. Copiez la clé affichée.</p>
+          <a class="cta-btn" href="https://console.cloud.google.com/apis/credentials" target="_blank" rel="noopener" data-i18n="vS4Btn">Ouvrir Identifiants (Credentials) ↗</a>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> APIs &amp; Services · Credentials</div>
+          <div class="mockup-body">
+            <span class="ui-btn ghost">+ CREATE CREDENTIALS</span>
+            <div class="ui-menu">
+              <div class="ui-menu-item highlight">API key / Clé API</div>
+              <div class="ui-menu-item" style="color:#888">OAuth client ID</div>
+              <div class="ui-menu-item" style="color:#888">Service account</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div>
+          <h3><span class="step-num">5</span><span data-i18n="vS5Title">Coller dans Linguae et tester</span></h3>
+          <p data-i18n="vS5Text">Dans Linguae, ouvrez <strong>Réglages → Google Cloud Chirp 3 HD</strong>, collez la clé (<code>AIza…</code>), activez le bouton puis cliquez sur <strong>Tester</strong>.</p>
+        </div>
+        <div class="mockup">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span> Linguae · Réglages</div>
+          <div class="mockup-body">
+            <div class="ui-row">
+              <span class="ui-field" style="flex:1">AIzaSyD4pR...9mVxQ1a</span>
+              <span class="ui-btn highlight" style="background:#B84A27">Tester</span>
+            </div>
+            <div style="font-size:11.5px;color:#1B6462;font-weight:700">✓ Google Cloud TTS OK</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="faq" id="faq">
+      <h2 data-i18n="faqTitle">Dépannage rapide</h2>
+      <div class="faq-item" data-i18n="faq1">
+        <strong>« SERVICE_DISABLED » ou erreur 403 sur Google Voice :</strong> l'API Text-to-Speech n'est pas encore activée sur ce projet. Revenez à l'étape 3 et cliquez sur <em>Activer</em>.
+      </div>
+      <div class="faq-item" data-i18n="faq2">
+        <strong>« API_KEY_INVALID » :</strong> vérifiez qu'il n'y a pas d'espace au début/fin de la clé et qu'elle commence bien par <code>AIza</code>.
+      </div>
+      <div class="faq-item" data-i18n="faq3">
+        <strong>Mes clés sont-elles envoyées ailleurs ?</strong> Non. Linguae les stocke uniquement dans votre base locale et appelle directement Google depuis votre appareil.
+      </div>
+    </div>
+
+    <footer>
+      <p><a href="linguae.html">← Linguae</a> · Indie Atelier</p>
+    </footer>
+  </main>
+
+  <script>
+    const dict = {
+      en: {
+        title: "Set up your free API keys",
+        lead: "Linguae stores your keys only on your device (no middleman server). In a few minutes, you unlock smart PDF/photo import, the Grammar Assistant, and natural HD voices — for free.",
+        freeTitle: "100% free for personal use",
+        freeGemini: "<strong>Gemini (Google AI Studio):</strong> free tier with no credit card required (hundreds of requests per day).",
+        freeVoice: "<strong>Google Voice (Chirp 3 HD):</strong> 1 million free characters every month, and Linguae caches every MP3 locally (each sentence is generated only once → <strong>$0/month</strong> in practice).",
+        geminiBadge: "~1 min · No credit card",
+        geminiCardDesc: "Smart PDF & photo import, contextual translations, Grammar Assistant, and adaptive drills.",
+        voiceBadge: "~4 min · 1M chars/month free",
+        voiceCardDesc: "Natural neural voices (male & female) for every language, cached locally as MP3.",
+        gTitle: "1. Get a Gemini key (Google AI Studio)",
+        gSub: "Fast, free, and no credit card needed. Skip Google Cloud and go straight to Google AI Studio.",
+        gS1Title: "Open Google AI Studio",
+        gS1Text: "Click the button below and sign in with your regular Google account (Gmail).",
+        gS1Btn: "Open Google AI Studio ↗",
+        gM1Note: "Simply click 'Create API key'.",
+        gS2Title: "Create the key (free tier)",
+        gS2Text: "Click <strong>'Create API key'</strong>. If Google shows a 'Set up billing' button, <strong>ignore it</strong> — the 'Free of charge' tier is more than enough.",
+        gS3Title: "Paste into Linguae and test",
+        gS3Text: "In Linguae, open <strong>Settings → AI Services → Gemini</strong>, paste the key (starts with <code>AIza…</code>), and click <strong>Test</strong>. A green message confirms it works.",
+        vTitle: "2. Get a Google Voice key (Chirp 3 HD)",
+        vSub: "This key uses Google Cloud Console. Follow the 5 steps in order with our direct links so you never get lost in menus.",
+        vS1Title: "Create a Google Cloud project",
+        vS1Text: "Sign in to Google Cloud Console, open the project picker at the top left, click <strong>'New Project'</strong> (e.g. name it <code>Linguae</code>), and click Create.",
+        vS1Btn: "Create a project ↗",
+        vS2Title: "Link a billing profile (Google verification)",
+        vS2Text: "Google Cloud asks for a card to verify you are human before unlocking Cloud APIs.",
+        vS2Note: "<strong>Good to know:</strong> Google gives <strong>1 million free characters per month</strong>. Above 1 million in a single month, extra characters are billed by default. In practice, with Linguae's local MP3 cache (<strong>1 full textbook ≈ 10,000–20,000 chars total</strong>, or ~1–2% of the free quota), personal use stays at <strong>$0</strong> — plus Linguae has a built-in 900,000/month safety guard, and you can set a hard cap on Google's side below.",
+        vS2Cap: "<strong>Lock your bill at $0 on Google's side (recommended):</strong> under <em>Cloud Text-to-Speech API → Quotas &amp; System Limits</em>, edit <strong>Characters per day</strong> to <strong>30,000</strong> (30,000 × 31 = 930,000/month &lt; 1M). Google will block extra requests instead of charging you, even across multiple devices.",
+        vM2Note: "1 full textbook ≈ 10,000–20,000 chars total (~1–2% of the free monthly quota).",
+        vS3Title: "Enable 'Cloud Text-to-Speech API'",
+        vS3Text: "This is the #1 missed step! Open the direct link below, check that your <code>Linguae</code> project is selected at the top, and click the blue <strong>'ENABLE'</strong> button.",
+        vS3Btn: "Open Cloud Text-to-Speech API ↗",
+        vS4Title: "Create the API key",
+        vS4Text: "Open the <strong>Credentials</strong> page, click <strong>'+ CREATE CREDENTIALS'</strong> at the top, and select <strong>'API key'</strong>. Copy the key that appears.",
+        vS4Btn: "Open Credentials ↗",
+        vS5Title: "Paste into Linguae and test",
+        vS5Text: "In Linguae, open <strong>Settings → Google Cloud Chirp 3 HD</strong>, paste the key (<code>AIza…</code>), toggle it ON, and click <strong>Test</strong>.",
+        faqTitle: "Quick troubleshooting",
+        faq1: "<strong>'SERVICE_DISABLED' or 403 on Google Voice:</strong> the Text-to-Speech API isn't enabled on this project yet. Go back to Step 3 and click <em>ENABLE</em>.",
+        faq2: "<strong>'API_KEY_INVALID':</strong> check there are no extra spaces and the key starts with <code>AIza</code>.",
+        faq3: "<strong>Are my keys sent anywhere else?</strong> No. Linguae stores them locally on your device and calls Google directly."
+      }
+    };
+    const frBackup = {};
+    document.querySelectorAll("[data-i18n]").forEach(el => { frBackup[el.dataset.i18n] = el.innerHTML; });
+    let cur = (navigator.language || "fr").toLowerCase().startsWith("fr") ? "fr" : "en";
+    function applyLang(lang) {
+      cur = lang;
+      document.documentElement.lang = lang;
+      document.getElementById("langToggle").textContent = lang === "fr" ? "EN" : "FR";
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const k = el.dataset.i18n;
+        el.innerHTML = lang === "fr" ? frBackup[k] : (dict.en[k] || frBackup[k]);
+      });
+    }
+    document.getElementById("langToggle").addEventListener("click", () => applyLang(cur === "fr" ? "en" : "fr"));
+    applyLang(cur);
+  </script>
+</body>
+</html>
