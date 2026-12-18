@@ -952,7 +952,7 @@
     }
 
 
-    if (_isAndroid) {
+    if (/android/i.test(navigator.userAgent || "")) {
       document.querySelectorAll('.app-card .actions').forEach(row => {
         const soon = row.querySelector('.btn-soon');
         if (soon) {
