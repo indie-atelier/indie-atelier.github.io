@@ -74,10 +74,20 @@
       if (!el) return;
       const show = visibleIds.includes(id);
       el.style.display = show ? "inline-flex" : "none";
-      if (show && !el.classList.contains("btn-soon")) {
-        const isFirst = visibleIds.indexOf(id) === 0;
-        el.classList.remove(accentClass, secondaryClass);
-        el.classList.add(isFirst ? accentClass : secondaryClass);
+      if (show) {
+        if (el.classList.contains("btn-soon")) {
+          el.style.padding = "12px 20px";
+          el.style.fontSize = "15px";
+          el.style.fontWeight = "700";
+          el.style.borderRadius = "12px";
+          el.style.background = "var(--elevated)";
+          el.style.border = "1.5px solid var(--border-strong)";
+          el.style.color = "var(--text)";
+        } else {
+          const isFirst = visibleIds.indexOf(id) === 0;
+          el.classList.remove(accentClass, secondaryClass);
+          el.classList.add(isFirst ? accentClass : secondaryClass);
+        }
       }
     });
 
@@ -96,7 +106,7 @@
       if (!el) return;
       const label = (el.textContent || "").replace(/^[⬇⏳]\s*/, "").trim();
       if (!label) return;
-      if (el.tagName === "A" && el.getAttribute("href")) {
+      if (el.tagName === "A" && el.getAttribute("href") && !el.classList.contains("btn-soon")) {
         links.push(`<a href="${el.getAttribute("href")}">${label}</a>`);
       } else {
         links.push(`<span>${label}</span>`);

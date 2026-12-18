@@ -436,7 +436,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 324 Mo)</span>
           </a>
-          <a class="btn btn-outline" id="mail-aji" href="#" data-i18n="androidAsk">Android · Demander l'accès testeur</a>
+          <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="aji.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
         <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:11.5px; color:var(--muted);">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
@@ -568,7 +568,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 566 Mo)</span>
           </a>
-          <a class="btn btn-outline" id="mail-singnote" href="#" data-i18n="androidAsk">Android · Demander l'accès testeur</a>
+          <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="singnote.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
         <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:11.5px; color:var(--muted);">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
@@ -614,7 +614,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 699 Mo)</span>
           </a>
-          <a class="btn btn-outline" id="mail-tiradia" href="#" data-i18n="androidAsk">Android · Demander l'accès testeur</a>
+          <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="tiradia.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
         <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:11.5px; color:var(--muted);">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
@@ -635,17 +635,6 @@
     </div>
 
     <!-- ANDROID INTERNAL TESTING CALLOUT -->
-    <section class="tester-box">
-      <div>
-        <h3 data-i18n="testerTitle">Accès aux versions Android (test fermé Google Play)</h3>
-        <p data-i18n="testerDesc">
-          Pour le moment, les versions Android sont en test fermé sur Google Play. Écrivez-moi simplement l'adresse mail liée à votre compte Google Play Store : dès que je vous aurai ajouté à la liste des testeurs, je vous enverrai le lien d'installation.
-        </p>
-      </div>
-      <a class="btn btn-dark" id="mail-general" href="#" data-i18n="contactBtn">
-        Écrire à Indie Atelier
-      </a>
-    </section>
 
   </main>
 
@@ -960,6 +949,21 @@
           : `assets/screenshots/linguae_pc_${shotLang}.png`;
       }
       return `assets/screenshots/${app}_${plat}_${shotLang}.png`;
+    }
+
+
+    if (_isAndroid) {
+      document.querySelectorAll('.app-card .actions').forEach(row => {
+        const soon = row.querySelector('.btn-soon');
+        if (soon) {
+          soon.style.fontWeight = '700';
+          soon.style.fontSize = '13.5px';
+          soon.style.padding = '9px 15px';
+          soon.style.border = '1.5px solid var(--border-strong)';
+          soon.style.color = 'var(--text)';
+          row.insertBefore(soon, row.firstChild);
+        }
+      });
     }
 
     function updateScreenshots() {
