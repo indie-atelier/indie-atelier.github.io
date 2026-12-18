@@ -101,16 +101,12 @@
 
     const links = [];
     allIds.forEach(id => {
-      if (visibleIds.includes(id)) return;
+      if (visibleIds.includes(id) || id === "btn-android" || id === "btn-android-soon") return;
       const el = document.getElementById(id);
       if (!el) return;
       const label = (el.textContent || "").replace(/^[⬇⏳]\s*/, "").trim();
-      if (!label) return;
-      if (el.tagName === "A" && el.getAttribute("href") && !el.classList.contains("btn-soon")) {
-        links.push(`<a href="${el.getAttribute("href")}">${label}</a>`);
-      } else {
-        links.push(`<span>${label}</span>`);
-      }
+      if (!label || el.tagName !== "A" || !el.getAttribute("href")) return;
+      links.push(`<a href="${el.getAttribute("href")}">${label}</a>`);
     });
 
     const otherEl = document.getElementById("otherFormats");
