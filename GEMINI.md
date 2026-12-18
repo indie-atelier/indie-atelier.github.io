@@ -2,9 +2,9 @@
 
 ## Cross-Project Permissions, Builds & Publishing (Indie Atelier)
 - **Cross-project permissions:** Agents working in any of the 5 Indie Atelier projects (`C:\Users\David\_Aji`, `_Tiradia`, `_SingNote`, `_EasyStrings`, `_IndieAtelier`) are authorized to read, edit, create, and delete files across all 5 projects when requested.
-- **Never run `git push` or `git pull`:** They require David's manual authorization (selecting the GitHub account with the mouse) and hang in non-interactive shells. Local `git add`, `git commit`, and `git tag` are fine; always leave `git push` / `git pull` for the user to run manually.
+- **Only run `git push` or `git pull` when explicitly requested by David:** Local `git add`, `git commit`, and `git tag` are fine; only run `git push` / `git pull` when David explicitly asks for it.
 - **Updating the Indie Atelier Website:**
-  - Edit site files in `C:\Users\David\_IndieAtelier`, then `git add` and `git commit` locally (never run `git push` or `git pull` — let the user push manually).
+  - Edit site files in `C:\Users\David\_IndieAtelier`, then `git add` and `git commit` locally (and `git push` when requested).
 - **Portable `.exe` & Windows Installer (Desktop Apps):**
   - Portable `.exe`: `.venv_build\Scripts\pyinstaller.exe --noconfirm --clean <spec>` → `dist\<App>\<App>.exe`.
   - Windows Installer: `C:\Users\David\AppData\Local\Programs\Inno Setup 6\ISCC.exe <iss>` → `build\<App>-Setup.exe`.
