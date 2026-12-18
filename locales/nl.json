@@ -44,5 +44,8 @@
   "discoverApp": "Meer informatie →",
   "comingSoon": "⏳ Binnenkort beschikbaar (PC & Android)",
   "smartscreenNote": "Windows SmartScreen: klik op 'Meer informatie' → 'Toch uitvoeren'.",
-  "footerFree": "Gratis & reclamevrije software."
+  "footerFree": "Gratis & reclamevrije software.",
+  "androidSoon": "⏳ Android · Binnenkort",
+  "availWinLinuxMac": "Beschikbaar voor Windows, Linux & Mac",
+  "availWinMac": "Beschikbaar voor Windows & Mac"
 }

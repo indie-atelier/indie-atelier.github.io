@@ -106,7 +106,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Free &amp; ad-free software created by <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy Policy</a> • Demo included: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "How did the stem separation and chord/tab detection work on your songs? Did mic calibration and playback feel smooth? Email me directly.",
+    "fbBtn": "Email Feedback",
+    "fbMailSub": "Feedback on Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Coming soon"
   },
   "fr": {
     "title": "Easy Strings pour Windows · Indie Atelier",
@@ -136,7 +142,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Un outil gratuit et sans publicité créé par <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Confidentialité</a> • Démo incluse : « Matt's Blues » — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 Mo)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 Mo)",
-    "macNote": "macOS : ouvrez le .dmg, glissez dans Applications, double-cliquez une fois sur l'app (avertissement → OK), puis Réglages Système → Confidentialité et sécurité → Ouvrir quand même."
+    "macNote": "macOS : ouvrez le .dmg, glissez dans Applications, double-cliquez une fois sur l'app (avertissement → OK), puis Réglages Système → Confidentialité et sécurité → Ouvrir quand même.",
+    "navFeedback": "Retours",
+    "fbTitle": "Vos retours",
+    "fbBody": "Comment s'est passée la séparation des pistes et la détection des accords ou de la tablature ? Le calibrage micro et la lecture vous ont-ils paru fluides ? Écrivez-moi directement.",
+    "fbBtn": "Envoyer un retour",
+    "fbMailSub": "Retour sur Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Bientôt disponible"
   },
   "de": {
     "title": "Easy Strings für Windows · Indie Atelier",
@@ -166,7 +178,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Kostenlose & werbefreie Software von <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Datenschutz</a> • Demo: „Matt's Blues“ — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "Wie haben die Spurentrennung und die Akkord-/Tab-Erkennung bei deinen Songs funktioniert? Liefen Mikrofonkalibrierung und Wiedergabe flüssig? Schreibe mir direkt.",
+    "fbBtn": "Feedback senden",
+    "fbMailSub": "Feedback zu Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Demnächst"
   },
   "es": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -196,7 +214,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Software gratuito y sin anuncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidad</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Comentarios",
+    "fbTitle": "Comentarios",
+    "fbBody": "¿Cómo funcionaron la separación de pistas y la detección de acordes o tablatura con tus canciones? ¿La calibración del micrófono y la reproducción fueron fluidas? Escríbeme directamente.",
+    "fbBtn": "Enviar comentarios",
+    "fbMailSub": "Comentarios sobre Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Próximamente"
   },
   "it": {
     "title": "Easy Strings per Windows · Indie Atelier",
@@ -226,7 +250,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Software gratuito e senza pubblicità di <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "Come hanno funzionato la separazione delle tracce e il rilevamento di accordi o tablatura sui tuoi brani? La calibrazione del microfono e la riproduzione ti sono sembrate fluide? Scrivimi direttamente.",
+    "fbBtn": "Invia feedback",
+    "fbMailSub": "Feedback su Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Prossimamente"
   },
   "pt": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -256,7 +286,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Software gratuito e sem anúncios de <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacidade</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "Como funcionaram a separação de faixas e a detecção de acordes ou tablatura nas suas músicas? A calibração do microfone e a reprodução pareceram fluidas? Envie um e-mail diretamente.",
+    "fbBtn": "Enviar Feedback",
+    "fbMailSub": "Feedback sobre o Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Em breve"
   },
   "nl": {
     "title": "Easy Strings voor Windows · Indie Atelier",
@@ -286,7 +322,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Gratis &amp; reclamevrije software van <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privacy</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "Hoe werkten de sporenscheiding en akkoord-/tabdetectie op je nummers? Liepen microfoonkalibratie en weergave soepel? Mail me rechtstreeks.",
+    "fbBtn": "Feedback mailen",
+    "fbMailSub": "Feedback over Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Binnenkort"
   },
   "pl": {
     "title": "Easy Strings dla Windows · Indie Atelier",
@@ -316,7 +358,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Darmowe oprogramowanie bez reklam od <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Prywatność</a> • Demo: „Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Opinie",
+    "fbTitle": "Opinie",
+    "fbBody": "Jak sprawdziły się separacja ścieżek oraz wykrywanie akordów i tabulatury w Twoich utworach? Czy kalibracja mikrofonu i odtwarzanie działały płynnie? Napisz bezpośrednio do mnie.",
+    "fbBtn": "Wyślij opinię",
+    "fbMailSub": "Opinia o Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Wkrótce"
   },
   "ru": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -346,7 +394,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Бесплатное ПО без рекламы от <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфиденциальность</a> • Демо: «Matt's Blues» — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Обратная связь",
+    "fbTitle": "Обратная связь",
+    "fbBody": "Как сработали разделение дорожек и распознавание аккордов и табулатуры в ваших песнях? Плавно ли работали калибровка микрофона и воспроизведение? Напишите мне напрямую.",
+    "fbBtn": "Отправить отзыв",
+    "fbMailSub": "Отзыв об Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Скоро"
   },
   "tr": {
     "title": "Windows için Easy Strings · Indie Atelier",
@@ -376,7 +430,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Ücretsiz ve reklamsız yazılım — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Gizlilik</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Geri Bildirim",
+    "fbTitle": "Geri Bildirim",
+    "fbBody": "Şarkılarınızda kanal ayırma ve akor/tab algılama nasıl çalıştı? Mikrofon kalibrasyonu ve oynatma akıcı mıydı? Doğrudan bana e-posta gönderin.",
+    "fbBtn": "Geri Bildirim Gönder",
+    "fbMailSub": "Easy Strings hakkında geri bildirim",
+    "btnAndroidSoon": "⏳ Android · Yakında"
   },
   "vi": {
     "title": "Easy Strings cho Windows · Indie Atelier",
@@ -406,7 +466,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Phần mềm miễn phí &amp; không quảng cáo của <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Quyền riêng tư</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Phản hồi",
+    "fbTitle": "Phản hồi",
+    "fbBody": "Việc tách nhạc cụ và nhận diện hợp âm/tab trên bài hát của bạn thế nào? Hiệu chuẩn micro và phát lại có mượt mà không? Hãy gửi email trực tiếp cho tôi.",
+    "fbBtn": "Gửi email phản hồi",
+    "fbMailSub": "Phản hồi về Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Sắp ra mắt"
   },
   "id": {
     "title": "Easy Strings untuk Windows · Indie Atelier",
@@ -436,7 +502,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Perangkat lunak gratis &amp; tanpa iklan oleh <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Privasi</a> • Demo: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Masukan",
+    "fbTitle": "Masukan",
+    "fbBody": "Bagaimana hasil pemisahan trek serta deteksi akor/tab pada lagu Anda? Apakah kalibrasi mikrofon dan pemutaran terasa lancar? Kirim email langsung kepada saya.",
+    "fbBtn": "Kirim Masukan",
+    "fbMailSub": "Masukan untuk Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Segera hadir"
   },
   "uk": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -466,7 +538,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • Безкоштовне ПЗ без реклами від <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">Конфіденційність</a> • Демо: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "Відгуки",
+    "fbTitle": "Відгуки",
+    "fbBody": "Як спрацювали розділення доріжок і розпізнавання акордів та табулатури у ваших піснях? Чи плавно працювали калібрування мікрофона й відтворення? Пишіть мені напряму.",
+    "fbBtn": "Надіслати відгук",
+    "fbMailSub": "Відгук про Easy Strings",
+    "btnAndroidSoon": "⏳ Android · Незабаром"
   },
   "hi": {
     "title": "Windows के लिए Easy Strings · Indie Atelier",
@@ -496,7 +574,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">गोपनीयता</a> • डेमो: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "फ़ीडबैक",
+    "fbTitle": "फ़ीडबैक",
+    "fbBody": "आपके गानों पर ट्रैक सेपरेशन और कॉर्ड/टैब पहचान कैसी रही? क्या माइक कैलिब्रेशन और प्लेबैक स्मूद लगा? सीधे ईमेल करें।",
+    "fbBtn": "फ़ीडबैक ईमेल करें",
+    "fbMailSub": "Easy Strings पर फ़ीडबैक",
+    "btnAndroidSoon": "⏳ Android · जल्द आ रहा है"
   },
   "th": {
     "title": "Easy Strings สำหรับ Windows · Indie Atelier",
@@ -526,7 +610,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • ซอฟต์แวร์ฟรีและไม่มีโฆษณา โดย <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">ความเป็นส่วนตัว</a> • เดโม: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "ข้อเสนอแนะ",
+    "fbTitle": "ข้อเสนอแนะ",
+    "fbBody": "การแยกแทร็กและการตรวจจับคอร์ด/แท็บกับเพลงของคุณเป็นอย่างไรบ้าง? การปรับเทียบไมโครโฟนและการเล่นเสียงลื่นไหลดีไหม? ส่งอีเมลหาฉันได้โดยตรง",
+    "fbBtn": "ส่งอีเมลข้อเสนอแนะ",
+    "fbMailSub": "ข้อเสนอแนะสำหรับ Easy Strings",
+    "btnAndroidSoon": "⏳ Android · เร็วๆ นี้"
   },
   "ko": {
     "title": "Windows용 Easy Strings · Indie Atelier",
@@ -556,7 +646,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 무료 및 광고 없는 소프트웨어 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">개인정보 처리방침</a> • 데모: \"Matt's Blues\" — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "피드백",
+    "fbTitle": "피드백",
+    "fbBody": "곡의 트랙 분리와 코드/타브 인식은 잘 작동했나요? 마이크 보정과 재생은 매끄러웠나요? 직접 이메일을 보내주세요.",
+    "fbBtn": "피드백 보내기",
+    "fbMailSub": "Easy Strings 피드백",
+    "btnAndroidSoon": "⏳ Android · 출시 예정"
   },
   "ja": {
     "title": "Windows 版 Easy Strings · Indie Atelier",
@@ -586,7 +682,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 無料・広告なしのソフトウェア — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">プライバシー</a> • デモ：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "フィードバック",
+    "fbTitle": "フィードバック",
+    "fbBody": "曲のパート分離やコード・TABの検出はいかがでしたか？マイク校正や再生はスムーズでしたか？直接メールでお知らせください。",
+    "fbBtn": "メールでフィードバック",
+    "fbMailSub": "Easy Stringsへのフィードバック",
+    "btnAndroidSoon": "⏳ Android · 近日公開"
   },
   "zh-Hans": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -616,7 +718,13 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 免费且无广告的软件 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隐私政策</a> • 内置演示：“Matt's Blues” — Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "反馈建议",
+    "fbTitle": "意见反馈",
+    "fbBody": "歌曲的分轨以及和弦/吉他谱识别效果如何？麦克风校准和播放是否流畅？欢迎直接发邮件给我。",
+    "fbBtn": "发送反馈",
+    "fbMailSub": "关于 Easy Strings 的反馈",
+    "btnAndroidSoon": "⏳ Android · 即将推出"
   },
   "zh-Hant": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -646,6 +754,12 @@ window.EASYSTRINGS_I18N = {
     "footerHtml": "Easy Strings • 免費且無廣告的軟體 — <strong>Indie Atelier</strong> • <a href=\"easystrings-privacy-policy.html\" style=\"color:inherit;\">隱私權政策</a> • 內建示範：「Matt's Blues」— Kevin MacLeod (incompetech.com, CC BY 4.0)",
     "btnMacArm": "⬇ macOS · Apple Silicon (.dmg · 384 MB)",
     "btnMacX64": "⬇ macOS · Intel (.dmg · 401 MB)",
-    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway."
+    "macNote": "macOS: Open the .dmg, drag to Applications, double-click the app once (a security warning will appear — click Done), then open System Settings → Privacy & Security → Open Anyway.",
+    "navFeedback": "意見回饋",
+    "fbTitle": "意見回饋",
+    "fbBody": "歌曲的分軌以及和弦/吉他譜辨識效果如何？麥克風校準與播放是否流暢？歡迎直接寄信給我。",
+    "fbBtn": "傳送意見回饋",
+    "fbMailSub": "Easy Strings 意見回饋",
+    "btnAndroidSoon": "⏳ Android · 即將推出"
   }
 };

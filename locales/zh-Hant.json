@@ -44,5 +44,8 @@
   "discoverApp": "了解更多 →",
   "comingSoon": "⏳ 即將推出 (PC & Android)",
   "smartscreenNote": "Windows SmartScreen：請點選「詳細資訊」→「仍要執行」。",
-  "footerFree": "免費且無廣告的軟體。"
+  "footerFree": "免費且無廣告的軟體。",
+  "androidSoon": "⏳ Android · 即將推出",
+  "availWinLinuxMac": "支援 Windows、Linux 與 Mac",
+  "availWinMac": "支援 Windows 與 Mac"
 }

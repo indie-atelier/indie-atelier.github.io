@@ -44,5 +44,8 @@
   "discoverApp": "Découvrir →",
   "comingSoon": "⏳ Bientôt disponible (PC & Android)",
   "smartscreenNote": "Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».",
-  "footerFree": "Logiciels gratuits et sans publicité."
+  "footerFree": "Logiciels gratuits et sans publicité.",
+  "androidSoon": "⏳ Android · Bientôt disponible",
+  "availWinLinuxMac": "Disponible sur Windows, Linux et Mac",
+  "availWinMac": "Disponible sur Windows et Mac"
 }

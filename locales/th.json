@@ -44,5 +44,8 @@
   "discoverApp": "ดูเพิ่มเติม →",
   "comingSoon": "⏳ เร็วๆ นี้ (PC และ Android)",
   "smartscreenNote": "Windows SmartScreen: คลิก \"ข้อมูลเพิ่มเติม\" → \"เรียกใช้ต่อไป\"",
-  "footerFree": "ซอฟต์แวร์ฟรีและไม่มีโฆษณา"
+  "footerFree": "ซอฟต์แวร์ฟรีและไม่มีโฆษณา",
+  "androidSoon": "⏳ Android · เร็วๆ นี้",
+  "availWinLinuxMac": "พร้อมใช้งานบน Windows, Linux และ Mac",
+  "availWinMac": "พร้อมใช้งานบน Windows และ Mac"
 }

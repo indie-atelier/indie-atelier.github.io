@@ -2,8 +2,9 @@
   const ua = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || navigator.platform || "").toLowerCase();
   const osParam = new URLSearchParams(window.location.search).get("os");
   const isAndroid = osParam ? osParam === "android" : ua.includes("android");
-  const isLinux = osParam ? osParam === "linux" : (!isAndroid && ua.includes("linux"));
-  const isMac = osParam ? osParam === "mac" : (!isAndroid && !isLinux && (ua.includes("mac") || ua.includes("darwin")));
+  const isIOS = osParam ? osParam === "ios" : /iphone|ipad|ipod/.test(ua);
+  const isLinux = osParam ? osParam === "linux" : (!isAndroid && !isIOS && ua.includes("linux"));
+  const isMac = osParam ? osParam === "mac" : (!isAndroid && !isIOS && !isLinux && (ua.includes("mac") || ua.includes("darwin")));
 
   let macArch = "arm64";
   try {
@@ -125,11 +126,18 @@
         if (matchLinePlatform(p) === plat) activeLines.push(p);
         else otherLines.push(p);
       });
-      if (!activeLines.length && parts.length) activeLines.push(parts[0]);
+      const showingAndroidSoon = plat === "android" && visibleIds.some(id => {
+        const el = document.getElementById(id);
+        return el && el.classList.contains("btn-soon");
+      });
+      if (!showingAndroidSoon && !activeLines.length && parts.length) activeLines.push(parts[0]);
       const summaryText = OTHER_SUMMARY[code] || OTHER_SUMMARY.en;
       const hasMore = links.length > 0 || otherLines.length > 0;
+      const activeHtml = (!showingAndroidSoon && activeLines.length)
+        ? `<p class="os-note-line">${activeLines.join("<br />")}</p>`
+        : "";
       noteWrap.innerHTML =
-        `<p class="os-note-line">${activeLines.join("<br />")}</p>` +
+        activeHtml +
         (hasMore
           ? `<details class="os-note-more"><summary>${summaryText}</summary><div class="step-note">${linksLine}${otherLines.join("<br />")}</div></details>`
           : "");

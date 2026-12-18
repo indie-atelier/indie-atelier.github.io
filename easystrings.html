@@ -15,6 +15,7 @@
       --text: #1E1914;
       --muted: #665C50;
       --border: #E5DEC9;
+      --border-strong: #D6CCB5;
       --terracotta: #B84A27;
       --ochre: #C87D1A;
       --teal: #1B6462;
@@ -62,11 +63,14 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 18px;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      max-width: 100%;
       font-size: 13.5px;
       font-weight: 600;
       color: var(--muted);
     }
+    #langSelect { max-width: 100%; min-width: 0; }
     nav a { text-decoration: none; color: inherit; transition: color 0.15s; }
     nav a:hover { color: var(--teal); }
 
@@ -138,13 +142,40 @@
     .btn-download:hover { background: #a13f20; transform: translateY(-1px); }
     .btn-download.secondary { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
     .btn-download.secondary:hover { background: rgba(183, 75, 39, 0.08); border-color: var(--terracotta); }
+    .btn-soon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--elevated);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px dashed var(--terracotta);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s, opacity 0.15s, background 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-dark { background: var(--text); color: #FFFFFF; }
     .meta-note { font-size: 12.5px; color: var(--muted); }
     .other-formats { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
     .other-formats a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
     .os-note-line { font-size: 12px; color: var(--muted); margin: 8px 0 4px; }
     .os-note-line strong, .os-note-more summary { color: var(--text); }
     .os-note-more summary { font-size: 12px; color: var(--muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-    .step-note { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .step-note { background: var(--elevated); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 12px; color: var(--muted); margin-top: 6px; }
 
     .screenshot-frame {
       position: relative;
@@ -217,6 +248,21 @@
     .feature-box h3 { font-size: 16px; margin-bottom: 6px; }
     .feature-box p { font-size: 13.5px; color: var(--muted); }
 
+    .feedback-box {
+      background: var(--elevated);
+      border: 1px solid var(--border-strong);
+      border-left: 5px solid var(--terracotta);
+      border-radius: 18px;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .feedback-box h3 { font-size: 18px; margin-bottom: 6px; }
+    .feedback-box p { font-size: 14.5px; color: var(--muted); max-width: 680px; }
+
     footer {
       text-align: center;
       font-size: 13px;
@@ -224,9 +270,18 @@
       padding: 24px;
     }
 
+    section[id] { scroll-margin-top: 84px; }
     @media (max-width: 860px) {
+      section[id] { scroll-margin-top: 120px; }
       .hero { grid-template-columns: 1fr; }
       h1 { font-size: 28px; }
+      .card { padding: 22px; }
+    }
+    @media (max-width: 640px) {
+      .header-inner { padding: 10px 16px; gap: 10px; }
+      nav { gap: 8px 14px; font-size: 12.5px; }
+      .nav-all-apps { display: none; }
+      #langSelect { font-size: 12px !important; padding: 4px 8px !important; }
     }
   </style>
 </head>
@@ -238,9 +293,10 @@
         <span>Indie Atelier</span>
       </a>
       <nav>
-        <a href="index.html" data-i18n="navAllApps">← Toutes les apps</a>
+        <a class="nav-all-apps" href="index.html" data-i18n="navAllApps">← Toutes les apps</a>
         <a href="#fonctionnalites" data-i18n="navFeatures">Fonctionnalités</a>
         <a href="#telecharger" data-i18n="navDownload">Télécharger</a>
+        <a href="#feedback" data-i18n="navFeedback">Retours</a>
         <a href="easystrings-privacy-policy.html" data-i18n="navPrivacy">Confidentialité</a>
         <select id="langSelect" aria-label="Language" onchange="setLang(this.value)" style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:5px 9px;font-size:12.5px;font-weight:600;cursor:pointer;"></select>
       </nav>
@@ -266,7 +322,8 @@
           <a id="btn-mac-x64" class="btn-download secondary" data-i18n="btnMacX64" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-macos-x64.dmg">
             ⬇ macOS · Intel (.dmg · 401 MB)
           </a>
-          <span class="meta-note" data-i18n="metaNote">Version 1.0.0 • Windows 10/11 &amp; macOS</span>
+          <span id="btn-android-soon" class="btn-soon" data-i18n="btnAndroidSoon" style="display:none;">⏳ Android · Bientôt disponible</span>
+          <span id="metaNote" class="meta-note" data-i18n="metaNote">Version 1.0.0 • Windows 10/11 &amp; macOS</span>
         </div>
         <p class="other-formats" id="otherFormats"></p>
         <div id="osNoteWrap"></div>
@@ -313,10 +370,22 @@
         </div>
       </div>
     </section>
+
+    <section id="feedback" class="feedback-box">
+      <div>
+        <h3 data-i18n="fbTitle">Vos retours</h3>
+        <p data-i18n="fbBody">
+          Comment s'est passée la séparation des pistes et la détection des accords ou de la tablature ? Le calibrage micro et la lecture vous ont-ils paru fluides ? Écrivez-moi directement.
+        </p>
+      </div>
+      <div>
+        <a id="btn-feedback" class="btn btn-dark" data-i18n="fbBtn" href="mailto:indieatelier1@gmail.com?subject=Feedback%20on%20Easy%20Strings">Envoyer un retour</a>
+      </div>
+    </section>
   </main>
 
-  <footer data-i18n-html="footerHtml">
-    Easy Strings • Un outil gratuit et sans publicité créé par <strong>Indie Atelier</strong> • <a href="easystrings-privacy-policy.html" style="color:inherit;">Confidentialité</a> • Démo incluse : « Matt's Blues » — Kevin MacLeod (incompetech.com, CC BY 4.0)
+  <footer>
+    <span data-i18n-html="footerHtml">Easy Strings • Un outil gratuit et sans publicité créé par <strong>Indie Atelier</strong> • <a href="easystrings-privacy-policy.html" style="color:inherit;">Confidentialité</a> • Démo incluse : « Matt's Blues » — Kevin MacLeod (incompetech.com, CC BY 4.0)</span> • <a href="mailto:indieatelier1@gmail.com" style="color:inherit;">indieatelier1@gmail.com</a>
   </footer>
 
   <div class="lightbox" id="lightboxModal">
@@ -329,7 +398,7 @@
     let _lastDict = {};
     let _lastCode = "en";
     IAPlatformDownloads.initAsyncArch(() => {
-      IAPlatformDownloads.renderAppPage({ accentClass: "btn-download", secondaryClass: "secondary", allowAndroid: false, dict: _lastDict, code: _lastCode });
+      IAPlatformDownloads.renderAppPage({ accentClass: "btn-download", secondaryClass: "secondary", allowAndroid: true, dict: _lastDict, code: _lastCode });
     });
     function normalizeLang(tag) {
       const l = String(tag || "").toLowerCase().replace("_", "-");
@@ -364,7 +433,13 @@
         const key = el.getAttribute("data-i18n-html");
         if (dict[key] !== undefined) el.innerHTML = dict[key];
       });
-      IAPlatformDownloads.renderAppPage({ accentClass: "btn-download", secondaryClass: "secondary", allowAndroid: false, dict, code });
+      IAPlatformDownloads.renderAppPage({ accentClass: "btn-download", secondaryClass: "secondary", allowAndroid: true, dict, code });
+      const metaEl = document.getElementById("metaNote");
+      if (metaEl) metaEl.style.display = IAPlatformDownloads.getPlatform(true) === "android" ? "none" : "";
+      const btnFb = document.getElementById("btn-feedback");
+      if (btnFb && dict.fbMailSub) {
+        btnFb.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.fbMailSub);
+      }
     }
 
     (function initLang() {

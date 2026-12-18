@@ -44,5 +44,8 @@
   "discoverApp": "詳しく見る →",
   "comingSoon": "⏳ 近日公開 (PC & Android)",
   "smartscreenNote": "Windows SmartScreen: 「詳細情報」→「実行」をクリックしてください。",
-  "footerFree": "無料・広告なしのソフトウェア。"
+  "footerFree": "無料・広告なしのソフトウェア。",
+  "androidSoon": "⏳ Android · 近日公開",
+  "availWinLinuxMac": "Windows・Linux・Mac で利用可能",
+  "availWinMac": "Windows・Mac で利用可能"
 }

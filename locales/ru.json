@@ -44,5 +44,8 @@
   "discoverApp": "Подробнее →",
   "comingSoon": "⏳ Скоро выйдет (PC и Android)",
   "smartscreenNote": "Windows SmartScreen: нажмите «Подробнее» → «Выполнить в любом случае».",
-  "footerFree": "Бесплатное ПО без рекламы."
+  "footerFree": "Бесплатное ПО без рекламы.",
+  "androidSoon": "⏳ Android · Скоро",
+  "availWinLinuxMac": "Доступно для Windows, Linux и Mac",
+  "availWinMac": "Доступно для Windows и Mac"
 }

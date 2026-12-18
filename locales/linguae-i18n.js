@@ -171,7 +171,12 @@ window.LINGUAE_I18N = {
         "Ich möchte meine T-money-Karte aufladen.",
         "Fährt dieser Zug nach Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "Hat der Import deines Lehrbuchs oder deiner Lektionen (PDF, Fotos, Anki) reibungslos geklappt? Wie gefielen dir die Stimmen und Übungen? Schreibe mir direkt.",
+    "fbBtn": "Feedback senden",
+    "fbMailSub": "Feedback zu Linguae"
   },
   "es": {
     "title": "Linguae · Indie Atelier",
@@ -266,7 +271,12 @@ window.LINGUAE_I18N = {
         "Quiero recargar mi tarjeta T-money.",
         "¿Este tren va a Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "Comentarios",
+    "fbTitle": "Comentarios",
+    "fbBody": "¿La importación de tu manual o tus lecciones (PDF, fotos, Anki) funcionó bien? ¿Qué te parecieron las voces y los ejercicios? Escríbeme directamente.",
+    "fbBtn": "Enviar comentarios",
+    "fbMailSub": "Comentarios sobre Linguae"
   },
   "it": {
     "title": "Linguae · Indie Atelier",
@@ -361,7 +371,12 @@ window.LINGUAE_I18N = {
         "Vorrei ricaricare la mia carta T-money.",
         "Questo treno va a Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "L'importazione del tuo manuale o delle tue lezioni (PDF, foto, Anki) è andata bene? Come ti sono sembrati le voci e gli esercizi? Scrivimi direttamente.",
+    "fbBtn": "Invia feedback",
+    "fbMailSub": "Feedback su Linguae"
   },
   "pt": {
     "title": "Linguae · Indie Atelier",
@@ -456,7 +471,12 @@ window.LINGUAE_I18N = {
         "Quero recarregar meu cartão T-money.",
         "Este trem vai para Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "A importação do seu manual ou lições (PDF, fotos, Anki) ocorreu bem? O que achou das vozes e dos exercícios? Envie um e-mail diretamente.",
+    "fbBtn": "Enviar Feedback",
+    "fbMailSub": "Feedback sobre o Linguae"
   },
   "nl": {
     "title": "Linguae · Indie Atelier",
@@ -551,7 +571,12 @@ window.LINGUAE_I18N = {
         "Ik wil mijn T-money-kaart opwaarderen.",
         "Gaat deze trein naar Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "Feedback",
+    "fbTitle": "Feedback",
+    "fbBody": "Verliep het importeren van je studieboek of lessen (PDF, foto's, Anki) soepel? Hoe bevielen de stemmen en oefeningen? Mail me rechtstreeks.",
+    "fbBtn": "Feedback mailen",
+    "fbMailSub": "Feedback over Linguae"
   },
   "pl": {
     "title": "Linguae · Indie Atelier",
@@ -646,7 +671,12 @@ window.LINGUAE_I18N = {
         "Chcę doładować moją kartę T-money.",
         "Czy ten pociąg jedzie do Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "Opinie",
+    "fbTitle": "Opinie",
+    "fbBody": "Czy import podręcznika lub lekcji (PDF, zdjęcia, Anki) przebiegł sprawnie? Jak oceniasz głosy i ćwiczenia? Napisz bezpośrednio do mnie.",
+    "fbBtn": "Wyślij opinię",
+    "fbMailSub": "Opinia o Linguae"
   },
   "ru": {
     "title": "Linguae · Indie Atelier",
@@ -741,7 +771,12 @@ window.LINGUAE_I18N = {
         "Я хочу пополнить карту T-money.",
         "Этот поезд идёт до Мёндона?"
       ]
-    }
+    },
+    "navFeedback": "Обратная связь",
+    "fbTitle": "Обратная связь",
+    "fbBody": "Гладко ли прошёл импорт вашего учебника или уроков (PDF, фото, Anki)? Как вам голоса и упражнения? Напишите мне напрямую.",
+    "fbBtn": "Отправить отзыв",
+    "fbMailSub": "Отзыв об Linguae"
   },
   "tr": {
     "title": "Linguae · Indie Atelier",
@@ -836,7 +871,12 @@ window.LINGUAE_I18N = {
         "T-money kartıma bakiye yüklemek istiyorum.",
         "Bu tren Myeongdong'a gidiyor mu?"
       ]
-    }
+    },
+    "navFeedback": "Geri Bildirim",
+    "fbTitle": "Geri Bildirim",
+    "fbBody": "Ders kitabınızı veya derslerinizi (PDF, fotoğraf, Anki) içe aktarmak sorunsuz oldu mu? Sesleri ve alıştırmaları nasıl buldunuz? Doğrudan bana e-posta gönderin.",
+    "fbBtn": "Geri Bildirim Gönder",
+    "fbMailSub": "Linguae hakkında geri bildirim"
   },
   "vi": {
     "title": "Linguae · Indie Atelier",
@@ -931,7 +971,12 @@ window.LINGUAE_I18N = {
         "Tôi muốn nạp tiền vào thẻ T-money.",
         "Tàu này có đi Myeongdong không?"
       ]
-    }
+    },
+    "navFeedback": "Phản hồi",
+    "fbTitle": "Phản hồi",
+    "fbBody": "Việc nhập giáo trình hoặc bài học (PDF, ảnh, Anki) có suôn sẻ không? Bạn thấy giọng đọc và các bài tập thế nào? Hãy gửi email trực tiếp cho tôi.",
+    "fbBtn": "Gửi email phản hồi",
+    "fbMailSub": "Phản hồi về Linguae"
   },
   "id": {
     "title": "Linguae · Indie Atelier",
@@ -1026,7 +1071,12 @@ window.LINGUAE_I18N = {
         "Saya mau isi ulang kartu T-money saya.",
         "Apakah kereta ini menuju Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "Masukan",
+    "fbTitle": "Masukan",
+    "fbBody": "Apakah impor buku teks atau pelajaran Anda (PDF, foto, Anki) berjalan lancar? Bagaimana kesan Anda terhadap suara dan latihannya? Kirim email langsung kepada saya.",
+    "fbBtn": "Kirim Masukan",
+    "fbMailSub": "Masukan untuk Linguae"
   },
   "uk": {
     "title": "Linguae · Indie Atelier",
@@ -1121,7 +1171,12 @@ window.LINGUAE_I18N = {
         "Я хочу поповнити свою картку T-money.",
         "Цей поїзд іде до Мьондона?"
       ]
-    }
+    },
+    "navFeedback": "Відгуки",
+    "fbTitle": "Відгуки",
+    "fbBody": "Чи гладко пройшов імпорт вашого підручника або уроків (PDF, фото, Anki)? Як вам голоси та вправи? Пишіть мені напряму.",
+    "fbBtn": "Надіслати відгук",
+    "fbMailSub": "Відгук про Linguae"
   },
   "hi": {
     "title": "Linguae · Indie Atelier",
@@ -1216,7 +1271,12 @@ window.LINGUAE_I18N = {
         "मैं अपना T-money कार्ड रिचार्ज करना चाहता हूँ।",
         "क्या यह ट्रेन म्योंगडोंग जाती है?"
       ]
-    }
+    },
+    "navFeedback": "फ़ीडबैक",
+    "fbTitle": "फ़ीडबैक",
+    "fbBody": "क्या आपकी पाठ्यपुस्तक या पाठ (PDF, फ़ोटो, Anki) आसानी से इम्पोर्ट हुए? आवाज़ें और अभ्यास कैसे लगे? सीधे ईमेल करें।",
+    "fbBtn": "फ़ीडबैक ईमेल करें",
+    "fbMailSub": "Linguae पर फ़ीडबैक"
   },
   "th": {
     "title": "Linguae · Indie Atelier",
@@ -1311,7 +1371,12 @@ window.LINGUAE_I18N = {
         "ฉันอยากเติมเงินบัตร T-money ครับ",
         "รถไฟขบวนนี้ไปมยองดงไหมครับ?"
       ]
-    }
+    },
+    "navFeedback": "ข้อเสนอแนะ",
+    "fbTitle": "ข้อเสนอแนะ",
+    "fbBody": "การนำเข้าตำราหรือบทเรียนของคุณ (PDF, รูปภาพ, Anki) ราบรื่นดีไหม? เสียงพูดและแบบฝึกหัดเป็นอย่างไรบ้าง? ส่งอีเมลหาฉันได้โดยตรง",
+    "fbBtn": "ส่งอีเมลข้อเสนอแนะ",
+    "fbMailSub": "ข้อเสนอแนะสำหรับ Linguae"
   },
   "ko": {
     "title": "Linguae · Indie Atelier",
@@ -1406,7 +1471,12 @@ window.LINGUAE_I18N = {
         "I want to top up my T-money card.",
         "Does this train go to Myeongdong?"
       ]
-    }
+    },
+    "navFeedback": "피드백",
+    "fbTitle": "피드백",
+    "fbBody": "교재나 레슨(PDF, 사진, Anki) 가져오기는 순조로웠나요? 음성과 연습 문제는 어떠셨나요? 직접 이메일을 보내주세요.",
+    "fbBtn": "피드백 보내기",
+    "fbMailSub": "Linguae 피드백"
   },
   "ja": {
     "title": "Linguae · Indie Atelier",
@@ -1501,7 +1571,12 @@ window.LINGUAE_I18N = {
         "T-money カードにチャージしたいです。",
         "この電車は明洞（ミョンドン）に行きますか？"
       ]
-    }
+    },
+    "navFeedback": "フィードバック",
+    "fbTitle": "フィードバック",
+    "fbBody": "テキストやレッスン（PDF、写真、Anki）の読み込みはスムーズでしたか？音声や練習問題の使い心地はいかがでしたか？直接メールでお知らせください。",
+    "fbBtn": "メールでフィードバック",
+    "fbMailSub": "Linguaeへのフィードバック"
   },
   "zh-Hans": {
     "title": "Linguae · Indie Atelier",
@@ -1596,7 +1671,12 @@ window.LINGUAE_I18N = {
         "我想给我的 T-money 卡充值。",
         "这趟列车去明洞吗？"
       ]
-    }
+    },
+    "navFeedback": "反馈建议",
+    "fbTitle": "意见反馈",
+    "fbBody": "导入教材或课程（PDF、照片、Anki）是否顺利？语音和练习体验如何？欢迎直接发邮件给我。",
+    "fbBtn": "发送反馈",
+    "fbMailSub": "关于 Linguae 的反馈"
   },
   "zh-Hant": {
     "title": "Linguae · Indie Atelier",
@@ -1691,6 +1771,11 @@ window.LINGUAE_I18N = {
         "我想幫我的 T-money 卡儲值。",
         "這班列車有到明洞嗎？"
       ]
-    }
+    },
+    "navFeedback": "意見回饋",
+    "fbTitle": "意見回饋",
+    "fbBody": "匯入教材或課程（PDF、照片、Anki）是否順利？語音和練習體驗如何？歡迎直接寄信給我。",
+    "fbBtn": "傳送意見回饋",
+    "fbMailSub": "Linguae 意見回饋"
   }
 };

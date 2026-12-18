@@ -44,5 +44,8 @@
   "discoverApp": "자세히 보기 →",
   "comingSoon": "⏳ 출시 예정 (PC & Android)",
   "smartscreenNote": "Windows SmartScreen: \"추가 정보\" → \"실행\"을 클릭하세요.",
-  "footerFree": "무료 및 광고 없는 소프트웨어."
+  "footerFree": "무료 및 광고 없는 소프트웨어.",
+  "androidSoon": "⏳ Android · 출시 예정",
+  "availWinLinuxMac": "Windows, Linux, Mac에서 사용 가능",
+  "availWinMac": "Windows, Mac에서 사용 가능"
 }

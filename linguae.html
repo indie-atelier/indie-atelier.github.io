@@ -14,6 +14,7 @@
       --text: #1E1914;
       --muted: #665C50;
       --border: #E5DEC9;
+      --border-strong: #D6CCB5;
       --terracotta: #B84A27;
       --ochre: #C87D1A;
       --teal: #1B6462;
@@ -167,6 +168,21 @@
       border-radius: 9px;
       border: 1px dashed var(--terracotta);
     }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s, opacity 0.15s, background 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-dark { background: var(--text); color: #FFFFFF; }
     .other-formats {
       font-size: 12.5px;
       color: var(--muted);
@@ -429,6 +445,21 @@
       color: #fff;
     }
 
+    .feedback-box {
+      background: var(--elevated);
+      border: 1px solid var(--border-strong);
+      border-left: 5px solid var(--teal);
+      border-radius: 18px;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .feedback-box h3 { font-size: 18px; margin-bottom: 6px; }
+    .feedback-box p { font-size: 14.5px; color: var(--muted); max-width: 680px; }
+
     footer {
       text-align: center;
       font-size: 13px;
@@ -436,11 +467,20 @@
       padding: 24px;
     }
 
+    section[id] { scroll-margin-top: 84px; }
     @media (max-width: 860px) {
+      section[id] { scroll-margin-top: 120px; }
       .hero { grid-template-columns: 1fr; }
       .courses-grid { grid-template-columns: 1fr; }
       .screenshots-trio { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
       h1 { font-size: 28px; }
+      .card { padding: 22px; }
+    }
+    @media (max-width: 640px) {
+      .header-inner { padding: 10px 16px; gap: 10px; }
+      nav { gap: 8px 14px; font-size: 12.5px; }
+      .nav-all-apps { display: none; }
+      #langSelect { font-size: 12px !important; padding: 4px 8px !important; }
     }
   </style>
 </head>
@@ -452,9 +492,10 @@
         <span>Indie Atelier</span>
       </a>
       <nav>
-        <a href="index.html" data-i18n="navAllApps">← All apps</a>
+        <a class="nav-all-apps" href="index.html" data-i18n="navAllApps">← All apps</a>
         <a href="#features" data-i18n="navFeatures">Features</a>
         <a href="#courses" data-i18n="navCourses">Courses</a>
+        <a href="#feedback" data-i18n="navFeedback">Feedback</a>
         <a href="linguae-privacy-policy.html" data-i18n="navPrivacy">Privacy Policy</a>
         <select id="langSelect" aria-label="Language" onchange="setLang(this.value)" style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:5px 9px;font-size:12.5px;font-weight:600;cursor:pointer;"></select>
       </nav>
@@ -542,6 +583,18 @@
       <p class="courses-lead" data-i18n-html="coursesLead"></p>
       <div class="courses-grid" id="coursesGrid"></div>
     </section>
+
+    <section id="feedback" class="feedback-box">
+      <div>
+        <h3 data-i18n="fbTitle">Feedback</h3>
+        <p data-i18n="fbBody">
+          Did importing your textbook or lessons (PDF, photos, Anki) go smoothly? How did the voices and exercises feel? Email me directly.
+        </p>
+      </div>
+      <div>
+        <a id="btn-feedback" class="btn btn-dark" data-i18n="fbBtn" href="mailto:indieatelier1@gmail.com?subject=Feedback%20on%20Linguae">Email Feedback</a>
+      </div>
+    </section>
   </main>
 
   <div class="course-modal" id="courseSampleModal" role="dialog" aria-modal="true">
@@ -558,7 +611,7 @@
   </div>
 
   <footer>
-    <span data-i18n="footerPrefix">Linguae • Free &amp; ad-free software created by </span><a href="index.html" style="color:inherit;"><strong>Indie Atelier</strong></a> · <a href="linguae-privacy-policy.html" data-i18n="navPrivacy" style="color:inherit;">Privacy Policy</a>
+    <span data-i18n="footerPrefix">Linguae • Free &amp; ad-free software created by </span><a href="index.html" style="color:inherit;"><strong>Indie Atelier</strong></a> · <a href="linguae-privacy-policy.html" data-i18n="navPrivacy" style="color:inherit;">Privacy Policy</a> · <a href="mailto:indieatelier1@gmail.com" style="color:inherit;">indieatelier1@gmail.com</a>
   </footer>
 
   <div class="lightbox" id="lightboxModal">
@@ -574,6 +627,7 @@
         navAllApps: "← All apps",
         navFeatures: "Features",
         navCourses: "Courses",
+        navFeedback: "Feedback",
         navPrivacy: "Privacy Policy",
         badge: "Android · Linux · Mac · Windows",
         lead: "Learn a language directly from your own materials—whether a single lesson or a full textbook. Listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, dialogues, and grammar drills.",
@@ -606,6 +660,10 @@
         listenSamplesBtn: "🔊 Listen (3 phrases)",
         downloadZipBtn: "⬇ Download (.zip)",
         downloadFullCourseBtn: "⬇ Download full course (.zip)",
+        fbTitle: "Feedback",
+        fbBody: "Did importing your textbook or lessons (PDF, photos, Anki) go smoothly? How did the voices and exercises feel? Email me directly.",
+        fbBtn: "Email Feedback",
+        fbMailSub: "Feedback on Linguae",
         footerPrefix: "Linguae • Free & ad-free software created by "
       },
       fr: {
@@ -613,6 +671,7 @@
         navAllApps: "← Toutes les apps",
         navFeatures: "Fonctionnalités",
         navCourses: "Cours",
+        navFeedback: "Retours",
         navPrivacy: "Confidentialité",
         badge: "Android · Linux · Mac · Windows",
         lead: "Apprenez une langue directement à partir de vos propres supports — une simple leçon ou un manuel entier. Écoutez chaque mot et chaque phrase avec une voix naturelle, et entraînez-vous avec fiches, quiz, paires, dictée, dialogues et grammaire.",
@@ -621,7 +680,7 @@
         btnLinuxTar: "⬇ Linux (.tar.gz · 203 Mo)",
           btnMacArm: "⬇ Télécharger pour macOS · Apple Silicon (.dmg · 215 Mo)",
           btnMacX64: "⬇ macOS · Intel (.dmg · 216 Mo)",
-        btnAndroidSoon: "⏳ Android (test fermé Google Play) — Bientôt",
+        btnAndroidSoon: "⏳ Android · Bientôt disponible",
         otherPrefix: "Autres formats :",
         androidSoonShort: "Android (bientôt)",
         stepNote: "<strong>Windows :</strong> si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>.<br /><strong>Linux :</strong> installez le <code>.deb</code> avec <code>sudo apt install ./Linguae-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable.<br /><strong>macOS :</strong> ouvrez le <code>.dmg</code>, glissez dans Applications, puis double-cliquez une fois sur l'app (un avertissement de sécurité s'affiche — cliquez sur <em>OK</em>). Allez ensuite dans <em>Réglages Système → Confidentialité et sécurité → Ouvrir quand même</em>.",
@@ -645,6 +704,10 @@
         listenSamplesBtn: "🔊 Écouter (3 phrases)",
         downloadZipBtn: "⬇ Télécharger (.zip)",
         downloadFullCourseBtn: "⬇ Télécharger le cours complet (.zip)",
+        fbTitle: "Vos retours",
+        fbBody: "L'import de votre manuel ou de vos leçons (PDF, photos, Anki) s'est-il bien passé ? Comment avez-vous trouvé les voix et les exercices ? Écrivez-moi directement.",
+        fbBtn: "Envoyer un retour",
+        fbMailSub: "Retour sur Linguae",
         footerPrefix: "Linguae • Un outil gratuit et sans publicité créé par "
       }
     };
@@ -933,6 +996,10 @@
       });
       renderPlatformDownloads(dict);
       renderCourses(code);
+      const btnFb = document.getElementById("btn-feedback");
+      if (btnFb && dict.fbMailSub) {
+        btnFb.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.fbMailSub);
+      }
       const lgShotLangs = ["de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"];
       const shotLang = lgShotLangs.includes(code) ? code : "en";
       [

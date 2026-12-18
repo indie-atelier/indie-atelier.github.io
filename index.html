@@ -312,6 +312,36 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
+    .os-note-more { margin-top: 2px; }
+    .os-note-more summary {
+      font-size: 12.5px;
+      color: var(--muted);
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .os-note-more .step-note {
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.6;
+    }
+    .os-note-more .step-note a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .os-note-more .mobile-dl-links {
+      margin-bottom: 6px;
+    }
+    .os-note-more .mobile-dl-note {
+      font-size: 11.5px;
+      margin-top: 4px;
+    }
 
     /* Tester Callout */
     .tester-box {
@@ -652,7 +682,7 @@
     <img id="lightboxImg" src="" alt="" />
   </div>
 
-  <script src="locales/index-i18n.js?v=20261212b"></script>
+  <script src="locales/index-i18n.js?v=20261218a"></script>
   <script>
     const DOWNLOADS = {
       aji: {
@@ -692,19 +722,22 @@
 
     const OS_LABEL = { win: "Windows", linux: "Linux", mac: "macOS" };
 
-    function detectDesktopOs() {
+    function detectVisitorPlatform() {
       const osParam = new URLSearchParams(window.location.search).get("os");
-      if (osParam === "linux" || osParam === "win" || osParam === "mac") return osParam;
+      if (osParam === "android" || osParam === "ios" || osParam === "linux" || osParam === "win" || osParam === "mac") return osParam;
       const uaDataPlat = (navigator.userAgentData && navigator.userAgentData.platform || "").toLowerCase();
       const ua = (navigator.userAgent || "").toLowerCase();
       const plat = (navigator.platform || "").toLowerCase();
-      const isAndroid = ua.includes("android") || uaDataPlat === "android";
-      const isLinux = !isAndroid && (uaDataPlat === "linux" || plat.includes("linux") || ua.includes("linux"));
-      const isMac = !isAndroid && !isLinux && (uaDataPlat === "macos" || plat.includes("mac") || ua.includes("macintosh") || ua.includes("mac os"));
-      return isMac ? "mac" : (isLinux ? "linux" : "win");
+      if (ua.includes("android") || uaDataPlat === "android") return "android";
+      if (/iphone|ipad|ipod/.test(ua) || uaDataPlat === "ios") return "ios";
+      if (uaDataPlat === "linux" || plat.includes("linux") || ua.includes("linux")) return "linux";
+      if (uaDataPlat === "macos" || plat.includes("mac") || ua.includes("macintosh") || ua.includes("mac os")) return "mac";
+      return "win";
     }
 
-    const visitorDesktopOs = detectDesktopOs();
+    const visitorPlatform = detectVisitorPlatform();
+    const isMobileOs = visitorPlatform === "android" || visitorPlatform === "ios";
+    const visitorDesktopOs = isMobileOs ? "win" : visitorPlatform;
 
     const FALLBACK_EN = {
         "heroTitle5": "Focused tools crafted for your passions",
@@ -734,6 +767,8 @@
         "comingSoon": "⏳ Coming soon (PC & Android)",
         "comingSoonPc": "⏳ Coming soon (Windows PC)",
         "androidSoon": "⏳ Android · Coming soon",
+        "availWinLinuxMac": "Available on Windows, Linux & Mac",
+        "availWinMac": "Available on Windows & Mac",
         "dlPrimary": "Download {os} ({ext} · {size} MB)",
         "dlAlt": "Also available for {os} ({ext} · {size} MB)",
         "androidAsk": "Android · Request tester access",
@@ -771,6 +806,8 @@
       "comingSoon": "⏳ Bientôt disponible (PC & Android)",
       "comingSoonPc": "⏳ Bientôt disponible (Windows PC)",
       "androidSoon": "⏳ Android · Bientôt disponible",
+      "availWinLinuxMac": "Disponible sur Windows, Linux et Mac",
+      "availWinMac": "Disponible sur Windows et Mac",
       "macX64Alt": "Mac Intel (.dmg · {size} Mo)",
       "macHint": "macOS : glissez dans Applications, double-cliquez une fois (avertissement → OK), puis Réglages Système → Confidentialité et sécurité → Ouvrir quand même.",
       "footerFree": "Logiciels gratuits et sans publicité."
@@ -789,21 +826,69 @@
     function updateDownloads(dict) {
       ["aji", "easystrings", "linguae", "singnote", "tiradia"].forEach(app => {
         const cfg = DOWNLOADS[app];
+        const card = document.getElementById(app);
+        const btn = document.getElementById("dl-" + app);
+        const sNote = card ? card.querySelector(".smartscreen-note") : null;
+        const lbox = document.getElementById("linuxbox-" + app);
+        const mbox = document.getElementById("macbox-" + app);
+        const metaWrap = card ? card.querySelector(".meta-links") : null;
+
+        if (isMobileOs) {
+          if (btn) btn.style.display = "none";
+          if (sNote) sNote.style.display = "none";
+          if (lbox) lbox.style.display = "none";
+          if (mbox) mbox.style.display = "none";
+          if (metaWrap) metaWrap.style.display = "none";
+          const soon = card ? card.querySelector(".btn-soon") : null;
+          if (soon && visitorPlatform === "ios") soon.style.display = "none";
+
+          if (card) {
+            let det = document.getElementById("mobiledl-" + app);
+            if (!det) {
+              det = document.createElement("details");
+              det.id = "mobiledl-" + app;
+              det.className = "os-note-more";
+              const actionsRow = card.querySelector(".actions");
+              if (actionsRow) actionsRow.insertAdjacentElement("afterend", det);
+              else card.appendChild(det);
+            }
+            const summary = cfg.linux
+              ? (dict.availWinLinuxMac || "Available on Windows, Linux & Mac")
+              : (dict.availWinMac || "Available on Windows & Mac");
+            const unit = currentLang === "fr" ? "Mo" : "MB";
+            const fmtSize = s => (typeof s === "string" && isNaN(Number(s))) ? s : `${s} ${unit}`;
+            const links = [];
+            if (cfg.win) links.push(`<a href="${cfg.win.url}">Windows (${cfg.win.ext} · ${fmtSize(cfg.win.sizeMb)})</a>`);
+            if (cfg.linux) {
+              links.push(`<a href="${cfg.linux.url}">Linux (.deb · ${fmtSize(cfg.linux.sizeMb)})</a>`);
+              if (cfg.linux.tar) links.push(`<a href="${cfg.linux.tar.url}">Linux (.tar.gz · ${fmtSize(cfg.linux.tar.sizeMb)})</a>`);
+            }
+            if (cfg.mac) {
+              links.push(`<a href="${cfg.mac.url}">macOS Apple Silicon (.dmg · ${fmtSize(cfg.mac.sizeMb)})</a>`);
+              if (cfg.mac.x64) links.push(`<a href="${cfg.mac.x64.url}">macOS Intel (.dmg · ${fmtSize(cfg.mac.x64.sizeMb)})</a>`);
+            }
+            const notes = [];
+            if (dict.smartscreenNote) notes.push(`<div class="mobile-dl-note">${dict.smartscreenNote}</div>`);
+            if (cfg.linux && cfg.linux.cmd) notes.push(`<div class="mobile-dl-note"><strong>Linux:</strong> <code>${cfg.linux.cmd}</code></div>`);
+            if (cfg.mac && dict.macHint) notes.push(`<div class="mobile-dl-note">${dict.macHint}</div>`);
+            det.innerHTML = `<summary>${summary}</summary><div class="step-note"><div class="mobile-dl-links">${links.join(" · ")}</div>${notes.join("")}</div>`;
+          }
+          return;
+        }
+
         const primaryOs = cfg[visitorDesktopOs] ? visitorDesktopOs : "win";
         const primary = cfg[primaryOs];
 
-        const btn = document.getElementById("dl-" + app);
         if (btn && primary) {
+          btn.style.display = "";
           btn.href = primary.url;
           const span = btn.querySelector("span");
           if (span) span.textContent = formatDlLabel(dict.dlPrimary, primaryOs, primary);
         }
 
-        const card = document.getElementById(app);
-        const sNote = card ? card.querySelector(".smartscreen-note") : null;
         if (sNote) sNote.style.display = primaryOs === "win" ? "" : "none";
+        if (metaWrap) metaWrap.style.display = "";
 
-        const lbox = document.getElementById("linuxbox-" + app);
         if (lbox) {
           if (primaryOs === "linux" && primary && primary.cmd) {
             lbox.style.display = "block";
@@ -816,7 +901,6 @@
           }
         }
 
-        const mbox = document.getElementById("macbox-" + app);
         if (mbox) {
           if (primaryOs === "mac" && primary && primary.x64) {
             mbox.style.display = "block";
@@ -952,7 +1036,7 @@
     }
 
 
-    if (/android/i.test(navigator.userAgent || "")) {
+    if (visitorPlatform === "android") {
       document.querySelectorAll('.app-card .actions').forEach(row => {
         const soon = row.querySelector('.btn-soon');
         if (soon) {

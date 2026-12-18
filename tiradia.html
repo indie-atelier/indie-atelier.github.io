@@ -64,11 +64,14 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 18px;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      max-width: 100%;
       font-size: 13.5px;
       font-weight: 600;
       color: var(--muted);
     }
+    #langSelect { max-width: 100%; min-width: 0; }
     nav a { text-decoration: none; transition: color 0.15s; }
     nav a:hover { color: var(--ochre); }
 
@@ -355,6 +358,12 @@
       .features-list { grid-template-columns: 1fr; }
       .card { padding: 22px; }
     }
+    @media (max-width: 640px) {
+      .header-inner { padding: 10px 16px; gap: 10px; }
+      nav { gap: 8px 14px; font-size: 12.5px; }
+      .nav-all-apps { display: none; }
+      #langSelect { font-size: 12px !important; padding: 4px 8px !important; }
+    }
   </style>
 </head>
 <body>
@@ -365,7 +374,7 @@
         <span>Indie Atelier</span>
       </a>
       <nav>
-        <a href="index.html" data-i18n="navAllApps">← All apps</a>
+        <a class="nav-all-apps" href="index.html" data-i18n="navAllApps">← All apps</a>
         <a href="#screenshots" data-i18n="navScreenshots">Screenshots</a>
         <a href="#included" data-i18n="navIncluded">What's Included</a>
         <a href="#feedback" data-i18n="navFeedback">Feedback</a>
@@ -458,7 +467,7 @@
       <div>
         <h3 data-i18n="fbTitle">Feedback</h3>
         <p data-i18n="fbBody">
-          Did your script import cleanly? How did the cue timing feel? Reply on the thread or email me directly.
+          Did your script import cleanly? How did the voices and cue timing feel? Email me directly.
         </p>
       </div>
       <div class="actions" style="margin-bottom:0;">

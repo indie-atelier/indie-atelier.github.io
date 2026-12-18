@@ -44,5 +44,8 @@
   "discoverApp": "Tìm hiểu thêm →",
   "comingSoon": "⏳ Sắp ra mắt (PC & Android)",
   "smartscreenNote": "Windows SmartScreen: nhấp vào \"Thông tin khác\" → \"Vẫn chạy\".",
-  "footerFree": "Phần mềm miễn phí & không quảng cáo."
+  "footerFree": "Phần mềm miễn phí & không quảng cáo.",
+  "androidSoon": "⏳ Android · Sắp ra mắt",
+  "availWinLinuxMac": "Có sẵn trên Windows, Linux & Mac",
+  "availWinMac": "Có sẵn trên Windows & Mac"
 }

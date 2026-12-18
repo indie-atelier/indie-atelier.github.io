@@ -44,5 +44,8 @@
   "discoverApp": "Keşfet →",
   "comingSoon": "⏳ Çok yakında (PC & Android)",
   "smartscreenNote": "Windows SmartScreen: \"Ek bilgi\" → \"Yine de çalıştır\" seçeneğine tıklayın.",
-  "footerFree": "Ücretsiz ve reklamsız yazılım."
+  "footerFree": "Ücretsiz ve reklamsız yazılım.",
+  "androidSoon": "⏳ Android · Yakında",
+  "availWinLinuxMac": "Windows, Linux ve Mac için mevcut",
+  "availWinMac": "Windows ve Mac için mevcut"
 }

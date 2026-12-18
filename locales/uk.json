@@ -44,5 +44,8 @@
   "discoverApp": "Дізнатися більше →",
   "comingSoon": "⏳ Незабаром (ПК та Android)",
   "smartscreenNote": "Windows SmartScreen: натисніть \"Докладніше\" → \"Виконати в будь-якому разі\".",
-  "footerFree": "Безкоштовне програмне забезпечення без реклами."
+  "footerFree": "Безкоштовне програмне забезпечення без реклами.",
+  "androidSoon": "⏳ Android · Незабаром",
+  "availWinLinuxMac": "Доступно для Windows, Linux та Mac",
+  "availWinMac": "Доступно для Windows та Mac"
 }

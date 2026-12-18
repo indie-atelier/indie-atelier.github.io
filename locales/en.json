@@ -44,5 +44,8 @@
   "discoverApp": "Learn more →",
   "comingSoon": "⏳ Coming soon (PC & Android)",
   "smartscreenNote": "Windows SmartScreen: click \"More info\" → \"Run anyway\".",
-  "footerFree": "Free & ad-free software."
+  "footerFree": "Free & ad-free software.",
+  "androidSoon": "⏳ Android · Coming soon",
+  "availWinLinuxMac": "Available on Windows, Linux & Mac",
+  "availWinMac": "Available on Windows & Mac"
 }
