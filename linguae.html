@@ -177,14 +177,17 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
+    .os-note-line { font-size: 12.5px; color: var(--muted); margin: 8px 0 4px; }
+    .os-note-line strong, .os-note-more summary { color: var(--text); }
+    .os-note-more summary { font-size: 12px; color: var(--muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
     .step-note {
       background: var(--elevated);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 11px 14px;
+      padding: 10px 14px;
       font-size: 12.5px;
       color: var(--muted);
-      margin-top: 12px;
+      margin-top: 8px;
     }
     .step-note strong { color: var(--text); }
     .step-note code {
@@ -478,11 +481,7 @@
           <span id="btn-android-soon" class="btn-soon" data-i18n="btnAndroidSoon" style="display:none;">⏳ Android (Google Play closed testing) — Coming soon</span>
         </div>
         <p class="other-formats" id="otherFormats"></p>
-        <div class="step-note" data-i18n-html="stepNote">
-          <strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br />
-          <strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./linguae_0.1.0-1_amd64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.<br />
-          <strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>.
-        </div>
+        <div id="osNoteWrap" data-default-note="&lt;strong&gt;Windows:&lt;/strong&gt; If SmartScreen appears, click &lt;em&gt;More info&lt;/em&gt; → &lt;em&gt;Run anyway&lt;/em&gt;.&lt;br /&gt;&lt;strong&gt;Linux:&lt;/strong&gt; Install the &lt;code&gt;.deb&lt;/code&gt; with &lt;code&gt;sudo apt install ./linguae_0.1.0-1_amd64.deb&lt;/code&gt;, or extract the &lt;code&gt;.tar.gz&lt;/code&gt; archive and run the executable.&lt;br /&gt;&lt;strong&gt;macOS:&lt;/strong&gt; Open the &lt;code&gt;.dmg&lt;/code&gt;, drag to Applications, and double-click the app once (a security warning will appear — click &lt;em&gt;Done&lt;/em&gt;). Then open &lt;strong&gt;System Settings → Privacy &amp;amp; Security → Open Anyway&lt;/strong&gt;."></div>
       </div>
 
       <div class="screenshots-trio">
@@ -566,6 +565,7 @@
   </div>
 
   <script src="locales/linguae-i18n.js"></script>
+  <script src="assets/platform-downloads.js"></script>
   <script>
     const I18N = {
       en: {
@@ -867,6 +867,10 @@
     }
 
     function renderPlatformDownloads(dict) {
+      if (window.IAPlatformDownloads) {
+        IAPlatformDownloads.renderAppPage({ accentClass: "btn-download", secondaryClass: "secondary", allowAndroid: true, dict, code: _currentLang });
+        return;
+      }
       const btnWin = document.getElementById("btn-win");
       const btnDeb = document.getElementById("btn-linux-deb");
       const btnTar = document.getElementById("btn-linux-tar");
