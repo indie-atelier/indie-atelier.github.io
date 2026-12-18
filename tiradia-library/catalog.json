@@ -1,0 +1,2367 @@
+{
+  "schemaVersion": 1,
+  "source": "DraCor (CC0 1.0)",
+  "baseUrl": "https://indie-atelier.github.io/tiradia-library/",
+  "plays": [
+    {
+      "id": "fre_moliere-tartuffe",
+      "corpus": "fre",
+      "title": "Le Tartuffe",
+      "author": "Molière",
+      "year": 1664,
+      "languageTag": "fr-FR",
+      "actsCount": 5,
+      "scenesCount": 31,
+      "charactersCount": 11,
+      "teiPath": "plays/fre_moliere-tartuffe.xml",
+      "characters": [
+        {
+          "id": "madame-pernelle",
+          "name": "Madame Pernelle",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "elmire",
+          "name": "Elmire",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "dorine",
+          "name": "Dorine",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "damis",
+          "name": "Damis",
+          "sex": "MALE"
+        },
+        {
+          "id": "mariane",
+          "name": "Mariane",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "cleante",
+          "name": "Cléante",
+          "sex": "MALE"
+        },
+        {
+          "id": "orgon",
+          "name": "Orgon",
+          "sex": "MALE"
+        },
+        {
+          "id": "valere",
+          "name": "Valère",
+          "sex": "MALE"
+        },
+        {
+          "id": "tartuffe",
+          "name": "Tartuffe",
+          "sex": "MALE"
+        },
+        {
+          "id": "loyal",
+          "name": "Loyal",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "l-exempt",
+          "name": "L Exempt",
+          "sex": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "fre_moliere-avare",
+      "corpus": "fre",
+      "title": "L'Avare",
+      "author": "Molière",
+      "year": 1669,
+      "languageTag": "fr-FR",
+      "actsCount": 5,
+      "scenesCount": 32,
+      "charactersCount": 13,
+      "teiPath": "plays/fre_moliere-avare.xml",
+      "characters": [
+        {
+          "id": "valere",
+          "name": "Valère",
+          "sex": "MALE"
+        },
+        {
+          "id": "elise",
+          "name": "Elise",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "cleante",
+          "name": "Cléante",
+          "sex": "MALE"
+        },
+        {
+          "id": "harpagon",
+          "name": "Harpagon",
+          "sex": "MALE"
+        },
+        {
+          "id": "la-fleche",
+          "name": "La Flèche",
+          "sex": "MALE"
+        },
+        {
+          "id": "maitre-simon",
+          "name": "Maître Simon",
+          "sex": "MALE"
+        },
+        {
+          "id": "frosine",
+          "name": "Frosine",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "maitre-jacques",
+          "name": "Maître Jacques",
+          "sex": "MALE"
+        },
+        {
+          "id": "la-merluche",
+          "name": "La Merluche",
+          "sex": "MALE"
+        },
+        {
+          "id": "brindavoine",
+          "name": "Brindavoine",
+          "sex": "MALE"
+        },
+        {
+          "id": "mariane",
+          "name": "Mariane",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "commissaire",
+          "name": "Commissaire",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "anselme",
+          "name": "Anselme",
+          "sex": "MALE"
+        }
+      ]
+    },
+    {
+      "id": "fre_moliere-misanthrope",
+      "corpus": "fre",
+      "title": "Le Misanthrope",
+      "author": "Molière",
+      "year": 1666,
+      "languageTag": "fr-FR",
+      "actsCount": 5,
+      "scenesCount": 22,
+      "charactersCount": 11,
+      "teiPath": "plays/fre_moliere-misanthrope.xml",
+      "characters": [
+        {
+          "id": "philinte",
+          "name": "Philinte",
+          "sex": "MALE"
+        },
+        {
+          "id": "alceste",
+          "name": "Alceste",
+          "sex": "MALE"
+        },
+        {
+          "id": "oronte",
+          "name": "Oronte",
+          "sex": "MALE"
+        },
+        {
+          "id": "celimene",
+          "name": "Célimène",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "basque",
+          "name": "Basque",
+          "sex": "MALE"
+        },
+        {
+          "id": "eliante",
+          "name": "Eliante",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "clitandre",
+          "name": "Clitandre",
+          "sex": "MALE"
+        },
+        {
+          "id": "acaste",
+          "name": "Acaste",
+          "sex": "MALE"
+        },
+        {
+          "id": "garde",
+          "name": "Garde",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "arsinoe",
+          "name": "Arsinoé",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "dubois",
+          "name": "Du Bois",
+          "sex": "MALE"
+        }
+      ]
+    },
+    {
+      "id": "fre_moliere-fourberies-de-scapin",
+      "corpus": "fre",
+      "title": "Les Fourberies de Scapin",
+      "author": "Molière",
+      "year": 1671,
+      "languageTag": "fr-FR",
+      "actsCount": 3,
+      "scenesCount": 26,
+      "charactersCount": 10,
+      "teiPath": "plays/fre_moliere-fourberies-de-scapin.xml",
+      "characters": [
+        {
+          "id": "octave",
+          "name": "Octave",
+          "sex": "MALE"
+        },
+        {
+          "id": "silvestre",
+          "name": "Silvestre",
+          "sex": "MALE"
+        },
+        {
+          "id": "scapin",
+          "name": "Scapin",
+          "sex": "MALE"
+        },
+        {
+          "id": "hyacinthe",
+          "name": "Hyacinthe",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "argante",
+          "name": "Argante",
+          "sex": "MALE"
+        },
+        {
+          "id": "geronte",
+          "name": "Géronte",
+          "sex": "MALE"
+        },
+        {
+          "id": "leandre",
+          "name": "Léandre",
+          "sex": "MALE"
+        },
+        {
+          "id": "carle",
+          "name": "Carle",
+          "sex": "MALE"
+        },
+        {
+          "id": "zerbinette",
+          "name": "Zerbinette",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "nerine",
+          "name": "Nérine",
+          "sex": "FEMALE"
+        }
+      ]
+    },
+    {
+      "id": "fre_racine-phedre",
+      "corpus": "fre",
+      "title": "Phèdre",
+      "author": "Jean Racine",
+      "year": 1677,
+      "languageTag": "fr-FR",
+      "actsCount": 5,
+      "scenesCount": 30,
+      "charactersCount": 8,
+      "teiPath": "plays/fre_racine-phedre.xml",
+      "characters": [
+        {
+          "id": "hippolyte",
+          "name": "Hippolyte",
+          "sex": "MALE"
+        },
+        {
+          "id": "theramene",
+          "name": "Théramène",
+          "sex": "MALE"
+        },
+        {
+          "id": "oenone",
+          "name": "Oenone",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "phedre",
+          "name": "Phèdre",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "panope",
+          "name": "Panope",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "aricie",
+          "name": "Aricie",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "ismene",
+          "name": "Ismène",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "thesee",
+          "name": "Thésée",
+          "sex": "MALE"
+        }
+      ]
+    },
+    {
+      "id": "fre_corneillep-cid-37",
+      "corpus": "fre",
+      "title": "Le Cid",
+      "author": "Pierre Corneille",
+      "year": 1637,
+      "languageTag": "fr-FR",
+      "actsCount": 5,
+      "scenesCount": 32,
+      "charactersCount": 12,
+      "teiPath": "plays/fre_corneillep-cid-37.xml",
+      "characters": [
+        {
+          "id": "elvire",
+          "name": "Elvire",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "le-comte",
+          "name": "Don Gomes",
+          "sex": "MALE"
+        },
+        {
+          "id": "chimene",
+          "name": "Chimène",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "l-infante",
+          "name": "Dona Urraque",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "leonor",
+          "name": "Léonor",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "page",
+          "name": "Page",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "don-diegue",
+          "name": "Don Diègue",
+          "sex": "MALE"
+        },
+        {
+          "id": "don-rodrigue",
+          "name": "Don Rodrigue",
+          "sex": "MALE"
+        },
+        {
+          "id": "don-arias",
+          "name": "Don Arias",
+          "sex": "MALE"
+        },
+        {
+          "id": "don-fernand",
+          "name": "Don Fernand",
+          "sex": "MALE"
+        },
+        {
+          "id": "don-sanche",
+          "name": "Don Sanche",
+          "sex": "MALE"
+        },
+        {
+          "id": "don-alonse",
+          "name": "Don Alonse",
+          "sex": "MALE"
+        }
+      ]
+    },
+    {
+      "id": "fre_marivaux-jeu-de-l-amour-et-du-hasard",
+      "corpus": "fre",
+      "title": "Le Jeu de l'Amour et du Hasard",
+      "author": "Marivaux",
+      "year": 1730,
+      "languageTag": "fr-FR",
+      "actsCount": 3,
+      "scenesCount": 32,
+      "charactersCount": 7,
+      "teiPath": "plays/fre_marivaux-jeu-de-l-amour-et-du-hasard.xml",
+      "characters": [
+        {
+          "id": "silvia",
+          "name": "Silvia",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "lisette",
+          "name": "Lisette",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "monsieur-orgon",
+          "name": "Monsieur Orgon",
+          "sex": "MALE"
+        },
+        {
+          "id": "mario",
+          "name": "Mario",
+          "sex": "MALE"
+        },
+        {
+          "id": "un-valet",
+          "name": "Un Valet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "dorante",
+          "name": "Dorante",
+          "sex": "MALE"
+        },
+        {
+          "id": "arlequin",
+          "name": "Arlequin",
+          "sex": "MALE"
+        }
+      ]
+    },
+    {
+      "id": "fre_beaumarchais-barbier-de-seville",
+      "corpus": "fre",
+      "title": "Le Barbier de Séville",
+      "author": "Beaumarchais",
+      "year": 1775,
+      "languageTag": "fr-FR",
+      "actsCount": 4,
+      "scenesCount": 44,
+      "charactersCount": 10,
+      "teiPath": "plays/fre_beaumarchais-barbier-de-seville.xml",
+      "characters": [
+        {
+          "id": "le-comte",
+          "name": "Le Comte",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "figaro",
+          "name": "Figaro",
+          "sex": "MALE"
+        },
+        {
+          "id": "rosine",
+          "name": "Rosine",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "bartholo",
+          "name": "Bartholo",
+          "sex": "MALE"
+        },
+        {
+          "id": "l-eveille",
+          "name": "L'Eveillé",
+          "sex": "MALE"
+        },
+        {
+          "id": "la-jeunesse",
+          "name": "La Jeunesse",
+          "sex": "MALE"
+        },
+        {
+          "id": "bazile",
+          "name": "Bazile",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "tous",
+          "name": "Tous",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-notaire",
+          "name": "Le Notaire",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "l-alcade",
+          "name": "L Alcade",
+          "sex": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "fre_musset-badine",
+      "corpus": "fre",
+      "title": "On ne badine pas avec l'amour",
+      "author": "Alfred de Musset",
+      "year": 1834,
+      "languageTag": "fr-FR",
+      "actsCount": 3,
+      "scenesCount": 18,
+      "charactersCount": 9,
+      "teiPath": "plays/fre_musset-badine.xml",
+      "characters": [
+        {
+          "id": "le-choeur",
+          "name": "Le Choeur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "maitre-blazius",
+          "name": "Maître Blazius",
+          "sex": "MALE"
+        },
+        {
+          "id": "dame-pluche",
+          "name": "Dame Pluche",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "le-baron",
+          "name": "Le Baron",
+          "sex": "MALE"
+        },
+        {
+          "id": "maitre-bridaine",
+          "name": "Maître Bridaine",
+          "sex": "MALE"
+        },
+        {
+          "id": "perdican",
+          "name": "Perdican",
+          "sex": "MALE"
+        },
+        {
+          "id": "camille",
+          "name": "Camille",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "rosette",
+          "name": "Rosette",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "le-paysan",
+          "name": "Le Paysan",
+          "sex": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "fre_rostand-cyrano",
+      "corpus": "fre",
+      "title": "Cyrano de Bergerac",
+      "author": "Edmond Rostand",
+      "year": 1897,
+      "languageTag": "fr-FR",
+      "actsCount": 5,
+      "scenesCount": 46,
+      "charactersCount": 127,
+      "teiPath": "plays/fre_rostand-cyrano.xml",
+      "characters": [
+        {
+          "id": "le-portier",
+          "name": "Le Portier",
+          "sex": "MALE"
+        },
+        {
+          "id": "le-cavalier",
+          "name": "Le Cavalier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "deuxieme-cavalier",
+          "name": "Deuxieme Cavalier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "premier-cavalier",
+          "name": "Premier Cavalier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-laquais",
+          "name": "Un Laquais",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "premier-laquais",
+          "name": "Premier Laquais",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-garde",
+          "name": "Un Garde",
+          "sex": "MALE"
+        },
+        {
+          "id": "un-bretteur",
+          "name": "Un Bretteur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-joueur",
+          "name": "Un Joueur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-garde",
+          "name": "Le Garde",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "la-bouquetiere",
+          "name": "La Bouquetière",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "un-homme",
+          "name": "Un Homme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-bourgeois",
+          "name": "Un Bourgeois",
+          "sex": "MALE"
+        },
+        {
+          "id": "le-bourgeois",
+          "name": "Le Bourgeois",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-jeune-homme",
+          "name": "Le Jeune Homme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "des-pages",
+          "name": "Des Pages",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-page",
+          "name": "Un Page",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-tire-laine",
+          "name": "Le Tire Laine",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-spectateur",
+          "name": "Un Spectateur",
+          "sex": "MALE"
+        },
+        {
+          "id": "la-distributrice",
+          "name": "La Distributrice",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "une-voix",
+          "name": "Une Voix",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-marquis",
+          "name": "Un Marquis",
+          "sex": "MALE"
+        },
+        {
+          "id": "cuigy",
+          "name": "Cuigy",
+          "sex": "MALE"
+        },
+        {
+          "id": "le-marquis",
+          "name": "Le Marquis",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "la-salle",
+          "name": "La Salle",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "brissaille",
+          "name": "Brissaille",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "lignere",
+          "name": "Lignere",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "premier-marquis",
+          "name": "Premier Marquis",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "christian",
+          "name": "Christian",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-violons",
+          "name": "Les Violons",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "deuxieme-marquis",
+          "name": "Deuxième Marquis",
+          "sex": "MALE"
+        },
+        {
+          "id": "ligniere",
+          "name": "Lignière",
+          "sex": "MALE"
+        },
+        {
+          "id": "le-chef-des-violons",
+          "name": "Le Chef des Violons",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-public",
+          "name": "Le Public",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "ragueneau",
+          "name": "Ragueneau",
+          "sex": "MALE"
+        },
+        {
+          "id": "le-bret",
+          "name": "Le Bret",
+          "sex": "MALE"
+        },
+        {
+          "id": "de-guiche",
+          "name": "De Guiche",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-spectateur",
+          "name": "Le Spectateur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "des-voix",
+          "name": "Des Voix",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-parterre",
+          "name": "Le Parterre",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "montfleury",
+          "name": "Montfleury",
+          "sex": "MALE"
+        },
+        {
+          "id": "la-voix",
+          "name": "La Voix",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "tous",
+          "name": "Tous",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "cyrano",
+          "name": "Cyrano",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-marquis",
+          "name": "Les Marquis",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "la-foule",
+          "name": "La Foule",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "une-dame",
+          "name": "Une Dame",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-seigneur",
+          "name": "Un Seigneur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-loges",
+          "name": "Les Loges",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "bellerose",
+          "name": "Bellerose",
+          "sex": "MALE"
+        },
+        {
+          "id": "jodelet",
+          "name": "Jodelet",
+          "sex": "MALE"
+        },
+        {
+          "id": "les-uns",
+          "name": "Les Uns",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-autres",
+          "name": "Les Autres",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-jeune-homme",
+          "name": "Un Jeune Homme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-vieux-bourgeois",
+          "name": "Le Vieux Bourgeois",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-precieuses",
+          "name": "Les Precieuses",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-facheux",
+          "name": "Le Facheux",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-vicomte-de-valvert",
+          "name": "Le Vicomte de Valvert",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-vicomte",
+          "name": "Le Vicomte",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-chevau-leger",
+          "name": "Un Chevau Leger",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "une-femme",
+          "name": "Une Femme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "voix-de-femme",
+          "name": "Voix de Femme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-mousquetaire",
+          "name": "Un Mousquetaire",
+          "sex": "MALE"
+        },
+        {
+          "id": "la-duegne",
+          "name": "La Duègne",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "une-comedienne",
+          "name": "Une Comédienne",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "la-comedienne",
+          "name": "La Comedienne",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-femmes",
+          "name": "Les Femmes",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "premier-patissier",
+          "name": "Premier Patissier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "deuxieme-patissier",
+          "name": "Deuxieme Patissier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "troisieme-patissier",
+          "name": "Troisieme Patissier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "quatrieme-patissier",
+          "name": "Quatrieme Patissier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "cinquieme-patissier",
+          "name": "Cinquieme Patissier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-cuisinier",
+          "name": "Le Cuisinier",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "l-apprenti",
+          "name": "L Apprenti",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "lise",
+          "name": "Lise",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "premier-enfant",
+          "name": "Premier Enfant",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "deuxieme-enfant",
+          "name": "Deuxieme Enfant",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "premier-poete",
+          "name": "Premier Poete",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "deuxieme-poete",
+          "name": "Deuxieme Poete",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "troisieme-poete",
+          "name": "Troisieme Poete",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "quatrieme-poete",
+          "name": "Quatrieme Poete",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "cinquieme-poete",
+          "name": "Cinquieme Poete",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-mousquetaire",
+          "name": "Le Mousquetaire",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-poetes",
+          "name": "Les Poètes",
+          "sex": "MALE"
+        },
+        {
+          "id": "un-poete",
+          "name": "Un Poete",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "roxane",
+          "name": "Roxane",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "carbon",
+          "name": "Carbon",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-cadets",
+          "name": "Les Cadets",
+          "sex": "MALE"
+        },
+        {
+          "id": "un-cadet",
+          "name": "Un Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "deuxieme-cadet",
+          "name": "Deuxieme Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "troisieme-cadet",
+          "name": "Troisieme Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "plusieurs-gascons",
+          "name": "Plusieurs Gascons",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "premier-cadet",
+          "name": "Premier Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "des-gens",
+          "name": "Des Gens",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-petit-marquis",
+          "name": "Un Petit Marquis",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "second-marquis",
+          "name": "Second Marquis",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "renaudot",
+          "name": "Renaudot",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-poete",
+          "name": "Le Poete",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "quelqu-un",
+          "name": "Quelqu un",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-cadet",
+          "name": "Le Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-porteur",
+          "name": "Un Porteur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-autre-cadet",
+          "name": "Un Autre Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-page",
+          "name": "Le Page",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "tous-les-deux",
+          "name": "Tous les Deux",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-pages",
+          "name": "Les Pages",
+          "sex": "MALE"
+        },
+        {
+          "id": "premier-page",
+          "name": "Premier Page",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "deuxieme-page",
+          "name": "Deuxieme Page",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-capucin",
+          "name": "Le Capucin",
+          "sex": "MALE"
+        },
+        {
+          "id": "la-sentinelle",
+          "name": "La Sentinelle",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "quatrieme-cadet",
+          "name": "Quatrieme Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-premier-cadet",
+          "name": "Le Premier Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-pecheur",
+          "name": "Le Pecheur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-chasseur",
+          "name": "Le Chasseur",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "la-voix-d-une-sentinelle",
+          "name": "La Voix D une Sentinelle",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-baron-hillot",
+          "name": "Le Baron Hillot",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-autre",
+          "name": "Un Autre",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-troisieme-cadet",
+          "name": "Un Troisieme Cadet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "les-piquiers",
+          "name": "Les Piquiers",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "cadets",
+          "name": "Cadets",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "soldats-espagnols",
+          "name": "Soldats Espagnols",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "un-officier-espagnol",
+          "name": "Un Officier Espagnol",
+          "sex": "MALE"
+        },
+        {
+          "id": "soeur-marthe",
+          "name": "Soeur Marthe",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "mere-marguerite",
+          "name": "Mere Marguerite",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "soeur-claire",
+          "name": "Soeur Claire",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "les-soeurs",
+          "name": "Les Soeurs",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "le-duc",
+          "name": "Le Duc",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "une-soeur",
+          "name": "Une Soeur",
+          "sex": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "shake_hamlet",
+      "corpus": "shake",
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "year": 1603,
+      "languageTag": "en-GB",
+      "actsCount": 5,
+      "scenesCount": 20,
+      "charactersCount": 38,
+      "teiPath": "plays/shake_hamlet.xml",
+      "characters": [
+        {
+          "id": "Barnardo_Ham",
+          "name": "Barnardo",
+          "sex": "MALE"
+        },
+        {
+          "id": "Francisco_Ham",
+          "name": "Francisco",
+          "sex": "MALE"
+        },
+        {
+          "id": "Horatio_Ham",
+          "name": "Horatio",
+          "sex": "MALE"
+        },
+        {
+          "id": "Marcellus_Ham",
+          "name": "Marcellus",
+          "sex": "MALE"
+        },
+        {
+          "id": "Claudius_Ham",
+          "name": "King Claudius",
+          "sex": "MALE"
+        },
+        {
+          "id": "Cornelius_Ham",
+          "name": "Cornelius",
+          "sex": "MALE"
+        },
+        {
+          "id": "Voltemand_Ham",
+          "name": "Voltemand",
+          "sex": "MALE"
+        },
+        {
+          "id": "Laertes_Ham",
+          "name": "Laertes",
+          "sex": "MALE"
+        },
+        {
+          "id": "Polonius_Ham",
+          "name": "Polonius",
+          "sex": "MALE"
+        },
+        {
+          "id": "Hamlet_Ham",
+          "name": "Hamlet",
+          "sex": null
+        },
+        {
+          "id": "Gertrude_Ham",
+          "name": "Queen Gertrude",
+          "sex": null
+        },
+        {
+          "id": "Ophelia_Ham",
+          "name": "Ophelia",
+          "sex": null
+        },
+        {
+          "id": "Ghost_Ham",
+          "name": "The Ghost",
+          "sex": null
+        },
+        {
+          "id": "Reynaldo_Ham",
+          "name": "Reynaldo",
+          "sex": "MALE"
+        },
+        {
+          "id": "Rosencrantz_Ham",
+          "name": "Rosencrantz",
+          "sex": null
+        },
+        {
+          "id": "Guildenstern_Ham",
+          "name": "Guildenstern",
+          "sex": null
+        },
+        {
+          "id": "PLAYERS.1_Ham",
+          "name": "PLAYERS.1_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "PLAYERS.0.1_Ham",
+          "name": "PLAYERS.0.1_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "PLAYERS.Prologue_Ham",
+          "name": "PLAYERS.Prologue_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "PLAYERS.King_Ham",
+          "name": "PLAYERS.King_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "PLAYERS.Queen_Ham",
+          "name": "PLAYERS.Queen_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "PLAYERS.Lucianus_Ham",
+          "name": "PLAYERS.Lucianus_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "ATTENDANTS.GUARDS_Ham",
+          "name": "Attendants, Lords, Guards, Musicians, Laertes’s Followers, Soldiers, Officers",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "Fortinbras_Ham",
+          "name": "Fortinbras",
+          "sex": "MALE"
+        },
+        {
+          "id": "SOLDIERS.FORTINBRAS.Captain_Ham",
+          "name": "SOLDIERS.FORTINBRAS.Captain_Ham",
+          "sex": "MALE"
+        },
+        {
+          "id": "ATTENDANTS.1_Ham",
+          "name": "courtiers at the Danish court",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "MESSENGERS.1_Ham",
+          "name": "MESSENGERS.1_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "FOLLOWERS.LAERTES_Ham",
+          "name": "Attendants, Lords, Guards, Musicians, Laertes’s Followers, Soldiers, Officers",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "ATTENDANTS.0.1_Ham",
+          "name": "Attendants, Lords, Guards, Musicians, Laertes’s Followers, Soldiers, Officers",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "SAILORS.0.1_Ham",
+          "name": "SAILORS.0.1_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "MESSENGERS.2_Ham",
+          "name": "MESSENGERS.2_Ham",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "Gravedigger_Ham",
+          "name": "Gravedigger_Ham",
+          "sex": "MALE"
+        },
+        {
+          "id": "GravediggersCompanion_Ham",
+          "name": "GravediggersCompanion_Ham",
+          "sex": "MALE"
+        },
+        {
+          "id": "Doctor_Ham",
+          "name": "Doctor_Ham",
+          "sex": "MALE"
+        },
+        {
+          "id": "ATTENDANTS_Ham",
+          "name": "Attendants, Lords, Guards, Musicians, Laertes’s Followers, Soldiers, Officers",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "Osric_Ham",
+          "name": "Osric",
+          "sex": "MALE"
+        },
+        {
+          "id": "ATTENDANTS.2_Ham",
+          "name": "courtiers at the Danish court",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "AMBASSADORS_Ham",
+          "name": "Ambassadors to Denmark from England",
+          "sex": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "shake_romeo-and-juliet",
+      "corpus": "shake",
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "year": 1597,
+      "languageTag": "en-GB",
+      "actsCount": 5,
+      "scenesCount": 24,
+      "charactersCount": 38,
+      "teiPath": "plays/shake_romeo-and-juliet.xml",
+      "characters": [
+        {
+          "id": "Chorus_Rom",
+          "name": "Chorus",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "SERVANTS.CAPULET.Sampson_Rom",
+          "name": "Sampson",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.Gregory_Rom",
+          "name": "Gregory",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.MONTAGUE.Abram_Rom",
+          "name": "Abram",
+          "sex": "MALE"
+        },
+        {
+          "id": "Benvolio_Rom",
+          "name": "Benvolio",
+          "sex": "MALE"
+        },
+        {
+          "id": "Tybalt_Rom",
+          "name": "Tybalt",
+          "sex": "MALE"
+        },
+        {
+          "id": "CITIZENS_Rom",
+          "name": "Three or four Citizens",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "Capulet_Rom",
+          "name": "Capulet",
+          "sex": "MALE"
+        },
+        {
+          "id": "LadyCapulet_Rom",
+          "name": "Lady Capulet",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "Montague_Rom",
+          "name": "Montague",
+          "sex": "MALE"
+        },
+        {
+          "id": "LadyMontague_Rom",
+          "name": "Lady Montague",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "PrinceEscalus_Rom",
+          "name": "Escalus",
+          "sex": "MALE"
+        },
+        {
+          "id": "Romeo_Rom",
+          "name": "Romeo",
+          "sex": "MALE"
+        },
+        {
+          "id": "Paris_Rom",
+          "name": "Paris",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.X.1_Rom",
+          "name": "SERVANTS.CAPULET.X.1_Rom",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "Nurse_Rom",
+          "name": "Nurse",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "Juliet_Rom",
+          "name": "Juliet",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.X.2_Rom",
+          "name": "SERVANTS.CAPULET.X.2_Rom",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "Mercutio_Rom",
+          "name": "Mercutio",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.0.1_Rom",
+          "name": "SERVANTS.CAPULET.0.1_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.0.2_Rom",
+          "name": "SERVANTS.CAPULET.0.2_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.0.3_Rom",
+          "name": "SERVANTS.CAPULET.0.3_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "Cousin_Rom",
+          "name": "Cousin_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.0_Rom",
+          "name": "SERVANTS.CAPULET.0_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "FriarLawrence_Rom",
+          "name": "Friar Lawrence",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.CAPULET.Peter_Rom",
+          "name": "Peter",
+          "sex": "MALE"
+        },
+        {
+          "id": "Petruchio_Rom",
+          "name": "Petruchio",
+          "sex": "MALE"
+        },
+        {
+          "id": "CITIZENS.0.1_Rom",
+          "name": "CITIZENS.0.1_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "MUSICIANS.0.1_Rom",
+          "name": "MUSICIANS.0.1_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "MUSICIANS.0.2_Rom",
+          "name": "MUSICIANS.0.2_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "MUSICIANS.0.3_Rom",
+          "name": "MUSICIANS.0.3_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.MONTAGUE.Balthasar_Rom",
+          "name": "Balthasar",
+          "sex": "MALE"
+        },
+        {
+          "id": "Apothecary_Rom",
+          "name": "Apothecary",
+          "sex": "MALE"
+        },
+        {
+          "id": "FriarJohn_Rom",
+          "name": "Friar John",
+          "sex": "MALE"
+        },
+        {
+          "id": "SERVANTS.PARIS.1_Rom",
+          "name": "SERVANTS.PARIS.1_Rom",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "WATCHMEN.0.1_Rom",
+          "name": "WATCHMEN.0.1_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "WATCHMEN.0.2_Rom",
+          "name": "WATCHMEN.0.2_Rom",
+          "sex": "MALE"
+        },
+        {
+          "id": "WATCHMEN.0.3_Rom",
+          "name": "WATCHMEN.0.3_Rom",
+          "sex": "MALE"
+        }
+      ]
+    },
+    {
+      "id": "ger_goethe-faust-eine-tragoedie",
+      "corpus": "ger",
+      "title": "Faust I",
+      "author": "Johann Wolfgang von Goethe",
+      "year": 1808,
+      "languageTag": "de-DE",
+      "actsCount": 0,
+      "scenesCount": 28,
+      "charactersCount": 115,
+      "teiPath": "plays/ger_goethe-faust-eine-tragoedie.xml",
+      "characters": [
+        {
+          "id": "direktor",
+          "name": "Direktor",
+          "sex": "MALE"
+        },
+        {
+          "id": "dichter",
+          "name": "Dichter",
+          "sex": "MALE"
+        },
+        {
+          "id": "lustige_person",
+          "name": "Lustige Person",
+          "sex": "MALE"
+        },
+        {
+          "id": "raphael",
+          "name": "Raphael",
+          "sex": "MALE"
+        },
+        {
+          "id": "gabriel",
+          "name": "Gabriel",
+          "sex": "MALE"
+        },
+        {
+          "id": "michael",
+          "name": "Michael",
+          "sex": "MALE"
+        },
+        {
+          "id": "mephistopheles",
+          "name": "Mephistopheles",
+          "sex": "MALE"
+        },
+        {
+          "id": "der_herr",
+          "name": "Der Herr",
+          "sex": "MALE"
+        },
+        {
+          "id": "faust",
+          "name": "Faust",
+          "sex": "MALE"
+        },
+        {
+          "id": "geist",
+          "name": "Geist",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "wagner",
+          "name": "Wagner",
+          "sex": "MALE"
+        },
+        {
+          "id": "chor_der_engel",
+          "name": "Chor der Engel",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "chor_der_weiber",
+          "name": "Chor der Weiber",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "chor_der_juenger",
+          "name": "Chor der Jünger",
+          "sex": "MALE"
+        },
+        {
+          "id": "einige_handwerksburschen",
+          "name": "Einige Handwerksburschen",
+          "sex": "MALE"
+        },
+        {
+          "id": "andre_handwerksburschen",
+          "name": "Andre Handwerksburschen",
+          "sex": "MALE"
+        },
+        {
+          "id": "ein_handwerksbursch",
+          "name": "Ein Handwerksbursch",
+          "sex": "MALE"
+        },
+        {
+          "id": "zweiter_handwerksbursch",
+          "name": "Zweiter Handwerksbursch",
+          "sex": "MALE"
+        },
+        {
+          "id": "ein_dritter_handwerksbursch",
+          "name": "Ein dritter Handwerksbursch",
+          "sex": "MALE"
+        },
+        {
+          "id": "vierter_handwerksbursch",
+          "name": "Vierter Handwerksbursch",
+          "sex": "MALE"
+        },
+        {
+          "id": "fuenfter_handwerksbursch",
+          "name": "Fünfter Handwerksbursch",
+          "sex": "MALE"
+        },
+        {
+          "id": "erstes_dienstmaedchen",
+          "name": "Erstes Dienstmädchen",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "andres_dienstmaedchen",
+          "name": "Andres Dienstmädchen",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "erster_schueler",
+          "name": "Erster Schüler",
+          "sex": "MALE"
+        },
+        {
+          "id": "buergermaedchen",
+          "name": "Bürgermädchen",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "zweiter_schueler",
+          "name": "Zweiter Schüler",
+          "sex": "MALE"
+        },
+        {
+          "id": "buerger",
+          "name": "Bürger",
+          "sex": "MALE"
+        },
+        {
+          "id": "bettler",
+          "name": "Bettler",
+          "sex": "MALE"
+        },
+        {
+          "id": "andrer_buerger",
+          "name": "Andrer Bürger",
+          "sex": "MALE"
+        },
+        {
+          "id": "dritter_buerger",
+          "name": "Dritter Bürger",
+          "sex": "MALE"
+        },
+        {
+          "id": "alte",
+          "name": "Alte",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "die_andre",
+          "name": "Die Andre",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "soldaten",
+          "name": "Soldaten",
+          "sex": "MALE"
+        },
+        {
+          "id": "bauern_unter_der_linde",
+          "name": "Bauern unter der Linde",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "alter_bauer",
+          "name": "Alter Bauer",
+          "sex": "MALE"
+        },
+        {
+          "id": "alle_vor_dem_tor",
+          "name": "Alle (Vor dem Tor)",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "geister",
+          "name": "Geister",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "geisterchor",
+          "name": "Geisterchor",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "schueler",
+          "name": "Schüler",
+          "sex": "MALE"
+        },
+        {
+          "id": "frosch",
+          "name": "Frosch",
+          "sex": "MALE"
+        },
+        {
+          "id": "brander",
+          "name": "Brander",
+          "sex": "MALE"
+        },
+        {
+          "id": "siebel",
+          "name": "Siebel",
+          "sex": "MALE"
+        },
+        {
+          "id": "altmayer",
+          "name": "Altmayer",
+          "sex": "MALE"
+        },
+        {
+          "id": "die_tiere",
+          "name": "Die Tiere",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "der_kater",
+          "name": "Der Kater",
+          "sex": "MALE"
+        },
+        {
+          "id": "kaetzin",
+          "name": "Die Kätzin",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "die_hexe",
+          "name": "Die Hexe",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "gretchen",
+          "name": "Margarete (Gretchen)",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "marthe",
+          "name": "Marthe",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "lieschen",
+          "name": "Lieschen",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "valentin",
+          "name": "Valentin",
+          "sex": "MALE"
+        },
+        {
+          "id": "volk",
+          "name": "Volk",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "boeser_geist",
+          "name": "Böser Geist",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "chor_im_dom",
+          "name": "Chor im Dom",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "irrlicht",
+          "name": "Irrlicht",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "hexen",
+          "name": "Hexen",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_1",
+          "name": "Stimme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_2",
+          "name": "Stimme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_3",
+          "name": "Stimme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_4",
+          "name": "Stimme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_5",
+          "name": "Stimme",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "hexenmeister",
+          "name": "Hexenmeister",
+          "sex": "MALE"
+        },
+        {
+          "id": "stimme_6",
+          "name": "Stimme (oben)",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimmen",
+          "name": "Stimmen (von unten)",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_7",
+          "name": "Stimme (von unten)",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_8",
+          "name": "Stimme (von oben)",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_9",
+          "name": "Stimme (unten)",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "halbhexe",
+          "name": "Halbhexe",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "general",
+          "name": "General",
+          "sex": "MALE"
+        },
+        {
+          "id": "minister",
+          "name": "Minister",
+          "sex": "MALE"
+        },
+        {
+          "id": "parvenu",
+          "name": "Parvenu",
+          "sex": "MALE"
+        },
+        {
+          "id": "autor",
+          "name": "Autor",
+          "sex": "MALE"
+        },
+        {
+          "id": "troedelhexe",
+          "name": "Trödelhexe",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "die_schoene",
+          "name": "Die Schöne",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "die_alte",
+          "name": "Die Alte",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "proktophantasmist",
+          "name": "Proktophantasmist",
+          "sex": "MALE"
+        },
+        {
+          "id": "servibilis",
+          "name": "Servibilis",
+          "sex": "MALE"
+        },
+        {
+          "id": "theatermeister",
+          "name": "Theatermeister",
+          "sex": "MALE"
+        },
+        {
+          "id": "herold",
+          "name": "Herold",
+          "sex": "MALE"
+        },
+        {
+          "id": "oberon",
+          "name": "Oberon",
+          "sex": "MALE"
+        },
+        {
+          "id": "puck",
+          "name": "Puck",
+          "sex": "MALE"
+        },
+        {
+          "id": "ariel",
+          "name": "Ariel",
+          "sex": "MALE"
+        },
+        {
+          "id": "titania",
+          "name": "Titania",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "orchester",
+          "name": "Orchester",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "solo",
+          "name": "Solo",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "geist_der_sich_erst_bildet",
+          "name": "Geist, der sich erst bildet",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "ein_paerchen",
+          "name": "Ein Pärchen",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "neugieriger_reisender",
+          "name": "Neugieriger Reisender",
+          "sex": "MALE"
+        },
+        {
+          "id": "orthodox",
+          "name": "Orthodox",
+          "sex": "MALE"
+        },
+        {
+          "id": "nordischer_kuenstler",
+          "name": "Nordischer Künstler",
+          "sex": "MALE"
+        },
+        {
+          "id": "purist",
+          "name": "Purist",
+          "sex": "MALE"
+        },
+        {
+          "id": "junge_hexe",
+          "name": "Junge Hexe",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "matrone",
+          "name": "Matrone",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "kapellmeister",
+          "name": "Kapellmeister",
+          "sex": "MALE"
+        },
+        {
+          "id": "windfahne",
+          "name": "Windfahne",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "xenien",
+          "name": "Xenien",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "hennings",
+          "name": "Hennings",
+          "sex": "MALE"
+        },
+        {
+          "id": "musaget",
+          "name": "Musaget",
+          "sex": "MALE"
+        },
+        {
+          "id": "ci-devant_genius_der_zeit",
+          "name": "Ci-devant Genius der Zeit",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "kranich",
+          "name": "Kranich",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "weltkind",
+          "name": "Weltkind",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "taenzer",
+          "name": "Tänzer",
+          "sex": "MALE"
+        },
+        {
+          "id": "tanzmeister",
+          "name": "Tanzmeister",
+          "sex": "MALE"
+        },
+        {
+          "id": "fideler",
+          "name": "Fideler",
+          "sex": "MALE"
+        },
+        {
+          "id": "dogmatiker",
+          "name": "Dogmatiker",
+          "sex": "MALE"
+        },
+        {
+          "id": "idealist",
+          "name": "Idealist",
+          "sex": "MALE"
+        },
+        {
+          "id": "realist",
+          "name": "Realist",
+          "sex": "MALE"
+        },
+        {
+          "id": "supernaturalist",
+          "name": "Supernaturalist",
+          "sex": "MALE"
+        },
+        {
+          "id": "skeptiker",
+          "name": "Skeptiker",
+          "sex": "MALE"
+        },
+        {
+          "id": "die_gewandten",
+          "name": "Die Gewandten",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "die_unbehuelflichen",
+          "name": "Die Unbehülflichen",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "irrlichter",
+          "name": "Irrlichter",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "sternschnuppe",
+          "name": "Sternschnuppe",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "die_massiven",
+          "name": "Die Massiven",
+          "sex": "UNKNOWN"
+        },
+        {
+          "id": "stimme_von_oben",
+          "name": "Stimme (von oben)",
+          "sex": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "cal_la-vida-es-sueno",
+      "corpus": "cal",
+      "title": "La vida es sueño",
+      "author": "Pedro Calderón de la Barca",
+      "year": 1636,
+      "languageTag": "es-ES",
+      "actsCount": 3,
+      "scenesCount": 59,
+      "charactersCount": 13,
+      "teiPath": "plays/cal_la-vida-es-sueno.xml",
+      "characters": [
+        {
+          "id": "rosaura",
+          "name": "Rosaura",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "clarín",
+          "name": "Clarín",
+          "sex": "MALE"
+        },
+        {
+          "id": "segismundo",
+          "name": "Segismundo",
+          "sex": "MALE"
+        },
+        {
+          "id": "clotaldo",
+          "name": "Clotaldo",
+          "sex": "MALE"
+        },
+        {
+          "id": "soldados",
+          "name": "Soldados",
+          "sex": "MALE"
+        },
+        {
+          "id": "astolfo",
+          "name": "Astolfo",
+          "sex": "MALE"
+        },
+        {
+          "id": "estrella",
+          "name": "Estrella",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "basilio",
+          "name": "Basilio",
+          "sex": "MALE"
+        },
+        {
+          "id": "criado-2",
+          "name": "Criado 2",
+          "sex": "MALE"
+        },
+        {
+          "id": "criado-1",
+          "name": "Criado 1",
+          "sex": "MALE"
+        },
+        {
+          "id": "soldado-1",
+          "name": "Soldado 1",
+          "sex": "MALE"
+        },
+        {
+          "id": "soldado-2",
+          "name": "Soldado 2",
+          "sex": "MALE"
+        },
+        {
+          "id": "guardas",
+          "name": "Guardas",
+          "sex": "MALE"
+        }
+      ]
+    },
+    {
+      "id": "ita_goldoni-la-locandiera",
+      "corpus": "ita",
+      "title": "La locandiera",
+      "author": "Carlo Goldoni",
+      "year": 1753,
+      "languageTag": "it-IT",
+      "actsCount": 3,
+      "scenesCount": 62,
+      "charactersCount": 8,
+      "teiPath": "plays/ita_goldoni-la-locandiera.xml",
+      "characters": [
+        {
+          "id": "marchese",
+          "name": "Marchese di Forlipopoli",
+          "sex": "MALE"
+        },
+        {
+          "id": "conte",
+          "name": "Conte d'Albafiorita",
+          "sex": "MALE"
+        },
+        {
+          "id": "fabrizio",
+          "name": "Fabrizio",
+          "sex": "MALE"
+        },
+        {
+          "id": "cavaliere",
+          "name": "Cavaliere di Ripafratta",
+          "sex": "MALE"
+        },
+        {
+          "id": "mirandolina",
+          "name": "Mirandolina",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "servitore",
+          "name": "Servitore",
+          "sex": "MALE"
+        },
+        {
+          "id": "ortensia",
+          "name": "Ortensia",
+          "sex": "FEMALE"
+        },
+        {
+          "id": "dejanira",
+          "name": "Dejanira",
+          "sex": "FEMALE"
+        }
+      ]
+    }
+  ]
+}
