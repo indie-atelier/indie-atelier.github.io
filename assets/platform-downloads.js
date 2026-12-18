@@ -15,25 +15,25 @@
   } catch {}
 
   const OTHER_SUMMARY = {
-    en: "Other platforms install notes",
-    fr: "Instructions d'installation (autres plateformes)",
-    de: "Installationshinweise (andere Plattformen)",
-    es: "Instrucciones de instalación (otras plataformas)",
-    it: "Istruzioni di installazione (altre piattaforme)",
-    pt: "Instruções de instalação (outras plataformas)",
-    nl: "Installatie-instructies (andere platforms)",
-    pl: "Instrukcja instalacji (inne platformy)",
-    ru: "Инструкция по установке (другие ОС)",
-    uk: "Інструкція зі встановлення (інші ОС)",
-    tr: "Kurulum talimatları (diğer platformlar)",
-    ja: "他プラットフォームのインストール手順",
-    ko: "다른 플랫폼 설치 안내",
-    "zh-Hans": "其他平台安装说明",
-    "zh-Hant": "其他平台安裝說明",
-    hi: "अन्य प्लेटफ़ॉर्म इंस्टॉल निर्देश",
-    id: "Petunjuk instalasi (platform lain)",
-    th: "คำแนะนำการติดตั้ง (แพลตฟอร์มอื่น)",
-    vi: "Hướng dẫn cài đặt (nền tảng khác)"
+    en: "Other platforms & install notes",
+    fr: "Autres plateformes & instructions",
+    de: "Andere Plattformen & Hinweise",
+    es: "Otras plataformas e instrucciones",
+    it: "Altre piattaforme e istruzioni",
+    pt: "Outras plataformas e instruções",
+    nl: "Andere platforms & instructies",
+    pl: "Inne platformy i instrukcje",
+    ru: "Другие платформы и инструкции",
+    uk: "Інші платформи та інструкції",
+    tr: "Diğer platformlar ve kurulum notları",
+    ja: "他のプラットフォームとインストール手順",
+    ko: "다른 플랫폼 및 설치 안내",
+    "zh-Hans": "其他平台与安装说明",
+    "zh-Hant": "其他平台與安裝說明",
+    hi: "अन्य प्लेटफ़ॉर्म और इंस्टॉल निर्देश",
+    id: "Platform lain & petunjuk instalasi",
+    th: "แพลตฟอร์มอื่นและคำแนะนำการติดตั้ง",
+    vi: "Nền tảng khác & hướng dẫn cài đặt"
   };
 
   function getPlatform(allowAndroid) {
@@ -69,7 +69,7 @@
       plat === "mac" ? (macArch === "x64" ? ["btn-mac-x64", "btn-mac-arm64"] : ["btn-mac-arm64", "btn-mac-x64"]) :
       ["btn-win"];
 
-    allIds.forEach((id, idx) => {
+    allIds.forEach(id => {
       const el = document.getElementById(id);
       if (!el) return;
       const show = visibleIds.includes(id);
@@ -81,7 +81,6 @@
       }
     });
 
-    // Reorder Mac buttons if x64 detected
     if (plat === "mac" && macArch === "x64") {
       const arm = document.getElementById("btn-mac-arm64");
       const x64 = document.getElementById("btn-mac-x64");
@@ -90,27 +89,26 @@
       }
     }
 
-    // Build compact #otherFormats line
-    const otherEl = document.getElementById("otherFormats");
-    if (otherEl) {
-      const links = [];
-      allIds.forEach(id => {
-        if (visibleIds.includes(id)) return;
-        const el = document.getElementById(id);
-        if (!el) return;
-        const label = (el.textContent || "").replace(/^[⬇⏳]\s*/, "").trim();
-        if (!label) return;
-        if (el.tagName === "A" && el.getAttribute("href")) {
-          links.push(`<a href="${el.getAttribute("href")}">${label}</a>`);
-        } else {
-          links.push(`<span>${label}</span>`);
-        }
-      });
-      const prefix = dict.otherPrefix || (code === "fr" ? "Autres formats :" : "Other formats:");
-      otherEl.innerHTML = links.length ? `${prefix} ${links.join(" · ")}` : "";
-    }
+    const links = [];
+    allIds.forEach(id => {
+      if (visibleIds.includes(id)) return;
+      const el = document.getElementById(id);
+      if (!el) return;
+      const label = (el.textContent || "").replace(/^[⬇⏳]\s*/, "").trim();
+      if (!label) return;
+      if (el.tagName === "A" && el.getAttribute("href")) {
+        links.push(`<a href="${el.getAttribute("href")}">${label}</a>`);
+      } else {
+        links.push(`<span>${label}</span>`);
+      }
+    });
 
-    // Option A: 1-line OS note + collapsed <details> for other platforms
+    const otherEl = document.getElementById("otherFormats");
+    if (otherEl) otherEl.style.display = "none";
+
+    const prefix = dict.otherPrefix || (code === "fr" ? "Autres formats :" : "Other formats:");
+    const linksLine = links.length ? `<div class="other-formats" style="margin:0 0 8px;display:block;line-height:1.6">${prefix} ${links.join(" · ")}</div>` : "";
+
     const noteWrap = document.getElementById("osNoteWrap");
     if (noteWrap) {
       const rawHtml = dict.stepNote || noteWrap.getAttribute("data-default-note") || "";
@@ -123,10 +121,11 @@
       });
       if (!activeLines.length && parts.length) activeLines.push(parts[0]);
       const summaryText = OTHER_SUMMARY[code] || OTHER_SUMMARY.en;
+      const hasMore = links.length > 0 || otherLines.length > 0;
       noteWrap.innerHTML =
         `<p class="os-note-line">${activeLines.join("<br />")}</p>` +
-        (otherLines.length
-          ? `<details class="os-note-more"><summary>${summaryText}</summary><div class="step-note">${otherLines.join("<br />")}</div></details>`
+        (hasMore
+          ? `<details class="os-note-more"><summary>${summaryText}</summary><div class="step-note">${linksLine}${otherLines.join("<br />")}</div></details>`
           : "");
     }
   }
