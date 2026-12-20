@@ -306,7 +306,7 @@
   <main class="container">
     <section class="card hero" id="telecharger">
       <div>
-        <span class="badge" data-i18n="badge">Mac · Windows</span>
+        <span class="badge" data-i18n="badge">Linux · Mac · Windows</span>
         <h1>Easy Strings</h1>
         <p class="lead" data-i18n="lead">
           Importez n'importe quel morceau (MP3, WAV, FLAC) ou testez directement la démo incluse, isolez jusqu'à 6 pistes (guitare, voix, basse, batterie, piano, autre),
@@ -316,6 +316,12 @@
           <a id="btn-win" class="btn-download" data-i18n="btnWin" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-Setup.exe">
             ⬇ Télécharger pour Windows (.exe)
           </a>
+          <a id="btn-linux-deb" class="btn-download secondary" data-i18n="btnLinuxDeb" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-linux-x64.deb">
+            ⬇ Linux (.deb · 363 MB)
+          </a>
+          <a id="btn-linux-tar" class="btn-download secondary" data-i18n="btnLinuxTar" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-linux-x64.tar.gz">
+            ⬇ Linux (.tar.gz · 491 MB)
+          </a>
           <a id="btn-mac-arm64" class="btn-download secondary" data-i18n="btnMacArm" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/easystrings-installers/EasyStrings-macos-arm64.dmg">
             ⬇ macOS · Apple Silicon (.dmg · 384 MB)
           </a>
@@ -323,7 +329,7 @@
             ⬇ macOS · Intel (.dmg · 401 MB)
           </a>
           <span id="btn-android-soon" class="btn-soon" data-i18n="btnAndroidSoon" style="display:none;">⏳ Android · Bientôt disponible</span>
-          <span id="metaNote" class="meta-note" data-i18n="metaNote">Version 1.0.0 • Windows 10/11 &amp; macOS</span>
+          <span id="metaNote" class="meta-note" data-i18n="metaNote">Version 1.0.0 • Windows, Linux &amp; macOS</span>
         </div>
         <p class="other-formats" id="otherFormats"></p>
         <div id="osNoteWrap"></div>
@@ -419,8 +425,8 @@
       if (sel) sel.value = code;
       const all = window.EASYSTRINGS_I18N || {};
       const dict = Object.assign({}, all.en || {}, all[code] || {});
-      if (!dict.stepNote && (dict.smartscreen || dict.macNote)) {
-        dict.stepNote = [dict.smartscreen, dict.macNote].filter(Boolean).join("<br />");
+      if (!dict.stepNote && (dict.smartscreen || dict.linuxNote || dict.macNote)) {
+        dict.stepNote = [dict.smartscreen, dict.linuxNote, dict.macNote].filter(Boolean).join("<br />");
       }
       _lastDict = dict;
       _lastCode = code;

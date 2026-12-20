@@ -84,7 +84,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Features",
     "navDownload": "Download",
     "navPrivacy": "Privacy Policy",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Import any song (MP3, WAV, FLAC) or try the included demo right away, isolate up to 6 stems (guitar, vocals, bass, drums, piano, other), and practice with a dynamic fretboard, synchronized rhythm notation & 6-string tab, lyrics, and calibrated mic feedback.",
     "btnWin": "⬇ Download for Windows (.exe)",
     "metaNote": "Version 1.0.0 • Standalone Windows 10/11 installer",
@@ -112,7 +112,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "How did the stem separation and chord/tab detection work on your songs? Did mic calibration and playback feel smooth? Email me directly.",
     "fbBtn": "Email Feedback",
     "fbMailSub": "Feedback on Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Coming soon"
+    "btnAndroidSoon": "⏳ Android · Coming soon",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "fr": {
     "title": "Easy Strings pour Windows · Indie Atelier",
@@ -120,7 +123,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Fonctionnalités",
     "navDownload": "Télécharger",
     "navPrivacy": "Confidentialité",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Importez n'importe quel morceau (MP3, WAV, FLAC) ou testez directement la démo incluse, isolez jusqu'à 6 pistes (guitare, voix, basse, batterie, piano, autre), et travaillez avec un manche dynamique, une portée rythmique + tablature 6 cordes synchronisées, les paroles et un retour micro calibré.",
     "btnWin": "⬇ Télécharger pour Windows (.exe)",
     "metaNote": "Version 1.0.0 • Installateur autonome Windows 10/11",
@@ -148,7 +151,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Comment s'est passée la séparation des pistes et la détection des accords ou de la tablature ? Le calibrage micro et la lecture vous ont-ils paru fluides ? Écrivez-moi directement.",
     "fbBtn": "Envoyer un retour",
     "fbMailSub": "Retour sur Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Bientôt disponible"
+    "btnAndroidSoon": "⏳ Android · Bientôt disponible",
+    "btnLinuxDeb": "⬇ Télécharger pour Linux (.deb · 363 Mo)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 Mo)",
+    "linuxNote": "<strong>Linux :</strong> installez le <code>.deb</code> avec <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, ou extrayez l’archive <code>.tar.gz</code> et lancez <code>./run.sh</code>."
   },
   "de": {
     "title": "Easy Strings für Windows · Indie Atelier",
@@ -156,7 +162,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Funktionen",
     "navDownload": "Herunterladen",
     "navPrivacy": "Datenschutz",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Importieren Sie jeden Song (MP3, WAV, FLAC) oder testen Sie direkt die Demo, isolieren Sie bis zu 6 Spuren (Gitarre, Gesang, Bass, Schlagzeug, Klavier, Sonstiges) und üben Sie mit dynamischem Griffbrett, Rhythmusnotation & 6-Saiten-Tabulatur, Liedtexten und kalibriertem Mikrofon-Feedback.",
     "btnWin": "⬇ Für Windows herunterladen (.exe)",
     "metaNote": "Version 1.0.0 • Eigenständiger Windows 10/11-Installer",
@@ -184,7 +190,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Wie haben die Spurentrennung und die Akkord-/Tab-Erkennung bei deinen Songs funktioniert? Liefen Mikrofonkalibrierung und Wiedergabe flüssig? Schreibe mir direkt.",
     "fbBtn": "Feedback senden",
     "fbMailSub": "Feedback zu Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Demnächst"
+    "btnAndroidSoon": "⏳ Android · Demnächst",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "es": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -192,7 +201,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Funciones",
     "navDownload": "Descargar",
     "navPrivacy": "Privacidad",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Importa cualquier canción (MP3, WAV, FLAC) o prueba la demo incluida, aísla hasta 6 pistas (guitarra, voz, bajo, batería, piano, otro) y practica con un mástil dinámico, notación rítmica y tablatura de 6 cuerdas sincronizadas, letras y micrófono calibrado.",
     "btnWin": "⬇ Descargar para Windows (.exe)",
     "metaNote": "Versión 1.0.0 • Instalador autónomo Windows 10/11",
@@ -220,7 +229,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "¿Cómo funcionaron la separación de pistas y la detección de acordes o tablatura con tus canciones? ¿La calibración del micrófono y la reproducción fueron fluidas? Escríbeme directamente.",
     "fbBtn": "Enviar comentarios",
     "fbMailSub": "Comentarios sobre Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Próximamente"
+    "btnAndroidSoon": "⏳ Android · Próximamente",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "it": {
     "title": "Easy Strings per Windows · Indie Atelier",
@@ -228,7 +240,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Funzionalità",
     "navDownload": "Scarica",
     "navPrivacy": "Privacy",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Importa qualsiasi brano (MP3, WAV, FLAC) o prova subito la demo inclusa, isola fino a 6 tracce (chitarra, voce, basso, batteria, pianoforte, altro) ed esercitati con manico dinamico, notazione ritmica e tablatura a 6 corde sincronizzate, testi e microfono calibrato.",
     "btnWin": "⬇ Scarica per Windows (.exe)",
     "metaNote": "Versione 1.0.0 • Installer autonomo Windows 10/11",
@@ -256,7 +268,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Come hanno funzionato la separazione delle tracce e il rilevamento di accordi o tablatura sui tuoi brani? La calibrazione del microfono e la riproduzione ti sono sembrate fluide? Scrivimi direttamente.",
     "fbBtn": "Invia feedback",
     "fbMailSub": "Feedback su Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Prossimamente"
+    "btnAndroidSoon": "⏳ Android · Prossimamente",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "pt": {
     "title": "Easy Strings para Windows · Indie Atelier",
@@ -264,7 +279,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Recursos",
     "navDownload": "Baixar",
     "navPrivacy": "Privacidade",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Importe qualquer música (MP3, WAV, FLAC) ou teste a demo incluída, isole até 6 faixas (guitarra, voz, baixo, bateria, piano, outro) e pratique com braço dinâmico, notação rítmica e tablatura de 6 cordas sincronizadas, letras e retorno de microfone calibrado.",
     "btnWin": "⬇ Baixar para Windows (.exe)",
     "metaNote": "Versão 1.0.0 • Instalador autônomo Windows 10/11",
@@ -292,7 +307,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Como funcionaram a separação de faixas e a detecção de acordes ou tablatura nas suas músicas? A calibração do microfone e a reprodução pareceram fluidas? Envie um e-mail diretamente.",
     "fbBtn": "Enviar Feedback",
     "fbMailSub": "Feedback sobre o Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Em breve"
+    "btnAndroidSoon": "⏳ Android · Em breve",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "nl": {
     "title": "Easy Strings voor Windows · Indie Atelier",
@@ -300,7 +318,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Functies",
     "navDownload": "Downloaden",
     "navPrivacy": "Privacy",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Importeer elk nummer (MP3, WAV, FLAC) of probeer direct de meegeleverde demo, isoleer tot 6 sporen (gitaar, zang, bas, drums, piano, overig) en oefen met een dynamische gitaarhals, gesynchroniseerde ritmenotatie & 6-snarige tab, songteksten en gekalibreerde microfoonfeedback.",
     "btnWin": "⬇ Download voor Windows (.exe)",
     "metaNote": "Versie 1.0.0 • Zelfstandige Windows 10/11-installer",
@@ -328,7 +346,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Hoe werkten de sporenscheiding en akkoord-/tabdetectie op je nummers? Liepen microfoonkalibratie en weergave soepel? Mail me rechtstreeks.",
     "fbBtn": "Feedback mailen",
     "fbMailSub": "Feedback over Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Binnenkort"
+    "btnAndroidSoon": "⏳ Android · Binnenkort",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "pl": {
     "title": "Easy Strings dla Windows · Indie Atelier",
@@ -336,7 +357,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Funkcje",
     "navDownload": "Pobierz",
     "navPrivacy": "Prywatność",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Zaimportuj dowolny utwór (MP3, WAV, FLAC) lub wypróbuj dołączone demo, wyizoluj do 6 ścieżek (gitara, wokal, bas, perkusja, pianino, inne) i ćwicz z dynamicznym gryfem, zsynchronizowanym zapisem rytmicznym i tabulaturą 6-strunową, tekstami oraz skalibrowanym mikrofonem.",
     "btnWin": "⬇ Pobierz dla Windows (.exe)",
     "metaNote": "Wersja 1.0.0 • Samodzielny instalator Windows 10/11",
@@ -364,7 +385,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Jak sprawdziły się separacja ścieżek oraz wykrywanie akordów i tabulatury w Twoich utworach? Czy kalibracja mikrofonu i odtwarzanie działały płynnie? Napisz bezpośrednio do mnie.",
     "fbBtn": "Wyślij opinię",
     "fbMailSub": "Opinia o Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Wkrótce"
+    "btnAndroidSoon": "⏳ Android · Wkrótce",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "ru": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -372,7 +396,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Функции",
     "navDownload": "Скачать",
     "navPrivacy": "Конфиденциальность",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Импортируйте любую песню (MP3, WAV, FLAC) или сразу попробуйте встроенное демо, разделите трек на 6 дорожек (гитара, вокал, бас, ударные, пианино, прочее) и занимайтесь с динамическим грифом, синхронизированной ритмической записью и табулатурой для 6 струн, текстом и калиброванным микрофоном.",
     "btnWin": "⬇ Скачать для Windows (.exe)",
     "metaNote": "Версия 1.0.0 • Автономный установщик Windows 10/11",
@@ -400,7 +424,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Как сработали разделение дорожек и распознавание аккордов и табулатуры в ваших песнях? Плавно ли работали калибровка микрофона и воспроизведение? Напишите мне напрямую.",
     "fbBtn": "Отправить отзыв",
     "fbMailSub": "Отзыв об Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Скоро"
+    "btnAndroidSoon": "⏳ Android · Скоро",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "tr": {
     "title": "Windows için Easy Strings · Indie Atelier",
@@ -408,7 +435,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Özellikler",
     "navDownload": "İndir",
     "navPrivacy": "Gizlilik",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Herhangi bir şarkıyı (MP3, WAV, FLAC) içe aktarın veya dahil edilen demoyu deneyin, en fazla 6 kanala (gitar, vokal, bas, davul, piyano, diğer) ayırın ve dinamik klavye, senkronize ritim notasyonu ve 6 telli tab, şarkı sözleri ve kalibre edilmiş mikrofonla çalışın.",
     "btnWin": "⬇ Windows için indir (.exe)",
     "metaNote": "Sürüm 1.0.0 • Bağımsız Windows 10/11 yükleyicisi",
@@ -436,7 +463,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Şarkılarınızda kanal ayırma ve akor/tab algılama nasıl çalıştı? Mikrofon kalibrasyonu ve oynatma akıcı mıydı? Doğrudan bana e-posta gönderin.",
     "fbBtn": "Geri Bildirim Gönder",
     "fbMailSub": "Easy Strings hakkında geri bildirim",
-    "btnAndroidSoon": "⏳ Android · Yakında"
+    "btnAndroidSoon": "⏳ Android · Yakında",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "vi": {
     "title": "Easy Strings cho Windows · Indie Atelier",
@@ -444,7 +474,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Tính năng",
     "navDownload": "Tải xuống",
     "navPrivacy": "Quyền riêng tư",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Nhập bất kỳ bài hát nào (MP3, WAV, FLAC) hoặc thử ngay bản demo đi kèm, tách tối đa 6 track (guitar, giọng hát, bass, trống, piano, khác) và luyện tập với cần đàn trực quan, ký hiệu nhịp & tab 6 dây đồng bộ, lời bài hát và micro hiệu chuẩn.",
     "btnWin": "⬇ Tải cho Windows (.exe)",
     "metaNote": "Phiên bản 1.0.0 • Trình cài đặt độc lập Windows 10/11",
@@ -472,7 +502,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Việc tách nhạc cụ và nhận diện hợp âm/tab trên bài hát của bạn thế nào? Hiệu chuẩn micro và phát lại có mượt mà không? Hãy gửi email trực tiếp cho tôi.",
     "fbBtn": "Gửi email phản hồi",
     "fbMailSub": "Phản hồi về Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Sắp ra mắt"
+    "btnAndroidSoon": "⏳ Android · Sắp ra mắt",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "id": {
     "title": "Easy Strings untuk Windows · Indie Atelier",
@@ -480,7 +513,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Fitur",
     "navDownload": "Unduh",
     "navPrivacy": "Privasi",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Impor lagu apa pun (MP3, WAV, FLAC) atau coba langsung demo bawaan, pisahkan hingga 6 trek (gitar, vokal, bas, drum, piano, lainnya), dan berlatih dengan fretboard dinamis, notasi ritme & tablature 6 senar tersinkron, lirik, serta mikrofon terkalibrasi.",
     "btnWin": "⬇ Unduh untuk Windows (.exe)",
     "metaNote": "Versi 1.0.0 • Pemasang mandiri Windows 10/11",
@@ -508,7 +541,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Bagaimana hasil pemisahan trek serta deteksi akor/tab pada lagu Anda? Apakah kalibrasi mikrofon dan pemutaran terasa lancar? Kirim email langsung kepada saya.",
     "fbBtn": "Kirim Masukan",
     "fbMailSub": "Masukan untuk Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Segera hadir"
+    "btnAndroidSoon": "⏳ Android · Segera hadir",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "uk": {
     "title": "Easy Strings для Windows · Indie Atelier",
@@ -516,7 +552,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "Можливості",
     "navDownload": "Завантажити",
     "navPrivacy": "Конфіденційність",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "Імпортуйте будь-яку пісню (MP3, WAV, FLAC) або одразу спробуйте вбудовану демо-версію, виділіть до 6 доріжок (гітара, вокал, бас, ударні, піаніно, інше) та займайтеся з динамічним грифом, синхронізованою ритмічною нотацією, 6-струнною табулатурою, текстом і каліброваним мікрофоном.",
     "btnWin": "⬇ Завантажити для Windows (.exe)",
     "metaNote": "Версія 1.0.0 • Автономний інсталятор Windows 10/11",
@@ -544,7 +580,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "Як спрацювали розділення доріжок і розпізнавання акордів та табулатури у ваших піснях? Чи плавно працювали калібрування мікрофона й відтворення? Пишіть мені напряму.",
     "fbBtn": "Надіслати відгук",
     "fbMailSub": "Відгук про Easy Strings",
-    "btnAndroidSoon": "⏳ Android · Незабаром"
+    "btnAndroidSoon": "⏳ Android · Незабаром",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "hi": {
     "title": "Windows के लिए Easy Strings · Indie Atelier",
@@ -552,7 +591,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "विशेषताएँ",
     "navDownload": "डाउनलोड",
     "navPrivacy": "गोपनीयता",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "कोई भी गाना (MP3, WAV, FLAC) इम्पोर्ट करें या शामिल डेमो तुरंत आज़माएँ, अधिकतम 6 ट्रैक (गिटार, वोकल्स, बास, ड्रम, पियानो, अन्य) अलग करें और डायनेमिक फ्रेटबोर्ड, सिंक्ड रिदम नोटेशन व 6-स्ट्रिंग टैब, लिरिक्स और कैलिब्रेटेड माइक के साथ अभ्यास करें।",
     "btnWin": "⬇ Windows के लिए डाउनलोड (.exe)",
     "metaNote": "संस्करण 1.0.0 • स्टैंडअलोन Windows 10/11 इंस्टॉलर",
@@ -580,7 +619,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "आपके गानों पर ट्रैक सेपरेशन और कॉर्ड/टैब पहचान कैसी रही? क्या माइक कैलिब्रेशन और प्लेबैक स्मूद लगा? सीधे ईमेल करें।",
     "fbBtn": "फ़ीडबैक ईमेल करें",
     "fbMailSub": "Easy Strings पर फ़ीडबैक",
-    "btnAndroidSoon": "⏳ Android · जल्द आ रहा है"
+    "btnAndroidSoon": "⏳ Android · जल्द आ रहा है",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "th": {
     "title": "Easy Strings สำหรับ Windows · Indie Atelier",
@@ -588,7 +630,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "ฟีเจอร์",
     "navDownload": "ดาวน์โหลด",
     "navPrivacy": "ความเป็นส่วนตัว",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "นำเข้าเพลงใดก็ได้ (MP3, WAV, FLAC) หรือลองเดโมที่มีให้ทันที แยกเสียงได้สูงสุด 6 แทร็ก (กีตาร์ ร้อง เบส กลอง เปียโน อื่นๆ) พร้อมฝึกด้วยเฟรตบอร์ดแบบไดนามิก โน้ตจังหวะและแท็บ 6 สายที่ซิงก์ตรงกัน เนื้อเพลง และไมค์ที่ปรับเทียบแล้ว",
     "btnWin": "⬇ ดาวน์โหลดสำหรับ Windows (.exe)",
     "metaNote": "เวอร์ชัน 1.0.0 • ตัวติดตั้ง Windows 10/11",
@@ -616,7 +658,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "การแยกแทร็กและการตรวจจับคอร์ด/แท็บกับเพลงของคุณเป็นอย่างไรบ้าง? การปรับเทียบไมโครโฟนและการเล่นเสียงลื่นไหลดีไหม? ส่งอีเมลหาฉันได้โดยตรง",
     "fbBtn": "ส่งอีเมลข้อเสนอแนะ",
     "fbMailSub": "ข้อเสนอแนะสำหรับ Easy Strings",
-    "btnAndroidSoon": "⏳ Android · เร็วๆ นี้"
+    "btnAndroidSoon": "⏳ Android · เร็วๆ นี้",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "ko": {
     "title": "Windows용 Easy Strings · Indie Atelier",
@@ -624,7 +669,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "기능",
     "navDownload": "다운로드",
     "navPrivacy": "개인정보 처리방침",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "MP3, WAV, FLAC 곡을 가져오거나 포함된 데모를 바로 재생해 보세요. 기타, 보컬, 베이스, 드럼, 피아노 등 최대 6개 트랙을 분리하고, 다이내믹 지판, 동기화된 리듬 악보 및 6현 타브, 가사, 보정된 마이크 피드백으로 연습할 수 있습니다.",
     "btnWin": "⬇ Windows 다운로드 (.exe)",
     "metaNote": "버전 1.0.0 • Windows 10/11 독립 실행형 설치 프로그램",
@@ -652,7 +697,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "곡의 트랙 분리와 코드/타브 인식은 잘 작동했나요? 마이크 보정과 재생은 매끄러웠나요? 직접 이메일을 보내주세요.",
     "fbBtn": "피드백 보내기",
     "fbMailSub": "Easy Strings 피드백",
-    "btnAndroidSoon": "⏳ Android · 출시 예정"
+    "btnAndroidSoon": "⏳ Android · 출시 예정",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "ja": {
     "title": "Windows 版 Easy Strings · Indie Atelier",
@@ -660,7 +708,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "機能",
     "navDownload": "ダウンロード",
     "navPrivacy": "プライバシー",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "MP3・WAV・FLAC を取り込むか内蔵デモをすぐに再生し、最大6パート（ギター、ボーカル、ベース、ドラム、ピアノ、その他）を分離。ダイナミック指板、同期リズム譜＆6弦タブ譜、歌詞、キャリブレーション済みマイクで練習できます。",
     "btnWin": "⬇ Windows 版をダウンロード (.exe)",
     "metaNote": "バージョン 1.0.0 • Windows 10/11 スタンドアロンインストーラー",
@@ -688,7 +736,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "曲のパート分離やコード・TABの検出はいかがでしたか？マイク校正や再生はスムーズでしたか？直接メールでお知らせください。",
     "fbBtn": "メールでフィードバック",
     "fbMailSub": "Easy Stringsへのフィードバック",
-    "btnAndroidSoon": "⏳ Android · 近日公開"
+    "btnAndroidSoon": "⏳ Android · 近日公開",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "zh-Hans": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -696,7 +747,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "功能介绍",
     "navDownload": "下载",
     "navPrivacy": "隐私政策",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "导入任意歌曲（MP3、WAV、FLAC）或直接试玩内置演示曲，分离多达 6 条音轨（吉他、人声、贝斯、鼓、钢琴、其他），并结合动态指板、同步节奏谱与六线谱、歌词及校准麦克风进行练习。",
     "btnWin": "⬇ 下载 Windows 版 (.exe)",
     "metaNote": "版本 1.0.0 • Windows 10/11 独立安装程序",
@@ -724,7 +775,10 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "歌曲的分轨以及和弦/吉他谱识别效果如何？麦克风校准和播放是否流畅？欢迎直接发邮件给我。",
     "fbBtn": "发送反馈",
     "fbMailSub": "关于 Easy Strings 的反馈",
-    "btnAndroidSoon": "⏳ Android · 即将推出"
+    "btnAndroidSoon": "⏳ Android · 即将推出",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   },
   "zh-Hant": {
     "title": "Easy Strings Windows 版 · Indie Atelier",
@@ -732,7 +786,7 @@ window.EASYSTRINGS_I18N = {
     "navFeatures": "功能介紹",
     "navDownload": "下載",
     "navPrivacy": "隱私權政策",
-    "badge": "Mac · Windows",
+    "badge": "Linux · Mac · Windows",
     "lead": "匯入任一歌曲（MP3、WAV、FLAC）或直接試彈內建示範曲，分離多達 6 條音軌（吉他、人聲、貝斯、鼓、鋼琴、其他），並搭配動態指板、同步節奏譜與六線譜、歌詞及校準麥克風進行練習。",
     "btnWin": "⬇ 下載 Windows 版 (.exe)",
     "metaNote": "版本 1.0.0 • Windows 10/11 獨立安裝程式",
@@ -760,6 +814,9 @@ window.EASYSTRINGS_I18N = {
     "fbBody": "歌曲的分軌以及和弦/吉他譜辨識效果如何？麥克風校準與播放是否流暢？歡迎直接寄信給我。",
     "fbBtn": "傳送意見回饋",
     "fbMailSub": "Easy Strings 意見回饋",
-    "btnAndroidSoon": "⏳ Android · 即將推出"
+    "btnAndroidSoon": "⏳ Android · 即將推出",
+    "btnLinuxDeb": "⬇ Linux (.deb · 363 MB)",
+    "btnLinuxTar": "⬇ Linux (.tar.gz · 491 MB)",
+    "linuxNote": "<strong>Linux:</strong> install the <code>.deb</code> with <code>sudo apt install ./EasyStrings-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run <code>./run.sh</code>."
   }
 };
