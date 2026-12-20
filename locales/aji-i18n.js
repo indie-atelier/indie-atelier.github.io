@@ -111,8 +111,8 @@ window.AJI_I18N = {
     "androidMailBody": "Hello,\n\nI would like to test Aji on Android.\nThe email address linked to my Google Play Store account is: ",
     "rights": "All rights reserved.",
     "footerFree": "Free & ad-free software.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "fr": {
     "pageTitle": "Aji — Jeu de Go · Jeu, Analyse KataGo & Tsumego",
@@ -147,8 +147,8 @@ window.AJI_I18N = {
     "androidMailBody": "Bonjour,\n\nJe souhaite tester Aji sur Android.\nL'adresse email liée à mon compte Google Play Store est : ",
     "rights": "Tous droits réservés.",
     "footerFree": "Logiciels gratuits et sans publicité.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 Mo)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 Mo)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 Mo)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 Mo)"
   },
   "de": {
     "pageTitle": "Aji — Go-Spiel · Spielen, KataGo-Analyse & Tsumego",
@@ -183,8 +183,8 @@ window.AJI_I18N = {
     "androidMailBody": "Hallo,\n\nich möchte Aji auf Android testen.\nDie mit meinem Google-Play-Store-Konto verknüpfte E-Mail-Adresse lautet: ",
     "rights": "Alle Rechte vorbehalten.",
     "footerFree": "Kostenlose & werbefreie Software.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "it": {
     "pageTitle": "Aji — Gioco del Go · Gioco, Analisi KataGo e Tsumego",
@@ -219,8 +219,8 @@ window.AJI_I18N = {
     "androidMailBody": "Ciao,\n\nvorrei testare Aji su Android.\nL'indirizzo email collegato al mio account Google Play Store è: ",
     "rights": "Tutti i diritti riservati.",
     "footerFree": "Software gratuito e senza pubblicità.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "es": {
     "pageTitle": "Aji — Juego de Go · Jugar, Análisis KataGo y Tsumego",
@@ -255,8 +255,8 @@ window.AJI_I18N = {
     "androidMailBody": "Hola,\n\nMe gustaría probar Aji en Android.\nEl correo electrónico vinculado a mi cuenta de Google Play Store es: ",
     "rights": "Todos los derechos reservados.",
     "footerFree": "Software gratuito y sin anuncios.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "zh-Hans": {
     "pageTitle": "Aji — 围棋 · 对弈、KataGo AI 复盘与死活题",
@@ -291,8 +291,8 @@ window.AJI_I18N = {
     "androidMailBody": "您好，\n\n我希望在 Android 上测试 Aji。\n我绑定 Google Play 商店账号的邮箱是：",
     "rights": "保留所有权利。",
     "footerFree": "Free & ad-free software.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "ko": {
     "pageTitle": "Aji — 바둑 · 대국, KataGo AI 복기 및 사활",
@@ -327,8 +327,8 @@ window.AJI_I18N = {
     "androidMailBody": "안녕하세요,\n\nAndroid에서 Aji를 테스트해보고 싶습니다.\nGoogle Play 스토어 계정에 연결된 이메일 주소는 다음과 같습니다: ",
     "rights": "All rights reserved.",
     "footerFree": "무료 및 광고 없는 소프트웨어.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "ja": {
     "pageTitle": "Aji — 囲碁 · 対局、KataGo AI解析、詰碁",
@@ -363,8 +363,8 @@ window.AJI_I18N = {
     "androidMailBody": "こんにちは。\n\nAndroidでAjiをテストしたいです。\nGoogle Playストアのアカウントに紐づくメールアドレスは以下の通りです：",
     "rights": "All rights reserved.",
     "footerFree": "無料・広告なしのソフトウェア。",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "ru": {
     "pageTitle": "Aji — Игра Го · Партии, анализ KataGo и Цумэго",
@@ -399,8 +399,8 @@ window.AJI_I18N = {
     "androidMailBody": "Здравствуйте,\n\nЯ хотел(а) бы протестировать Aji на Android.\nEmail, привязанный к моему аккаунту Google Play Store: ",
     "rights": "Все права защищены.",
     "footerFree": "Бесплатное ПО без рекламы.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "pl": {
     "pageTitle": "Aji — Gra Go · Gra, analiza KataGo i Tsumego",
@@ -435,8 +435,8 @@ window.AJI_I18N = {
     "androidMailBody": "Cześć,\n\nChciałbym przetestować Aji na Androidzie.\nAdres e-mail powiązany z moim kontem Google Play Store to: ",
     "rights": "Wszelkie prawa zastrzeżone.",
     "footerFree": "Darmowe oprogramowanie bez reklam.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "uk": {
     "pageTitle": "Aji — Гра Го · Партії, аналіз KataGo та Цумего",
@@ -471,8 +471,8 @@ window.AJI_I18N = {
     "androidMailBody": "Вітаю,\n\nЯ хотів(ла) б протестувати Aji на Android.\nEmail, пов'язаний із моїм обліковим записом Google Play Store: ",
     "rights": "Усі права захищено.",
     "footerFree": "Безкоштовне ПЗ без реклами.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "zh-Hant": {
     "pageTitle": "Aji — 圍棋 · 對弈、KataGo 分析與死活題",
@@ -507,8 +507,8 @@ window.AJI_I18N = {
     "androidMailBody": "您好，\n\n我希望在 Android 上測試 Aji。\n我綁定 Google Play 商店帳號的電子郵件是：",
     "rights": "保留所有權利。",
     "footerFree": "免費且無廣告的軟體。",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "hi": {
     "pageTitle": "Aji — गो गेम · खेल, KataGo विश्लेषण और त्सुमेगो",
@@ -543,8 +543,8 @@ window.AJI_I18N = {
     "androidMailBody": "नमस्ते,\n\nमैं Android पर Aji का परीक्षण करना चाहता हूँ।\nमेरे Google Play Store खाते से जुड़ा ईमेल पता है: ",
     "rights": "सर्वाधिकार सुरक्षित।",
     "footerFree": "मुफ़्त और विज्ञापन-मुक्त सॉफ़्टवेयर।",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "id": {
     "pageTitle": "Aji — Permainan Go · Main, Analisis KataGo & Tsumego",
@@ -579,8 +579,8 @@ window.AJI_I18N = {
     "androidMailBody": "Halo,\n\nSaya ingin menguji Aji di Android.\nAlamat email yang tertaut ke akun Google Play Store saya adalah: ",
     "rights": "Hak cipta dilindungi.",
     "footerFree": "Perangkat lunak gratis & tanpa iklan.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "nl": {
     "pageTitle": "Aji — Go-spel · Spelen, KataGo-analyse & Tsumego",
@@ -615,8 +615,8 @@ window.AJI_I18N = {
     "androidMailBody": "Hallo,\n\nIk wil graag Aji testen op Android.\nHet e-mailadres gekoppeld aan mijn Google Play Store-account is: ",
     "rights": "Alle rechten voorbehouden.",
     "footerFree": "Gratis & reclamevrije software.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "pt": {
     "pageTitle": "Aji — Jogo de Go · Partida, Análise KataGo e Tsumego",
@@ -651,8 +651,8 @@ window.AJI_I18N = {
     "androidMailBody": "Olá,\n\nGostaria de testar o Aji no Android.\nO e-mail vinculado à minha conta da Google Play Store é: ",
     "rights": "Todos os direitos reservados.",
     "footerFree": "Software gratuito e sem anúncios.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "th": {
     "pageTitle": "Aji — เกมโกะ · เล่น วิเคราะห์ด้วย KataGo และสึเมโกะ",
@@ -687,8 +687,8 @@ window.AJI_I18N = {
     "androidMailBody": "สวัสดี\n\nฉันต้องการทดสอบ Aji บน Android\nอีเมลที่เชื่อมกับบัญชี Google Play Store ของฉันคือ: ",
     "rights": "สงวนลิขสิทธิ์",
     "footerFree": "ซอฟต์แวร์ฟรีและไม่มีโฆษณา",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "tr": {
     "pageTitle": "Aji — Go Oyunu · Oyun, KataGo Analizi ve Tsumego",
@@ -723,8 +723,8 @@ window.AJI_I18N = {
     "androidMailBody": "Merhaba,\n\nAji'yi Android'de test etmek istiyorum.\nGoogle Play Store hesabıma bağlı e-posta adresim: ",
     "rights": "Tüm hakları saklıdır.",
     "footerFree": "Ücretsiz ve reklamsız yazılım.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   },
   "vi": {
     "pageTitle": "Aji — Cờ Vây · Chơi cờ, Phân tích KataGo & Tsumego",
@@ -759,7 +759,7 @@ window.AJI_I18N = {
     "androidMailBody": "Xin chào,\n\nTôi muốn thử nghiệm Aji trên Android.\nĐịa chỉ email liên kết với tài khoản Google Play Store của tôi là: ",
     "rights": "Bảo lưu mọi quyền.",
     "footerFree": "Phần mềm miễn phí & không quảng cáo.",
-    "btnMacArm": "macOS · Apple Silicon (.dmg · 296 MB)",
-    "btnMacX64": "macOS · Intel (.dmg · 299 MB)"
+    "btnMacArm": "macOS · Apple Silicon (.dmg · 342 MB)",
+    "btnMacX64": "macOS · Intel (.dmg · 345 MB)"
   }
 };
