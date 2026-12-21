@@ -111,7 +111,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Built-in mic recorder: record your takes, play them back, and remix your voice over the instrumental",
-    "inc6": "On PC (Windows, Linux, macOS only): also import by recording PC system audio or from a web video link, and fix any timing issue in one click (Fine-tune syllables, Resync from scratch, Previous versions)",
+    "inc6": "On PC (Windows, Linux, macOS only): also import by recording PC system audio or from a web link (video or audio), and fix any timing issue in one click (Fine-tune syllables, Resync from scratch, Previous versions)",
     "incNote": "Auto-sync works well on most studio tracks; on live recordings or videos with long intros, built-in adjustment tools let you realign lyrics in one click — or simply try another version of the song."
   },
   "fr": {
@@ -147,7 +147,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 Mo)",
     "btnMacX64": "macOS · Intel (.dmg · 575 Mo)",
     "inc5": "Enregistreur micro intégré : enregistrez vos prises, réécoutez-les et remixez votre voix sur l'instrumental",
-    "inc6": "Sur PC (Windows, Linux, macOS uniquement) : importez aussi en enregistrant le son du PC ou depuis un lien vidéo web, et réparez tout décalage en un clic (Affiner les syllabes, Tout resynchroniser, Versions précédentes)",
+    "inc6": "Sur PC (Windows, Linux, macOS uniquement) : importez aussi en enregistrant le son du PC ou depuis un lien web (vidéo ou audio), et réparez tout décalage en un clic (Affiner les syllabes, Tout resynchroniser, Versions précédentes)",
     "incNote": "L'alignement automatique fonctionne sur la grande majorité des titres studio ; sur un enregistrement live ou une longue intro, les outils intégrés permettent de recaler les paroles en un clic — ou d'essayer une autre version du morceau."
   },
   "ko": {
@@ -183,7 +183,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "내장 마이크 녹음기: 내 노래를 녹음하고 다시 들으며 반주와 함께 리믹스",
-    "inc6": "PC 전용 (Windows, Linux, macOS): PC 시스템 오디오 녹음이나 동영상 웹 링크로도 가져올 수 있으며, 원클릭으로 싱크 복구(음절 미세 조정, 처음부터 다시 정렬, 이전 버전)",
+    "inc6": "PC 전용 (Windows, Linux, macOS): PC 시스템 오디오 녹음이나 웹 링크(동영상 또는 오디오)로도 가져올 수 있으며, 원클릭으로 싱크 복구(음절 미세 조정, 처음부터 다시 정렬, 이전 버전)",
     "incNote": "자동 동기화는 대부분의 스튜디오 음원에서 잘 작동하며, 라이브 영상이나 긴 인트로에서는 내장 보정 도구로 원클릭 재정렬하거나 다른 버전을 시도해 볼 수 있습니다."
   },
   "es": {
@@ -219,7 +219,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Grabadora de micrófono integrada: graba tus tomas, escúchalas y remezcla tu voz sobre la pista instrumental",
-    "inc6": "Solo en PC (Windows, Linux, macOS): importa también grabando el audio del PC o desde un enlace de video web, y corrige cualquier desfase en un clic (Ajustar sílabas, Resincronizar desde cero, Versiones anteriores)",
+    "inc6": "Solo en PC (Windows, Linux, macOS): importa también grabando el audio del PC o desde un enlace web (video o audio), y corrige cualquier desfase en un clic (Ajustar sílabas, Resincronizar desde cero, Versiones anteriores)",
     "incNote": "La sincronización automática funciona muy bien en la mayoría de temas de estudio; en grabaciones en vivo o intros largas, las herramientas integradas permiten realinear en un clic o probar otra versión."
   },
   "pt": {
@@ -255,7 +255,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Gravador de microfone integrado: grave suas interpretações, ouça novamente e remixe sua voz sobre o instrumental",
-    "inc6": "Apenas no PC (Windows, Linux, macOS): importe também gravando o áudio do PC ou por um link de vídeo da web, e corrija qualquer atraso em um clique (Ajustar sílabas, Ressincronizar do zero, Versões anteriores)",
+    "inc6": "Apenas no PC (Windows, Linux, macOS): importe também gravando o áudio do PC ou por um link da web (vídeo ou áudio), e corrija qualquer atraso em um clique (Ajustar sílabas, Ressincronizar do zero, Versões anteriores)",
     "incNote": "A sincronização automática funciona muito bem na maioria das faixas de estúdio; em gravações ao vivo ou intros longas, as ferramentas integradas permitem realinhar em um clique ou testar outra versão."
   },
   "de": {
@@ -291,7 +291,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Integrierter Mikrofonrekorder: nimm deine Takes auf, höre sie an und mische deine Stimme über das Instrumental",
-    "inc6": "Nur auf PC (Windows, Linux, macOS): importiere auch per PC-Systemaudio-Aufnahme oder Web-Videolink und behebe jedes Timing-Problem mit einem Klick (Silben feinjustieren, Neu synchronisieren, Frühere Versionen)",
+    "inc6": "Nur auf PC (Windows, Linux, macOS): importiere auch per PC-Systemaudio-Aufnahme oder Weblink (Video oder Audio) und behebe jedes Timing-Problem mit einem Klick (Silben feinjustieren, Neu synchronisieren, Frühere Versionen)",
     "incNote": "Die automatische Synchronisation funktioniert bei den meisten Studiotracks sehr gut; bei Live-Aufnahmen oder langen Intros helfen die integrierten Werkzeuge mit einem Klick."
   },
   "it": {
@@ -327,7 +327,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Registratore microfonico integrato: registra le tue esibizioni, riascoltale e remixa la tua voce sulla base",
-    "inc6": "Solo su PC (Windows, Linux, macOS): importa anche registrando l'audio del PC o da un link video web, e correggi ogni sfasamento in un clic (Affina sillabe, Risincronizza da zero, Versioni precedenti)",
+    "inc6": "Solo su PC (Windows, Linux, macOS): importa anche registrando l'audio del PC o da un link web (video o audio), e correggi ogni sfasamento in un clic (Affina sillabe, Risincronizza da zero, Versioni precedenti)",
     "incNote": "La sincronizzazione automatica funziona bene sulla maggior parte dei brani in studio; su live o lunghe intro puoi riallineare in un clic o provare un'altra versione."
   },
   "ru": {
@@ -363,7 +363,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Встроенная запись с микрофона: записывайте дубли, прослушивайте и сводите голос с минусовкой",
-    "inc6": "Только на ПК (Windows, Linux, macOS): также импорт через запись звука ПК или веб-ссылку на видео и исправление тайминга в один клик",
+    "inc6": "Только на ПК (Windows, Linux, macOS): также импорт через запись звука ПК или веб-ссылку (видео или аудио) и исправление тайминга в один клик",
     "incNote": "Автосинхронизация отлично работает на большинстве студийных треков; для лайвов или длинных вступлений можно пересинхронизировать текст в один клик."
   },
   "ja": {
@@ -399,7 +399,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "マイク録音機能内蔵：歌声を録音して聞き直し、伴奏とリミックス可能",
-    "inc6": "PC版限定（Windows、Linux、macOS）：PC音声の録音や動画Webリンクからの取り込みにも対応し、ワンクリックでずれを修復（音節の微調整、最初から再同期、以前のバージョン）",
+    "inc6": "PC版限定（Windows、Linux、macOS）：PC音声の録音やWebリンク（動画・音声）からの取り込みにも対応し、ワンクリックでずれを修復（音節の微調整、最初から再同期、以前のバージョン）",
     "incNote": "自動同期はほとんどのスタジオ音源で高精度に動作します。ライブ音源や長いイントロがある場合は、内蔵ツールでワンクリック調整するか別バージョンをお試しください。"
   },
   "zh-Hans": {
@@ -435,7 +435,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "内置麦克风录音：录制翻唱、回放并与伴奏混音",
-    "inc6": "仅限 PC 端（Windows、Linux、macOS）：还支持录制电脑系统声音或粘贴网页视频链接导入，一键修复任何时间轴偏差（微调音节、从头重新同步、历史版本）",
+    "inc6": "仅限 PC 端（Windows、Linux、macOS）：还支持录制电脑系统声音或粘贴网页链接（视频或音频）导入，一键修复任何时间轴偏差（微调音节、从头重新同步、历史版本）",
     "incNote": "自动同步适用于绝大多数录音室歌曲；遇到现场版或超长前奏时，可用内置工具一键重新对齐，或尝试其他版本。"
   },
   "zh-Hant": {
@@ -471,7 +471,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "內建麥克風錄音：錄製翻唱、重播並與伴奏混音",
-    "inc6": "僅限 PC 版（Windows、Linux、macOS）：亦支援錄製電腦系統音訊或貼上網頁影片連結匯入，一鍵修復任何時間軸偏差（微調音節、從頭重新同步、先前版本）",
+    "inc6": "僅限 PC 版（Windows、Linux、macOS）：亦支援錄製電腦系統音訊或貼上網頁連結（影片或音訊）匯入，一鍵修復任何時間軸偏差（微調音節、從頭重新同步、先前版本）",
     "incNote": "自動同步適用於絕大多數錄音室歌曲；遇到現場版或超長前奏時，可用內建工具一鍵重新對齊，或嘗試其他版本。"
   },
   "hi": {
@@ -507,7 +507,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "बिल्ट-इन माइक रिकॉर्डर: अपनी गायकी रिकॉर्ड करें, सुनें और इंस्ट्रूमेंटल के साथ रीमिक्स करें",
-    "inc6": "केवल PC पर (Windows, Linux, macOS): PC सिस्टम ऑडियो रिकॉर्ड करके या वेब वीडियो लिंक से भी आयात करें, और एक क्लिक में टाइमिंग ठीक करें",
+    "inc6": "केवल PC पर (Windows, Linux, macOS): PC सिस्टम ऑडियो रिकॉर्ड करके या वेब लिंक (वीडियो या ऑडियो) से भी आयात करें, और एक क्लिक में टाइमिंग ठीक करें",
     "incNote": "ऑटो-सिंक अधिकांश स्टूडियो ट्रैक पर बेहतरीन काम करता है; लाइव या लंबे इंट्रो वाले गानों में आप एक क्लिक में फिर से सिंक कर सकते हैं।"
   },
   "id": {
@@ -543,7 +543,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Perekam mikrofon bawaan: rekam nyanyian Anda, putar ulang, dan remix suara Anda di atas instrumental",
-    "inc6": "Khusus PC (Windows, Linux, macOS): impor juga dengan merekam audio sistem PC atau dari tautan video web, dan perbaiki sinkronisasi dalam satu klik",
+    "inc6": "Khusus PC (Windows, Linux, macOS): impor juga dengan merekam audio sistem PC atau dari tautan web (video atau audio), dan perbaiki sinkronisasi dalam satu klik",
     "incNote": "Sinkronisasi otomatis bekerja sangat baik pada sebagian besar lagu studio; pada rekaman live atau intro panjang, Anda dapat menyelaraskan ulang dalam satu klik."
   },
   "vi": {
@@ -579,7 +579,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Ghi âm micro tích hợp: thu âm bản hát, nghe lại và phối giọng với nhạc nền",
-    "inc6": "Chỉ có trên PC (Windows, Linux, macOS): hỗ trợ nhập bằng ghi âm thanh hệ thống PC hoặc liên kết video web, và sửa lệch nhịp chỉ bằng một nhấp (Tinh chỉnh âm tiết, Đồng bộ lại từ đầu, Phiên bản trước)",
+    "inc6": "Chỉ có trên PC (Windows, Linux, macOS): hỗ trợ nhập bằng ghi âm thanh hệ thống PC hoặc liên kết web (video hoặc âm thanh), và sửa lệch nhịp chỉ bằng một nhấp",
     "incNote": "Đồng bộ tự động hoạt động tốt trên hầu hết bản thu phòng thu; với bản live hoặc intro dài, công cụ tích hợp giúp căn lại chỉ với một nhấp."
   },
   "th": {
@@ -615,7 +615,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "บันทึกเสียงไมค์ในตัว: บันทึกเสียงร้อง ฟังย้อนหลัง และรีมิกซ์เสียงของคุณกับดนตรี",
-    "inc6": "เฉพาะบน PC (Windows, Linux, macOS): นำเข้าด้วยการบันทึกเสียงระบบ PC หรือจากลิงก์วิดีโอเว็บ และแก้จังหวะคลาดเคลื่อนได้ในคลิกเดียว",
+    "inc6": "เฉพาะบน PC (Windows, Linux, macOS): นำเข้าด้วยการบันทึกเสียงระบบ PC หรือจากลิงก์เว็บ (วิดีโอหรือเสียง) และแก้จังหวะคลาดเคลื่อนได้ในคลิกเดียว",
     "incNote": "การซิงค์อัตโนมัติทำงานได้ดีกับเพลงสตูดิโอส่วนใหญ่ หากเป็นบันทึกสดหรืออินโทรยาว สามารถปรับจังหวะใหม่ได้ในคลิกเดียว"
   },
   "uk": {
@@ -651,7 +651,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Вбудований запис із мікрофона: записуйте дублі, прослуховуйте та зводьте голос із мінусовкою",
-    "inc6": "Лише на ПК (Windows, Linux, macOS): також імпорт через запис системного звуку ПК або веблінк на відео та виправлення таймінгу в один клік",
+    "inc6": "Лише на ПК (Windows, Linux, macOS): також імпорт через запис системного звуку ПК або веблінк (відео чи аудіо) та виправлення таймінгу в один клік",
     "incNote": "Автосинхронізація чудово працює на більшості студійних треків; для лайвів чи довгих вступів текст можна пересинхронізувати в один клік."
   },
   "tr": {
@@ -687,7 +687,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Yerleşik mikrofon kaydedici: kayıtlarınızı alın, dinleyin ve sesinizi enstrümantal üzerine miksleyin",
-    "inc6": "Yalnızca PC'de (Windows, Linux, macOS): PC sistem sesini kaydederek veya web video bağlantısından da içe aktarın ve tek tıkla yeniden senkronize edin",
+    "inc6": "Yalnızca PC'de (Windows, Linux, macOS): PC sistem sesini kaydederek veya web bağlantısından (video veya ses) da içe aktarın ve tek tıkla yeniden senkronize edin",
     "incNote": "Otomatik senkronizasyon çoğu stüdyo parçasında çok iyi çalışır; canlı kayıtlarda veya uzun introlarda tek tıkla yeniden hizalayabilirsiniz."
   },
   "pl": {
@@ -723,7 +723,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Wbudowany rejestrator mikrofonowy: nagrywaj swoje wykonania, odsłuchuj i miksuj głos z podkładem",
-    "inc6": "Tylko na PC (Windows, Linux, macOS): importuj też z nagrania dźwięku PC lub linku do wideo w sieci i naprawiaj synchronizację jednym kliknięciem",
+    "inc6": "Tylko na PC (Windows, Linux, macOS): importuj też z nagrania dźwięku PC lub linku z sieci (wideo lub audio) i naprawiaj synchronizację jednym kliknięciem",
     "incNote": "Automatyczna synchronizacja świetnie działa na większości nagrań studyjnych; w wersjach na żywo lub z długim intro możesz wyrównać tekst jednym kliknięciem."
   },
   "nl": {
@@ -759,7 +759,7 @@ window.SINGNOTE_I18N = {
     "btnMacArm": "macOS · Apple Silicon (.dmg · 550 MB)",
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Ingebouwde microfoonrecorder: neem je zang op, luister terug en remix je stem over de muziek",
-    "inc6": "Alleen op pc (Windows, Linux, macOS): importeer ook via pc-systeemaudio of een webvideolink en herstel elke timingfout in één klik",
+    "inc6": "Alleen op pc (Windows, Linux, macOS): importeer ook via pc-systeemaudio of een weblink (video of audio) en herstel elke timingfout in één klik",
     "incNote": "Automatische synchronisatie werkt goed op de meeste studionummers; bij live-opnames of lange intro's kun je met één klik opnieuw uitlijnen."
   }
 };
