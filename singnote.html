@@ -159,6 +159,12 @@
       color: var(--text);
       border-color: var(--border-strong);
     }
+    .btn-soon {
+      background: var(--elevated);
+      color: var(--text);
+      border-color: var(--border-strong);
+      cursor: default;
+    }
 
     .other-formats { font-size: 12.5px; color: var(--muted); margin: 0 0 8px; }
     .other-formats a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
@@ -449,10 +455,10 @@
       <h2 class="section-title" data-i18n="secIncluded">What's Included</h2>
       <ul class="features-list">
         <li data-i18n="inc1">Offline vocal separation: turn your audio files (MP3, WAV, M4A, FLAC) into instrumental + vocal tracks right on your device</li>
-        <li data-i18n="inc2">Syllable-by-syllable &amp; line-by-line sync in 18 languages: fetches online .lrc lyrics (LRCLIB / NetEase), aligns syllables precisely (with optional language packs), or generates lyrics locally with AI — toggle Syllables / Lines in one click</li>
-        <li data-i18n="inc3">4 audio modes &amp; practice tools: Karaoke, Guide, Full, Vocals + playback speed (0.75×–1.0×), passage loop (↻), and live sync offset</li>
-        <li data-i18n="inc4">Romanization &amp; Translation: show pronunciation (Pinyin, Romaji…) and live translation under the active line or in a side-by-side lyrics booklet</li>
-        <li data-i18n="inc5">Built-in mic recorder: record your takes, play them back, and remix your voice over the instrumental</li>
+        <li data-i18n="inc2">Syllable-by-syllable &amp; line-by-line sync in 19 languages: fetches online .lrc lyrics (LRCLIB / NetEase / LiederNet for classical), aligns syllables directly on your device, or transcribes lyrics locally with AI — toggle Syllables / Lines in one click</li>
+        <li data-i18n="inc3">4 audio modes &amp; practice tools: Karaoke, Guide, Full, Vocals + playback speed (0.75×–1.0×), passage loop (↻), and live sync offset (Earlier / Later)</li>
+        <li data-i18n="inc4">Romanization &amp; Translation: show pronunciation (Pinyin, Romaji…) and live translation under the active line or in a side-by-side booklet, toggle Simplified / Traditional Chinese, or paste your own translation (=)</li>
+        <li data-i18n="inc5">Built-in mic recorder &amp; .singnote transfer: record and remix your takes over the instrumental, and export/import .singnote files (Light or Complete) to move your songs across devices</li>
         <li data-i18n="inc6">On PC (Windows, Linux, macOS only): also import by recording PC system audio or from a web link (video or audio), and fix any timing issue in one click (Fine-tune syllables, Resync from scratch, Previous versions)</li>
       </ul>
       <p class="os-note-line" style="margin-top:12px;" data-i18n="incNote">Auto-sync works well on most studio tracks; on live recordings or videos with long intros, built-in adjustment tools let you realign lyrics in one click — or simply try another version of the song.</p>
@@ -528,7 +534,7 @@
       });
       IAPlatformDownloads.renderAppPage({ accentClass: "btn-terracotta", secondaryClass: "btn-outline", allowAndroid: true, dict, code });
       const btnAnd = document.getElementById("btn-android");
-      if (btnAnd && dict.androidMailSub) {
+      if (btnAnd && btnAnd.tagName === "A" && dict.androidMailSub) {
         btnAnd.href = "mailto:indieatelier1@gmail.com?subject=" + encodeURIComponent(dict.androidMailSub) + "&body=" + encodeURIComponent(dict.androidMailBody || "");
       }
       const btnFb = document.getElementById("btn-feedback");
