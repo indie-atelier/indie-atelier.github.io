@@ -1293,22 +1293,22 @@
         {
           "id": "Hamlet_Ham",
           "name": "Hamlet",
-          "sex": null
+          "sex": "MALE"
         },
         {
           "id": "Gertrude_Ham",
           "name": "Queen Gertrude",
-          "sex": null
+          "sex": "FEMALE"
         },
         {
           "id": "Ophelia_Ham",
           "name": "Ophelia",
-          "sex": null
+          "sex": "FEMALE"
         },
         {
           "id": "Ghost_Ham",
           "name": "The Ghost",
-          "sex": null
+          "sex": "MALE"
         },
         {
           "id": "Reynaldo_Ham",
@@ -1318,12 +1318,12 @@
         {
           "id": "Rosencrantz_Ham",
           "name": "Rosencrantz",
-          "sex": null
+          "sex": "MALE"
         },
         {
           "id": "Guildenstern_Ham",
           "name": "Guildenstern",
-          "sex": null
+          "sex": "MALE"
         },
         {
           "id": "PLAYERS.1_Ham",
