@@ -22,7 +22,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "C'est vous ? Nous parlions de... de... d'un...",
+        "text": "C'est vous ?\nNous parlions de... de... d'un...",
         "chirpUrl": "./audio/cyrano_chirp/3cc81bb9b26dc012701f.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/2e0273bb7553ebbdaffb.mp3",
@@ -31,7 +31,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Baiser. Le mot est doux ! Je ne vois pas pourquoi votre lèvre ne l'ose ; S'il la brûle déjà, que sera-ce la chose ? Ne vous en faites pas un épouvantement N'avez-vous pas tantôt, presque insensiblement, Quitté le badinage et glissé sans alarmes De sourire au soupir, et du soupir aux larmes ! Glissez encore un peu d'insensible façon : Des larmes au baiser il n'y a qu'un frisson !",
+        "text": "Baiser. Le mot est doux !\nJe ne vois pas pourquoi votre lèvre ne l'ose ;\nS'il la brûle déjà, que sera-ce la chose ?\nNe vous en faites pas un épouvantement\nN'avez-vous pas tantôt, presque insensiblement,\nQuitté le badinage et glissé sans alarmes\nDe sourire au soupir, et du soupir aux larmes !\nGlissez encore un peu d'insensible façon :\nDes larmes au baiser il n'y a qu'un frisson !",
         "chirpUrl": "./audio/cyrano_chirp/469835c5a934f15b85ac.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/c736e77aaa820dd44920.mp3",
@@ -40,7 +40,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Taisez-vous !",
+        "text": "Taisez-vous !",
         "chirpUrl": "./audio/cyrano_chirp/12936b612f004cf13fcb.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/de2a50a74d48c75848d1.mp3",
@@ -49,7 +49,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Un baiser, mais à tout prendre, qu'est-ce ? Un serment fait d'un peu plus près, une promesse Plus précise, un aveu qui veut se confirmer, Un point rose qu'on met sur l'i du verbe aimer ; C'est un secret qui prend la bouche pour oreille, Un instant d'infini qui fait un bruit d'abeille, Une communion ayant un goût de fleur, Une façon d'un peu se respirer le coeur, Et d'un peu se goûter, au bord des lèvres, l'âme !",
+        "text": "Un baiser, mais à tout prendre, qu'est-ce ?\nUn serment fait d'un peu plus près, une promesse\nPlus précise, un aveu qui veut se confirmer,\nUn point rose qu'on met sur l'i du verbe aimer ;\nC'est un secret qui prend la bouche pour oreille,\nUn instant d'infini qui fait un bruit d'abeille,\nUne communion ayant un goût de fleur,\nUne façon d'un peu se respirer le cœur,\nEt d'un peu se goûter, au bord des lèvres, l'âme !",
         "chirpUrl": "./audio/cyrano_chirp/dec1e670f3f8603cf9a9.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/6d844068bc4f1245e0bc.mp3",
@@ -58,7 +58,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Taisez-vous !",
+        "text": "Taisez-vous !",
         "chirpUrl": "./audio/cyrano_chirp/12936b612f004cf13fcb.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/de2a50a74d48c75848d1.mp3",
@@ -67,7 +67,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Un baiser, c'est si noble, Madame, Que la reine de France, au plus heureux des lords, En a laissé prendre un, la reine même !",
+        "text": "Un baiser, c'est si noble, Madame,\nQue la reine de France, au plus heureux des lords,\nEn a laissé prendre un, la reine même !",
         "chirpUrl": "./audio/cyrano_chirp/0387919c219e2bc96ca1.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/41515801130f02653a4c.mp3",
@@ -76,7 +76,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Alors !",
+        "text": "Alors !",
         "chirpUrl": "./audio/cyrano_chirp/16734e746676efe40231.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/e028414196c4acb92eec.mp3",
@@ -85,7 +85,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "J'eus comme Buckingham des souffrances muettes, J'adore comme lui la reine que vous êtes, Comme lui je suis triste et fidèle...",
+        "text": "J'eus comme Buckingham des souffrances muettes,\nJ'adore comme lui la reine que vous êtes,\nComme lui je suis triste et fidèle...",
         "chirpUrl": "./audio/cyrano_chirp/b2cbc3dcaf7724c70846.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/b434a349184027f30a6e.mp3",
@@ -94,7 +94,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Et tu es Beau comme lui !",
+        "text": "Et tu es\nBeau comme lui !",
         "chirpUrl": "./audio/cyrano_chirp/503fefd5e2d008d71c2d.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/2e7275d97144a83a8aa1.mp3",
@@ -103,7 +103,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "C'est vrai, je suis beau, j'oubliais !",
+        "text": "C'est vrai, je suis beau, j'oubliais !",
         "chirpUrl": "./audio/cyrano_chirp/8e87082a055786eb400f.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/b0dba2f60827b410a361.mp3",
@@ -112,7 +112,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Eh bien ! Montez cueillir cette fleur sans pareille...",
+        "text": "Eh bien ! Montez cueillir cette fleur sans pareille...",
         "chirpUrl": "./audio/cyrano_chirp/837f818edfb56fe733f2.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/cc9e7286a41787223ea6.mp3",
@@ -121,7 +121,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Monte !",
+        "text": "Monte !",
         "chirpUrl": "./audio/cyrano_chirp/937a4951d7ca5ee6130a.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/5873804e5efd7a894b84.mp3",
@@ -130,7 +130,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Ce goût de coeur...",
+        "text": "Ce goût de cœur...",
         "chirpUrl": "./audio/cyrano_chirp/74dc79e10d8ce3de2f9d.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/71bb5b782ae056e965d4.mp3",
@@ -139,7 +139,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Monte !",
+        "text": "Monte !",
         "chirpUrl": "./audio/cyrano_chirp/937a4951d7ca5ee6130a.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/5873804e5efd7a894b84.mp3",
@@ -157,7 +157,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Monte !",
+        "text": "Monte !",
         "chirpUrl": "./audio/cyrano_chirp/937a4951d7ca5ee6130a.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/5873804e5efd7a894b84.mp3",
@@ -166,7 +166,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CHRISTIAN",
-        "text": "Mais il me semble à présent que c'est mal !",
+        "text": "Mais il me semble à présent que c'est mal !",
         "chirpUrl": "./audio/cyrano_chirp/ab036387c3153837b5d4.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Orus",
         "azureUrl": "./audio/cyrano_azure/8db7384cc3a502fc216f.mp3",
@@ -175,7 +175,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Cet instant d'infini !...",
+        "text": "Cet instant d'infini !...",
         "chirpUrl": "./audio/cyrano_chirp/94a4faeddbe8863adf9f.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/f9d6d2a25a83c32b9f8e.mp3",
@@ -184,7 +184,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Monte donc, animal !",
+        "text": "Monte donc, animal !",
         "chirpUrl": "./audio/cyrano_chirp/ed28a6de195bbfc371f7.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/9a0599f663158bfc9bfb.mp3",
@@ -198,7 +198,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CHRISTIAN",
-        "text": "Ah ! Roxane !",
+        "text": "Ah ! Roxane !",
         "chirpUrl": "./audio/cyrano_chirp/18a2b106c27b81d0f992.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Orus",
         "azureUrl": "./audio/cyrano_azure/cc1d5972fc959a2b5982.mp3",
@@ -212,7 +212,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Aïe ! Au coeur, quel pincement bizarre ! - Baiser, festin d'amour dont je suis le Lazare ! Il me vient de cette ombre une miette de toi, - Mais oui, je sens un peu mon coeur qui te reçoit, Puisque sur cette lèvre où Roxane se leurre Elle baise les mots que j'ai dits tout à l'heure !",
+        "text": "Aïe ! Au cœur, quel pincement bizarre !\n- Baiser, festin d'amour dont je suis le Lazare !\nIl me vient de cette ombre une miette de toi, -\nMais oui, je sens un peu mon cœur qui te reçoit,\nPuisque sur cette lèvre où Roxane se leurre\nElle baise les mots que j'ai dits tout à l'heure !",
         "chirpUrl": "./audio/cyrano_chirp/f11ca524ec960207cc70.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/bb1ff0517ac1180175a9.mp3",
@@ -226,7 +226,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Un air triste, un air gai : le capucin !",
+        "text": "Un air triste, un air gai : le capucin !",
         "chirpUrl": "./audio/cyrano_chirp/530a95d06e85ac9a2288.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/ecbdbd34c9c1cdee5689.mp3",
@@ -240,7 +240,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Holà !",
+        "text": "Holà !",
         "chirpUrl": "./audio/cyrano_chirp/e46ddf92f372cdf2c539.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/2461c18a1cb7b7deed0e.mp3",
@@ -249,7 +249,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Qu'est-ce ?",
+        "text": "Qu'est-ce ?",
         "chirpUrl": "./audio/cyrano_chirp/84ceaae5ff56123fb00a.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/5ec012258260a8c30b6f.mp3",
@@ -258,7 +258,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Moi. Je passai... Christian est encor là ?",
+        "text": "Moi. Je passai... Christian est encor là ?",
         "chirpUrl": "./audio/cyrano_chirp/f7bc7335c634728220da.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/b0099cc9fab31c02213e.mp3",
@@ -267,7 +267,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CHRISTIAN",
-        "text": "Tiens, Cyrano !",
+        "text": "Tiens, Cyrano !",
         "chirpUrl": "./audio/cyrano_chirp/28b69fec0301b610d9c0.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Orus",
         "azureUrl": "./audio/cyrano_azure/667d2bff5d5ec77e7ae1.mp3",
@@ -276,7 +276,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Bonjour, cousin !",
+        "text": "Bonjour, cousin !",
         "chirpUrl": "./audio/cyrano_chirp/5324cd578ece830e5d1c.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/e29ab039007863d0c81a.mp3",
@@ -285,7 +285,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CYRANO",
-        "text": "Bonjour, cousine !",
+        "text": "Bonjour, cousine !",
         "chirpUrl": "./audio/cyrano_chirp/a32d8fec1fe73d329802.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Charon",
         "azureUrl": "./audio/cyrano_azure/ac5d512dbaee3a4abf80.mp3",
@@ -294,7 +294,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "ROXANE",
-        "text": "Je descends !",
+        "text": "Je descends !",
         "chirpUrl": "./audio/cyrano_chirp/fb1d0aa07ddc57f64272.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Leda",
         "azureUrl": "./audio/cyrano_azure/e140a625548a8b5f6df6.mp3",
@@ -308,7 +308,7 @@
       {
         "type": "DIALOGUE",
         "speaker": "CHRISTIAN",
-        "text": "Oh ! Encor !",
+        "text": "Oh ! Encor !",
         "chirpUrl": "./audio/cyrano_chirp/d3883f85b0479b65e514.mp3",
         "chirpVoice": "fr-FR-Chirp3-HD-Orus",
         "azureUrl": "./audio/cyrano_azure/f3b898f37d5ea3b28e92.mp3",
