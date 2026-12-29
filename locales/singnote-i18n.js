@@ -91,7 +91,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Coming soon<br /><strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./SingNote-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive anywhere and run the executable (or <code>install.sh</code> for GTK/WebKit and a menu shortcut).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Coming soon<br /><strong>Windows:</strong> Install via Microsoft Store (recommended, automatic updates, no warning) or download the <code>.exe</code> installer (if SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>).<br /><strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./SingNote-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive anywhere and run the executable (or <code>install.sh</code> for GTK/WebKit and a menu shortcut).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Screenshots",
     "cap1": "1. Import songs & synced lyrics",
     "cap2": "2. Songs & takes library",
@@ -112,7 +112,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Built-in mic recorder & .singnote transfer: record and remix your takes over the instrumental, and export/import .singnote files (Light or Complete) to move your songs across devices",
     "inc6": "On PC (Windows, Linux, macOS only): also import by recording PC system audio or from a web link (video or audio), and fix any timing issue in one click (Fine-tune syllables, Resync from scratch, Previous versions)",
-    "incNote": "Auto-sync works well on most studio tracks; on live recordings or videos with long intros, built-in adjustment tools let you realign lyrics in one click — or simply try another version of the song."
+    "incNote": "Auto-sync works well on most studio tracks; on live recordings or videos with long intros, built-in adjustment tools let you realign lyrics in one click — or simply try another version of the song.",
+    "btnWinStore": "Microsoft Store"
   },
   "fr": {
     "pageTitle": "SingNote — Karaoké · Séparation vocale et paroles .lrc",
@@ -127,7 +128,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 Mo)",
     "btnLinuxDeb": "Linux (.deb · 1019 Mo)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 Mo)",
-    "stepNote": "<strong>Android:</strong> Bientôt disponible<br /><strong>Windows :</strong> Si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>.<br /><strong>Linux :</strong> Installez le <code>.deb</code> avec <code>sudo apt install ./SingNote-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable (ou <code>install.sh</code> pour GTK/WebKit et un raccourci menu).<br /><strong>macOS :</strong> ouvrez le <code>.dmg</code>, glissez dans Applications, puis double-cliquez une fois sur l'app (un avertissement de sécurité s'affiche — cliquez sur <em>OK</em>). Allez ensuite dans <em>Réglages Système → Confidentialité et sécurité → Ouvrir quand même</em>.",
+    "stepNote": "<strong>Android:</strong> Bientôt disponible<br /><strong>Windows :</strong> Installez via le Microsoft Store (recommandé, mises à jour automatiques, sans alerte) ou téléchargez l'installateur <code>.exe</code> (si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>).<br /><strong>Linux :</strong> Installez le <code>.deb</code> avec <code>sudo apt install ./SingNote-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable (ou <code>install.sh</code> pour GTK/WebKit et un raccourci menu).<br /><strong>macOS :</strong> ouvrez le <code>.dmg</code>, glissez dans Applications, puis double-cliquez une fois sur l'app (un avertissement de sécurité s'affiche — cliquez sur <em>OK</em>). Allez ensuite dans <em>Réglages Système → Confidentialité et sécurité → Ouvrir quand même</em>.",
     "secScreenshots": "Captures d'écran",
     "cap1": "1. Importer des chansons & paroles synchronisées",
     "cap2": "2. Bibliothèque de chansons et prises",
@@ -148,7 +149,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 Mo)",
     "inc5": "Enregistreur micro intégré & transfert .singnote : enregistrez et remixez vos prises sur l'instrumental, et exportez/importez des fichiers .singnote (Léger ou Complet) pour transférer vos chansons",
     "inc6": "Sur PC (Windows, Linux, macOS uniquement) : importez aussi en enregistrant le son du PC ou depuis un lien web (vidéo ou audio), et réparez tout décalage en un clic (Affiner les syllabes, Tout resynchroniser, Versions précédentes)",
-    "incNote": "L'alignement automatique fonctionne sur la grande majorité des titres studio ; sur un enregistrement live ou une longue intro, les outils intégrés permettent de recaler les paroles en un clic — ou d'essayer une autre version du morceau."
+    "incNote": "L'alignement automatique fonctionne sur la grande majorité des titres studio ; sur un enregistrement live ou une longue intro, les outils intégrés permettent de recaler les paroles en un clic — ou d'essayer une autre version du morceau.",
+    "btnWinStore": "Microsoft Store"
   },
   "ko": {
     "pageTitle": "SingNote — 노래방 · 보컬 분리 및 .lrc 가사 동기화",
@@ -163,7 +165,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> 출시 예정<br /><strong>Windows:</strong> SmartScreen 경고가 나타나면 <em>추가 정보</em> → <em>실행</em>을 클릭하세요.<br /><strong>Linux:</strong> <code>sudo apt install ./SingNote-linux-x64.deb</code>로 설치하거나 <code>.tar.gz</code> 압축을 풀어 실행하세요(또는 <code>install.sh</code> 실행).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> 출시 예정<br /><strong>Windows:</strong> Microsoft Store — SmartScreen 경고가 나타나면 <em>추가 정보</em> → <em>실행</em>을 클릭하세요.<br /><strong>Linux:</strong> <code>sudo apt install ./SingNote-linux-x64.deb</code>로 설치하거나 <code>.tar.gz</code> 압축을 풀어 실행하세요(또는 <code>install.sh</code> 실행).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "스크린샷",
     "cap1": "1. 노래 가져오기 및 가사 동기화",
     "cap2": "2. 노래 및 녹음 라이브러리",
@@ -184,7 +186,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "내장 마이크 녹음기 & .singnote 전송: 반주 위에 목소리를 녹음·리믹스하고, .singnote 파일(가벼운/전체)을 내보내고 가져와 기기 간 노래 이동",
     "inc6": "PC 전용 (Windows, Linux, macOS): PC 시스템 오디오 녹음이나 웹 링크(동영상 또는 오디오)로도 가져올 수 있으며, 원클릭으로 싱크 복구(음절 미세 조정, 처음부터 다시 정렬, 이전 버전)",
-    "incNote": "자동 동기화는 대부분의 스튜디오 음원에서 잘 작동하며, 라이브 영상이나 긴 인트로에서는 내장 보정 도구로 원클릭 재정렬하거나 다른 버전을 시도해 볼 수 있습니다."
+    "incNote": "자동 동기화는 대부분의 스튜디오 음원에서 잘 작동하며, 라이브 영상이나 긴 인트로에서는 내장 보정 도구로 원클릭 재정렬하거나 다른 버전을 시도해 볼 수 있습니다.",
+    "btnWinStore": "Microsoft Store"
   },
   "es": {
     "pageTitle": "SingNote — Karaoke · Separación vocal y letras .lrc",
@@ -199,7 +202,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Próximamente<br /><strong>Windows:</strong> Si aparece SmartScreen, haz clic en <em>Más información</em> → <em>Ejecutar de todas formas</em>.<br /><strong>Linux:</strong> Instala el <code>.deb</code> con <code>sudo apt install ./SingNote-linux-x64.deb</code>, o extrae <code>.tar.gz</code> y ejecuta el programa (o <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Próximamente<br /><strong>Windows:</strong> Instala desde Microsoft Store (recomendado, actualizaciones automáticas, sin aviso) o descarga el instalador <code>.exe</code> (si aparece SmartScreen, haz clic en <em>Más información</em> → <em>Ejecutar de todas formas</em>).<br /><strong>Linux:</strong> Instala el <code>.deb</code> con <code>sudo apt install ./SingNote-linux-x64.deb</code>, o extrae <code>.tar.gz</code> y ejecuta el programa (o <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Capturas de pantalla",
     "cap1": "1. Importar canciones y letras sincronizadas",
     "cap2": "2. Biblioteca de canciones y tomas",
@@ -220,7 +223,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Grabadora de micrófono y transferencia .singnote: graba y remezcla tus tomas sobre el instrumental, y exporta/importa archivos .singnote (Ligero o Completo) entre dispositivos",
     "inc6": "Solo en PC (Windows, Linux, macOS): importa también grabando el audio del PC o desde un enlace web (video o audio), y corrige cualquier desfase en un clic (Ajustar sílabas, Resincronizar desde cero, Versiones anteriores)",
-    "incNote": "La sincronización automática funciona muy bien en la mayoría de temas de estudio; en grabaciones en vivo o intros largas, las herramientas integradas permiten realinear en un clic o probar otra versión."
+    "incNote": "La sincronización automática funciona muy bien en la mayoría de temas de estudio; en grabaciones en vivo o intros largas, las herramientas integradas permiten realinear en un clic o probar otra versión.",
+    "btnWinStore": "Microsoft Store"
   },
   "pt": {
     "pageTitle": "SingNote — Karaokê · Separação vocal e letras .lrc",
@@ -235,7 +239,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Em breve<br /><strong>Windows:</strong> Se o SmartScreen aparecer, clique em <em>Mais informações</em> → <em>Executar assim mesmo</em>.<br /><strong>Linux:</strong> Instale o <code>.deb</code> com <code>sudo apt install ./SingNote-linux-x64.deb</code> ou extraia o <code>.tar.gz</code> e execute o programa (ou <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Em breve<br /><strong>Windows:</strong> Instale pela Microsoft Store (recomendado, atualizações automáticas, sem aviso) ou baixe o instalador <code>.exe</code> (se o SmartScreen aparecer, clique em <em>Mais informações</em> → <em>Executar assim mesmo</em>).<br /><strong>Linux:</strong> Instale o <code>.deb</code> com <code>sudo apt install ./SingNote-linux-x64.deb</code> ou extraia o <code>.tar.gz</code> e execute o programa (ou <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Capturas de tela",
     "cap1": "1. Importar músicas e letras sincronizadas",
     "cap2": "2. Biblioteca de músicas e gravações",
@@ -256,7 +260,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Gravador de microfone e transferência .singnote: grave e remixe suas vozes sobre o instrumental, e exporte/importe arquivos .singnote (Leve ou Completo) entre dispositivos",
     "inc6": "Apenas no PC (Windows, Linux, macOS): importe também gravando o áudio do PC ou por um link da web (vídeo ou áudio), e corrija qualquer atraso em um clique (Ajustar sílabas, Ressincronizar do zero, Versões anteriores)",
-    "incNote": "A sincronização automática funciona muito bem na maioria das faixas de estúdio; em gravações ao vivo ou intros longas, as ferramentas integradas permitem realinhar em um clique ou testar outra versão."
+    "incNote": "A sincronização automática funciona muito bem na maioria das faixas de estúdio; em gravações ao vivo ou intros longas, as ferramentas integradas permitem realinhar em um clique ou testar outra versão.",
+    "btnWinStore": "Microsoft Store"
   },
   "de": {
     "pageTitle": "SingNote — Karaoke · Stimmentrennung & .lrc-Texte",
@@ -271,7 +276,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Demnächst<br /><strong>Windows:</strong> Falls SmartScreen erscheint, klicke auf <em>Weitere Informationen</em> → <em>Trotzdem ausführen</em>.<br /><strong>Linux:</strong> Installiere das <code>.deb</code> mit <code>sudo apt install ./SingNote-linux-x64.deb</code> oder entpacke <code>.tar.gz</code> und starte die Datei (oder <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Demnächst<br /><strong>Windows:</strong> Über den Microsoft Store installieren (empfohlen, automatische Updates, ohne Warnung) oder den <code>.exe</code>-Installer laden (bei SmartScreen: <em>Weitere Informationen</em> → <em>Trotzdem ausführen</em>).<br /><strong>Linux:</strong> Installiere das <code>.deb</code> mit <code>sudo apt install ./SingNote-linux-x64.deb</code> oder entpacke <code>.tar.gz</code> und starte die Datei (oder <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Screenshots",
     "cap1": "1. Songs & synchronisierte Texte importieren",
     "cap2": "2. Song- & Aufnahmen-Bibliothek",
@@ -292,7 +297,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Integrierter Mikrofon-Rekorder & .singnote-Transfer: Aufnahmen über das Instrumental abmischen und .singnote-Dateien (Leicht oder Komplett) zwischen Geräten übertragen",
     "inc6": "Nur auf PC (Windows, Linux, macOS): importiere auch per PC-Systemaudio-Aufnahme oder Weblink (Video oder Audio) und behebe jedes Timing-Problem mit einem Klick (Silben feinjustieren, Neu synchronisieren, Frühere Versionen)",
-    "incNote": "Die automatische Synchronisation funktioniert bei den meisten Studiotracks sehr gut; bei Live-Aufnahmen oder langen Intros helfen die integrierten Werkzeuge mit einem Klick."
+    "incNote": "Die automatische Synchronisation funktioniert bei den meisten Studiotracks sehr gut; bei Live-Aufnahmen oder langen Intros helfen die integrierten Werkzeuge mit einem Klick.",
+    "btnWinStore": "Microsoft Store"
   },
   "it": {
     "pageTitle": "SingNote — Karaoke · Separazione vocale e testi .lrc",
@@ -307,7 +313,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Prossimamente<br /><strong>Windows:</strong> Se appare SmartScreen, clicca su <em>Ulteriori informazioni</em> → <em>Esegui comunque</em>.<br /><strong>Linux:</strong> Installa il <code>.deb</code> con <code>sudo apt install ./SingNote-linux-x64.deb</code>, oppure estrai <code>.tar.gz</code> e avvia l'eseguibile (o <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Prossimamente<br /><strong>Windows:</strong> Installa da Microsoft Store (consigliato, aggiornamenti automatici, senza avvisi) o scarica l'installer <code>.exe</code> (se appare SmartScreen, clicca su <em>Ulteriori informazioni</em> → <em>Esegui comunque</em>).<br /><strong>Linux:</strong> Installa il <code>.deb</code> con <code>sudo apt install ./SingNote-linux-x64.deb</code>, oppure estrai <code>.tar.gz</code> e avvia l'eseguibile (o <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Screenshot",
     "cap1": "1. Importa brani e testi sincronizzati",
     "cap2": "2. Libreria di brani e registrazioni",
@@ -328,7 +334,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Registratore microfono e trasferimento .singnote: registra e remixa la voce sulla base strumentale ed esporta/importa file .singnote (Leggero o Completo) tra dispositivi",
     "inc6": "Solo su PC (Windows, Linux, macOS): importa anche registrando l'audio del PC o da un link web (video o audio), e correggi ogni sfasamento in un clic (Affina sillabe, Risincronizza da zero, Versioni precedenti)",
-    "incNote": "La sincronizzazione automatica funziona bene sulla maggior parte dei brani in studio; su live o lunghe intro puoi riallineare in un clic o provare un'altra versione."
+    "incNote": "La sincronizzazione automatica funziona bene sulla maggior parte dei brani in studio; su live o lunghe intro puoi riallineare in un clic o provare un'altra versione.",
+    "btnWinStore": "Microsoft Store"
   },
   "ru": {
     "pageTitle": "SingNote — Караоке · Отделение вокала и тексты .lrc",
@@ -343,7 +350,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 МБ)",
     "btnLinuxDeb": "Linux (.deb · 1019 МБ)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 МБ)",
-    "stepNote": "<strong>Android:</strong> Скоро<br /><strong>Windows:</strong> Если появится SmartScreen, нажмите <em>Подробнее</em> → <em>Выполнить в любом случае</em>.<br /><strong>Linux:</strong> Установите <code>.deb</code> командой <code>sudo apt install ./SingNote-linux-x64.deb</code> или распакуйте <code>.tar.gz</code> и запустите файл (или <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Скоро<br /><strong>Windows:</strong> Microsoft Store — Если появится SmartScreen, нажмите <em>Подробнее</em> → <em>Выполнить в любом случае</em>.<br /><strong>Linux:</strong> Установите <code>.deb</code> командой <code>sudo apt install ./SingNote-linux-x64.deb</code> или распакуйте <code>.tar.gz</code> и запустите файл (или <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Скриншоты",
     "cap1": "1. Импорт песен и синхронизированных текстов",
     "cap2": "2. Библиотека песен и записей",
@@ -364,7 +371,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Встроенный диктофон и перенос .singnote: записывайте и микшируйте голос с минусовкой, а также экспортируйте/импортируйте файлы .singnote (Лёгкий или Полный) между устройствами",
     "inc6": "Только на ПК (Windows, Linux, macOS): также импорт через запись звука ПК или веб-ссылку (видео или аудио) и исправление тайминга в один клик",
-    "incNote": "Автосинхронизация отлично работает на большинстве студийных треков; для лайвов или длинных вступлений можно пересинхронизировать текст в один клик."
+    "incNote": "Автосинхронизация отлично работает на большинстве студийных треков; для лайвов или длинных вступлений можно пересинхронизировать текст в один клик.",
+    "btnWinStore": "Microsoft Store"
   },
   "ja": {
     "pageTitle": "SingNote — カラオケ · ボーカル分離＆同期 .lrc 歌詞",
@@ -379,7 +387,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> 近日公開<br /><strong>Windows：</strong>SmartScreenが表示された場合は、<em>詳細情報</em> → <em>実行</em>をクリックしてください。<br /><strong>Linux：</strong><code>sudo apt install ./SingNote-linux-x64.deb</code> でインストールするか、<code>.tar.gz</code> を展開して実行してください（または <code>install.sh</code>）。<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> 近日公開<br /><strong>Windows:</strong> Microsoft Store — <strong>Windows：</strong>SmartScreenが表示された場合は、<em>詳細情報</em> → <em>実行</em>をクリックしてください。<br /><strong>Linux：</strong><code>sudo apt install ./SingNote-linux-x64.deb</code> でインストールするか、<code>.tar.gz</code> を展開して実行してください（または <code>install.sh</code>）。<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "スクリーンショット",
     "cap1": "1. 曲と同期歌詞のインポート",
     "cap2": "2. 曲と録音のライブラリ",
@@ -400,7 +408,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "内蔵マイク録音＆.singnote転送：伴奏に合わせて録音・リミックスし、.singnoteファイル（軽量版 / 完全版）を書き出して別端末へ移行",
     "inc6": "PC版限定（Windows、Linux、macOS）：PC音声の録音やWebリンク（動画・音声）からの取り込みにも対応し、ワンクリックでずれを修復（音節の微調整、最初から再同期、以前のバージョン）",
-    "incNote": "自動同期はほとんどのスタジオ音源で高精度に動作します。ライブ音源や長いイントロがある場合は、内蔵ツールでワンクリック調整するか別バージョンをお試しください。"
+    "incNote": "自動同期はほとんどのスタジオ音源で高精度に動作します。ライブ音源や長いイントロがある場合は、内蔵ツールでワンクリック調整するか別バージョンをお試しください。",
+    "btnWinStore": "Microsoft Store"
   },
   "zh-Hans": {
     "pageTitle": "SingNote — 卡拉OK · 人声分离与同步 .lrc 歌词",
@@ -415,7 +424,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> 即将推出<br /><strong>Windows：</strong>若出现 SmartScreen 提示，点击<em>更多信息</em> → <em>仍要运行</em>。<br /><strong>Linux：</strong>使用 <code>sudo apt install ./SingNote-linux-x64.deb</code> 安装，或解压 <code>.tar.gz</code> 运行可执行文件（或运行 <code>install.sh</code>）。<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> 即将推出<br /><strong>Windows:</strong> Microsoft Store — <strong>Windows：</strong>若出现 SmartScreen 提示，点击<em>更多信息</em> → <em>仍要运行</em>。<br /><strong>Linux：</strong>使用 <code>sudo apt install ./SingNote-linux-x64.deb</code> 安装，或解压 <code>.tar.gz</code> 运行可执行文件（或运行 <code>install.sh</code>）。<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "应用截图",
     "cap1": "1. 导入歌曲与同步歌词",
     "cap2": "2. 歌曲与录音库",
@@ -436,7 +445,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "内置麦克风录音与 .singnote 传输：录制并与伴奏混音，导出/导入 .singnote 文件（轻量版或完整版）以便跨设备迁移歌曲",
     "inc6": "仅限 PC 端（Windows、Linux、macOS）：还支持录制电脑系统声音或粘贴网页链接（视频或音频）导入，一键修复任何时间轴偏差（微调音节、从头重新同步、历史版本）",
-    "incNote": "自动同步适用于绝大多数录音室歌曲；遇到现场版或超长前奏时，可用内置工具一键重新对齐，或尝试其他版本。"
+    "incNote": "自动同步适用于绝大多数录音室歌曲；遇到现场版或超长前奏时，可用内置工具一键重新对齐，或尝试其他版本。",
+    "btnWinStore": "Microsoft Store"
   },
   "zh-Hant": {
     "pageTitle": "SingNote — 卡拉OK · 人聲分離與同步 .lrc 歌詞",
@@ -451,7 +461,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> 即將推出<br /><strong>Windows：</strong>若出現 SmartScreen 提示，請點選<em>其他資訊</em> → <em>仍要執行</em>。<br /><strong>Linux：</strong>使用 <code>sudo apt install ./SingNote-linux-x64.deb</code> 安裝，或解壓縮 <code>.tar.gz</code> 執行檔案（或 <code>install.sh</code>）。<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> 即將推出<br /><strong>Windows:</strong> Microsoft Store — <strong>Windows：</strong>若出現 SmartScreen 提示，請點選<em>其他資訊</em> → <em>仍要執行</em>。<br /><strong>Linux：</strong>使用 <code>sudo apt install ./SingNote-linux-x64.deb</code> 安裝，或解壓縮 <code>.tar.gz</code> 執行檔案（或 <code>install.sh</code>）。<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "應用程式截圖",
     "cap1": "1. 匯入歌曲與同步歌詞",
     "cap2": "2. 歌曲與錄音庫",
@@ -472,7 +482,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "內建麥克風錄音與 .singnote 傳輸：錄製並與伴奏混音，匯出/匯入 .singnote 檔案（輕量版或完整版）以便跨裝置遷移歌曲",
     "inc6": "僅限 PC 版（Windows、Linux、macOS）：亦支援錄製電腦系統音訊或貼上網頁連結（影片或音訊）匯入，一鍵修復任何時間軸偏差（微調音節、從頭重新同步、先前版本）",
-    "incNote": "自動同步適用於絕大多數錄音室歌曲；遇到現場版或超長前奏時，可用內建工具一鍵重新對齊，或嘗試其他版本。"
+    "incNote": "自動同步適用於絕大多數錄音室歌曲；遇到現場版或超長前奏時，可用內建工具一鍵重新對齊，或嘗試其他版本。",
+    "btnWinStore": "Microsoft Store"
   },
   "hi": {
     "pageTitle": "SingNote — कराओके · वोकल सेपरेशन और सिंक्ड .lrc बोल",
@@ -487,7 +498,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> जल्द आ रहा है<br /><strong>Windows:</strong> SmartScreen दिखने पर <em>More info</em> → <em>Run anyway</em> चुनें।<br /><strong>Linux:</strong> <code>sudo apt install ./SingNote-linux-x64.deb</code> से इंस्टॉल करें या <code>.tar.gz</code> निकालकर चलाएँ (या <code>install.sh</code>)।<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> जल्द आ रहा है<br /><strong>Windows:</strong> Microsoft Store — SmartScreen दिखने पर <em>More info</em> → <em>Run anyway</em> चुनें।<br /><strong>Linux:</strong> <code>sudo apt install ./SingNote-linux-x64.deb</code> से इंस्टॉल करें या <code>.tar.gz</code> निकालकर चलाएँ (या <code>install.sh</code>)।<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "स्क्रीनशॉट",
     "cap1": "1. गाने और सिंक किए गए बोल आयात करें",
     "cap2": "2. गाने और रिकॉर्डिंग लाइब्रेरी",
@@ -508,7 +519,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "बिल्ट-इन माइक रिकॉर्डर और .singnote ट्रांसफ़र: इंस्ट्रूमेंटल पर अपनी आवाज़ रिकॉर्ड व रीमिक्स करें, और डिवाइसों के बीच गाने ले जाने के लिए .singnote फ़ाइलें (हल्का या पूर्ण) एक्सपोर्ट/इम्पोर्ट करें",
     "inc6": "केवल PC पर (Windows, Linux, macOS): PC सिस्टम ऑडियो रिकॉर्ड करके या वेब लिंक (वीडियो या ऑडियो) से भी आयात करें, और एक क्लिक में टाइमिंग ठीक करें",
-    "incNote": "ऑटो-सिंक अधिकांश स्टूडियो ट्रैक पर बेहतरीन काम करता है; लाइव या लंबे इंट्रो वाले गानों में आप एक क्लिक में फिर से सिंक कर सकते हैं।"
+    "incNote": "ऑटो-सिंक अधिकांश स्टूडियो ट्रैक पर बेहतरीन काम करता है; लाइव या लंबे इंट्रो वाले गानों में आप एक क्लिक में फिर से सिंक कर सकते हैं।",
+    "btnWinStore": "Microsoft Store"
   },
   "id": {
     "pageTitle": "SingNote — Karaoke · Pemisahan Vokal & Lirik .lrc",
@@ -523,7 +535,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Segera hadir<br /><strong>Windows:</strong> Jika SmartScreen muncul, klik <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Pasang <code>.deb</code> dengan <code>sudo apt install ./SingNote-linux-x64.deb</code>, atau ekstrak <code>.tar.gz</code> dan jalankan aplikasinya (atau <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Segera hadir<br /><strong>Windows:</strong> Microsoft Store — Jika SmartScreen muncul, klik <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Pasang <code>.deb</code> dengan <code>sudo apt install ./SingNote-linux-x64.deb</code>, atau ekstrak <code>.tar.gz</code> dan jalankan aplikasinya (atau <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Tangkapan layar",
     "cap1": "1. Impor lagu & lirik tersinkronisasi",
     "cap2": "2. Perpustakaan lagu & rekaman",
@@ -544,7 +556,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Perekam mikrofon & transfer .singnote: rekam dan remix suara Anda di atas instrumental, lalu ekspor/impor file .singnote (Ringan atau Lengkap) antar perangkat",
     "inc6": "Khusus PC (Windows, Linux, macOS): impor juga dengan merekam audio sistem PC atau dari tautan web (video atau audio), dan perbaiki sinkronisasi dalam satu klik",
-    "incNote": "Sinkronisasi otomatis bekerja sangat baik pada sebagian besar lagu studio; pada rekaman live atau intro panjang, Anda dapat menyelaraskan ulang dalam satu klik."
+    "incNote": "Sinkronisasi otomatis bekerja sangat baik pada sebagian besar lagu studio; pada rekaman live atau intro panjang, Anda dapat menyelaraskan ulang dalam satu klik.",
+    "btnWinStore": "Microsoft Store"
   },
   "vi": {
     "pageTitle": "SingNote — Karaoke · Tách giọng & Lời .lrc đồng bộ",
@@ -559,7 +572,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Sắp ra mắt<br /><strong>Windows:</strong> Nếu SmartScreen xuất hiện, chọn <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Cài đặt <code>.deb</code> bằng <code>sudo apt install ./SingNote-linux-x64.deb</code>, hoặc giải nén <code>.tar.gz</code> và chạy tệp thực thi (hoặc <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Sắp ra mắt<br /><strong>Windows:</strong> Microsoft Store — Nếu SmartScreen xuất hiện, chọn <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Cài đặt <code>.deb</code> bằng <code>sudo apt install ./SingNote-linux-x64.deb</code>, hoặc giải nén <code>.tar.gz</code> và chạy tệp thực thi (hoặc <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Ảnh chụp màn hình",
     "cap1": "1. Nhập bài hát & lời đồng bộ",
     "cap2": "2. Thư viện bài hát & bản thu",
@@ -580,7 +593,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Trình ghi âm micro & chuyển file .singnote: thu âm và hòa âm giọng hát với nhạc nền, xuất/nhập tệp .singnote (Nhẹ hoặc Đầy đủ) để chuyển bài hát sang thiết bị khác",
     "inc6": "Chỉ có trên PC (Windows, Linux, macOS): hỗ trợ nhập bằng ghi âm thanh hệ thống PC hoặc liên kết web (video hoặc âm thanh), và sửa lệch nhịp chỉ bằng một nhấp",
-    "incNote": "Đồng bộ tự động hoạt động tốt trên hầu hết bản thu phòng thu; với bản live hoặc intro dài, công cụ tích hợp giúp căn lại chỉ với một nhấp."
+    "incNote": "Đồng bộ tự động hoạt động tốt trên hầu hết bản thu phòng thu; với bản live hoặc intro dài, công cụ tích hợp giúp căn lại chỉ với một nhấp.",
+    "btnWinStore": "Microsoft Store"
   },
   "th": {
     "pageTitle": "SingNote — คาราโอเกะ · แยกเสียงร้องและเนื้อเพลง .lrc",
@@ -595,7 +609,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> เร็วๆ นี้<br /><strong>Windows:</strong> หาก SmartScreen ขึ้น ให้คลิก <em>More info</em> → <em>Run anyway</em><br /><strong>Linux:</strong> ติดตั้ง <code>.deb</code> ด้วย <code>sudo apt install ./SingNote-linux-x64.deb</code> หรือแตกไฟล์ <code>.tar.gz</code> แล้วรันโปรแกรม (หรือ <code>install.sh</code>)<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> เร็วๆ นี้<br /><strong>Windows:</strong> Microsoft Store — หาก SmartScreen ขึ้น ให้คลิก <em>More info</em> → <em>Run anyway</em><br /><strong>Linux:</strong> ติดตั้ง <code>.deb</code> ด้วย <code>sudo apt install ./SingNote-linux-x64.deb</code> หรือแตกไฟล์ <code>.tar.gz</code> แล้วรันโปรแกรม (หรือ <code>install.sh</code>)<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "ภาพหน้าจอ",
     "cap1": "1. นำเข้าเพลงและเนื้อเพลงที่ซิงค์แล้ว",
     "cap2": "2. คลังเพลงและเสียงที่บันทึก",
@@ -616,7 +630,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "เครื่องอัดเสียงไมค์ในตัวและโอนย้าย .singnote: อัดเสียงและมิกซ์ทับดนตรี และส่งออก/นำเข้าไฟล์ .singnote (แบบเบาหรือแบบสมบูรณ์) เพื่อย้ายเพลงข้ามอุปกรณ์",
     "inc6": "เฉพาะบน PC (Windows, Linux, macOS): นำเข้าด้วยการบันทึกเสียงระบบ PC หรือจากลิงก์เว็บ (วิดีโอหรือเสียง) และแก้จังหวะคลาดเคลื่อนได้ในคลิกเดียว",
-    "incNote": "การซิงค์อัตโนมัติทำงานได้ดีกับเพลงสตูดิโอส่วนใหญ่ หากเป็นบันทึกสดหรืออินโทรยาว สามารถปรับจังหวะใหม่ได้ในคลิกเดียว"
+    "incNote": "การซิงค์อัตโนมัติทำงานได้ดีกับเพลงสตูดิโอส่วนใหญ่ หากเป็นบันทึกสดหรืออินโทรยาว สามารถปรับจังหวะใหม่ได้ในคลิกเดียว",
+    "btnWinStore": "Microsoft Store"
   },
   "uk": {
     "pageTitle": "SingNote — Караоке · Розділення вокалу та синхр. .lrc",
@@ -631,7 +646,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 МБ)",
     "btnLinuxDeb": "Linux (.deb · 1019 МБ)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 МБ)",
-    "stepNote": "<strong>Android:</strong> Незабаром<br /><strong>Windows:</strong> Якщо з'явиться SmartScreen, натисніть <em>Докладніше</em> → <em>Виконати в будь-якому разі</em>.<br /><strong>Linux:</strong> Встановіть <code>.deb</code> через <code>sudo apt install ./SingNote-linux-x64.deb</code> або розпакуйте <code>.tar.gz</code> і запустіть виконуваний файл (чи <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Незабаром<br /><strong>Windows:</strong> Microsoft Store — Якщо з'явиться SmartScreen, натисніть <em>Докладніше</em> → <em>Виконати в будь-якому разі</em>.<br /><strong>Linux:</strong> Встановіть <code>.deb</code> через <code>sudo apt install ./SingNote-linux-x64.deb</code> або розпакуйте <code>.tar.gz</code> і запустіть виконуваний файл (чи <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Скріншоти",
     "cap1": "1. Імпорт пісень і синхронізованих текстів",
     "cap2": "2. Бібліотека пісень і записів",
@@ -652,7 +667,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Вбудований диктофон і перенесення .singnote: записуйте й мікшуйте голос поверх мінусовки та експортуйте/імпортуйте файли .singnote (Легкий або Повний) між пристроями",
     "inc6": "Лише на ПК (Windows, Linux, macOS): також імпорт через запис системного звуку ПК або веблінк (відео чи аудіо) та виправлення таймінгу в один клік",
-    "incNote": "Автосинхронізація чудово працює на більшості студійних треків; для лайвів чи довгих вступів текст можна пересинхронізувати в один клік."
+    "incNote": "Автосинхронізація чудово працює на більшості студійних треків; для лайвів чи довгих вступів текст можна пересинхронізувати в один клік.",
+    "btnWinStore": "Microsoft Store"
   },
   "tr": {
     "pageTitle": "SingNote — Karaoke · Vokal Ayırma ve Senkron .lrc",
@@ -667,7 +683,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Yakında<br /><strong>Windows:</strong> SmartScreen görünürse <em>Ek bilgi</em> → <em>Yine de çalıştır</em>'a tıklayın.<br /><strong>Linux:</strong> <code>.deb</code> paketini <code>sudo apt install ./SingNote-linux-x64.deb</code> ile kurun veya <code>.tar.gz</code> arşivini çıkarıp çalıştırın (veya <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Yakında<br /><strong>Windows:</strong> Microsoft Store — SmartScreen görünürse <em>Ek bilgi</em> → <em>Yine de çalıştır</em>'a tıklayın.<br /><strong>Linux:</strong> <code>.deb</code> paketini <code>sudo apt install ./SingNote-linux-x64.deb</code> ile kurun veya <code>.tar.gz</code> arşivini çıkarıp çalıştırın (veya <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Ekran görüntüleri",
     "cap1": "1. Şarkıları ve senkronize sözleri içe aktar",
     "cap2": "2. Şarkılar ve kayıtlar kütüphanesi",
@@ -688,7 +704,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Dahili mikrofon kaydedici ve .singnote aktarımı: enstrümantal üzerine kayıt alıp miksleyin, şarkılarınızı cihazlar arasında taşımak için .singnote dosyalarını (Hafif veya Tam) dışa/içe aktarın",
     "inc6": "Yalnızca PC'de (Windows, Linux, macOS): PC sistem sesini kaydederek veya web bağlantısından (video veya ses) da içe aktarın ve tek tıkla yeniden senkronize edin",
-    "incNote": "Otomatik senkronizasyon çoğu stüdyo parçasında çok iyi çalışır; canlı kayıtlarda veya uzun introlarda tek tıkla yeniden hizalayabilirsiniz."
+    "incNote": "Otomatik senkronizasyon çoğu stüdyo parçasında çok iyi çalışır; canlı kayıtlarda veya uzun introlarda tek tıkla yeniden hizalayabilirsiniz.",
+    "btnWinStore": "Microsoft Store"
   },
   "pl": {
     "pageTitle": "SingNote — Karaoke · Separacja wokalu i teksty .lrc",
@@ -703,7 +720,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Wkrótce<br /><strong>Windows:</strong> Jeśli pojawi się SmartScreen, kliknij <em>Więcej informacji</em> → <em>Uruchom mimo to</em>.<br /><strong>Linux:</strong> Zainstaluj <code>.deb</code> poleceniem <code>sudo apt install ./SingNote-linux-x64.deb</code> lub rozpakuj <code>.tar.gz</code> i uruchom plik (lub <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Wkrótce<br /><strong>Windows:</strong> Microsoft Store — Jeśli pojawi się SmartScreen, kliknij <em>Więcej informacji</em> → <em>Uruchom mimo to</em>.<br /><strong>Linux:</strong> Zainstaluj <code>.deb</code> poleceniem <code>sudo apt install ./SingNote-linux-x64.deb</code> lub rozpakuj <code>.tar.gz</code> i uruchom plik (lub <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Zrzuty ekranu",
     "cap1": "1. Importuj utwory i zsynchronizowane teksty",
     "cap2": "2. Biblioteka utworów i nagrań",
@@ -724,7 +741,8 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Wbudowany rejestrator mikrofonowy i transfer .singnote: nagrywaj i miksuj głos na podkładzie oraz eksportuj/importuj pliki .singnote (Lekki lub Pełny) między urządzeniami",
     "inc6": "Tylko na PC (Windows, Linux, macOS): importuj też z nagrania dźwięku PC lub linku z sieci (wideo lub audio) i naprawiaj synchronizację jednym kliknięciem",
-    "incNote": "Automatyczna synchronizacja świetnie działa na większości nagrań studyjnych; w wersjach na żywo lub z długim intro możesz wyrównać tekst jednym kliknięciem."
+    "incNote": "Automatyczna synchronizacja świetnie działa na większości nagrań studyjnych; w wersjach na żywo lub z długim intro możesz wyrównać tekst jednym kliknięciem.",
+    "btnWinStore": "Microsoft Store"
   },
   "nl": {
     "pageTitle": "SingNote — Karaoke · Zangscheiding & gesynchroniseerde .lrc",
@@ -739,7 +757,7 @@ window.SINGNOTE_I18N = {
     "btnWin": "Windows (.exe · 1049 MB)",
     "btnLinuxDeb": "Linux (.deb · 1019 MB)",
     "btnLinuxTar": "Linux (.tar.gz · 1070 MB)",
-    "stepNote": "<strong>Android:</strong> Binnenkort<br /><strong>Windows:</strong> Als SmartScreen verschijnt, klik op <em>Meer informatie</em> → <em>Toch uitvoeren</em>.<br /><strong>Linux:</strong> Installeer het <code>.deb</code>-pakket met <code>sudo apt install ./SingNote-linux-x64.deb</code>, of pak <code>.tar.gz</code> uit en start het programma (of <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+    "stepNote": "<strong>Android:</strong> Binnenkort<br /><strong>Windows:</strong> Microsoft Store — Als SmartScreen verschijnt, klik op <em>Meer informatie</em> → <em>Toch uitvoeren</em>.<br /><strong>Linux:</strong> Installeer het <code>.deb</code>-pakket met <code>sudo apt install ./SingNote-linux-x64.deb</code>, of pak <code>.tar.gz</code> uit en start het programma (of <code>install.sh</code>).<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
     "secScreenshots": "Screenshots",
     "cap1": "1. Nummers & gesynchroniseerde teksten importeren",
     "cap2": "2. Bibliotheek met nummers en opnames",
@@ -760,6 +778,7 @@ window.SINGNOTE_I18N = {
     "btnMacX64": "macOS · Intel (.dmg · 575 MB)",
     "inc5": "Ingebouwde microfoonrecorder & .singnote-overdracht: neem je zang op, mix met de instrumentale track en exporteer/importeer .singnote-bestanden (Licht of Compleet) tussen apparaten",
     "inc6": "Alleen op pc (Windows, Linux, macOS): importeer ook via pc-systeemaudio of een weblink (video of audio) en herstel elke timingfout in één klik",
-    "incNote": "Automatische synchronisatie werkt goed op de meeste studionummers; bij live-opnames of lange intro's kun je met één klik opnieuw uitlijnen."
+    "incNote": "Automatische synchronisatie werkt goed op de meeste studionummers; bij live-opnames of lange intro's kun je met één klik opnieuw uitlijnen.",
+    "btnWinStore": "Microsoft Store"
   }
 };

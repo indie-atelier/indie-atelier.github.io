@@ -63,12 +63,13 @@
     } = opts || {};
 
     const plat = getPlatform(allowAndroid);
-    const allIds = ["btn-win", "btn-linux-deb", "btn-linux-tar", "btn-mac-arm64", "btn-mac-x64", "btn-android", "btn-android-soon"];
+    const hasWinStore = !!document.getElementById("btn-win-store");
+    const allIds = ["btn-win-store", "btn-win", "btn-linux-deb", "btn-linux-tar", "btn-mac-arm64", "btn-mac-x64", "btn-android", "btn-android-soon"];
     const visibleIds =
       plat === "android" ? ["btn-android", "btn-android-soon"] :
       plat === "linux" ? ["btn-linux-deb", "btn-linux-tar"] :
       plat === "mac" ? (macArch === "x64" ? ["btn-mac-x64", "btn-mac-arm64"] : ["btn-mac-arm64", "btn-mac-x64"]) :
-      ["btn-win"];
+      (hasWinStore ? ["btn-win-store", "btn-win"] : ["btn-win"]);
 
     allIds.forEach(id => {
       const el = document.getElementById(id);

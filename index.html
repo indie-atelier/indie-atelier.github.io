@@ -594,6 +594,9 @@
           <li data-i18n="snF3">4 modes audio, vitesse, boucle A-B, micro, export .singnote — et sur PC, import depuis un lien web (vidéo/audio) ou le son du PC</li>
         </ul>
         <div class="actions">
+          <a id="dl-store-singnote" class="btn btn-terracotta" href="https://apps.microsoft.com/store/detail/9NHW49B721Q2" style="display:none">
+            <span>Microsoft Store</span>
+          </a>
           <a id="dl-singnote" class="btn btn-terracotta" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-Setup.exe">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 1049 Mo)</span>
@@ -707,6 +710,7 @@
                x64: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-x64.dmg", sizeMb: 216 } }
       },
       singnote: {
+        winStore: { url: "https://apps.microsoft.com/store/detail/9NHW49B721Q2" },
         win: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-Setup.exe", ext: ".exe", sizeMb: 1049 },
         linux: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-linux-x64.deb", ext: ".deb", sizeMb: 1019, cmd: "sudo apt install ./SingNote-linux-x64.deb",
                  tar: { url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-linux-x64.tar.gz", sizeMb: 1070 } },
@@ -830,6 +834,7 @@
         const cfg = DOWNLOADS[app];
         const card = document.getElementById(app);
         const btn = document.getElementById("dl-" + app);
+        const storeBtn = document.getElementById("dl-store-" + app);
         const sNote = card ? card.querySelector(".smartscreen-note") : null;
         const lbox = document.getElementById("linuxbox-" + app);
         const mbox = document.getElementById("macbox-" + app);
@@ -837,6 +842,7 @@
 
         if (isMobileOs) {
           if (btn) btn.style.display = "none";
+          if (storeBtn) storeBtn.style.display = "none";
           if (sNote) sNote.style.display = "none";
           if (lbox) lbox.style.display = "none";
           if (mbox) mbox.style.display = "none";
@@ -860,6 +866,7 @@
             const unit = currentLang === "fr" ? "Mo" : "MB";
             const fmtSize = s => (typeof s === "string" && isNaN(Number(s))) ? s : `${s} ${unit}`;
             const links = [];
+            if (cfg.winStore) links.push(`<a href="${cfg.winStore.url}">Microsoft Store</a>`);
             if (cfg.win) links.push(`<a href="${cfg.win.url}">Windows (${cfg.win.ext} · ${fmtSize(cfg.win.sizeMb)})</a>`);
             if (cfg.linux) {
               links.push(`<a href="${cfg.linux.url}">Linux (.deb · ${fmtSize(cfg.linux.sizeMb)})</a>`);
@@ -881,6 +888,21 @@
         const primaryOs = cfg[visitorDesktopOs] ? visitorDesktopOs : "win";
         const primary = cfg[primaryOs];
 
+        if (storeBtn && cfg.winStore && primaryOs === "win") {
+          storeBtn.style.display = "inline-flex";
+          storeBtn.href = cfg.winStore.url;
+          if (btn) {
+            btn.classList.remove("btn-terracotta", "btn-teal", "btn-ochre");
+            btn.classList.add("btn-outline");
+          }
+        } else {
+          if (storeBtn) storeBtn.style.display = "none";
+          if (btn && app === "singnote") {
+            btn.classList.remove("btn-outline");
+            btn.classList.add("btn-terracotta");
+          }
+        }
+
         if (btn && primary) {
           btn.style.display = "";
           btn.href = primary.url;
@@ -888,7 +910,12 @@
           if (span) span.textContent = formatDlLabel(dict.dlPrimary, primaryOs, primary);
         }
 
-        if (sNote) sNote.style.display = primaryOs === "win" ? "" : "none";
+        if (sNote) {
+          sNote.style.display = primaryOs === "win" ? "" : "none";
+          if (primaryOs === "win" && cfg.winStore && dict.smartscreenNote) {
+            sNote.textContent = ".exe — " + dict.smartscreenNote;
+          }
+        }
         if (metaWrap) metaWrap.style.display = "";
 
         if (lbox) {
@@ -922,6 +949,20 @@
             altLink.href = secondary.url;
             altLink.textContent = formatDlLabel(dict.dlAlt, secondaryOs, secondary);
             altLink.style.display = "inline";
+            let storeAltEl = document.getElementById("alt-store-" + app);
+            if (primaryOs !== "win" && cfg.winStore) {
+              if (!storeAltEl) {
+                storeAltEl = document.createElement("a");
+                storeAltEl.id = "alt-store-" + app;
+                storeAltEl.style.marginLeft = "10px";
+                altLink.insertAdjacentElement("afterend", storeAltEl);
+              }
+              storeAltEl.href = cfg.winStore.url;
+              storeAltEl.textContent = "Microsoft Store";
+              storeAltEl.style.display = "inline";
+            } else if (storeAltEl) {
+              storeAltEl.style.display = "none";
+            }
             let tarEl = document.getElementById("alt-tar-" + app);
             if (secondaryOs === "linux") {
               if (!tarEl) {
