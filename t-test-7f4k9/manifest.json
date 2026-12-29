@@ -1,0 +1,10 @@
+{
+  "name": "Tiradia Web",
+  "short_name": "Tiradia",
+  "description": "Répétition de théâtre dans le navigateur (voix Microsoft Natural gratuites sous Edge).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF2E4",
+  "theme_color": "#B84A27",
+  "lang": "fr"
+}
