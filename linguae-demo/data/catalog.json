@@ -1,0 +1,70 @@
+{
+  "packs": [
+    {
+      "id": "english-travelers-v1",
+      "targetLang": "en",
+      "titleFr": "L'anglais en voyage (US)",
+      "titleEn": "English for travelers (US)",
+      "lessonCount": 10,
+      "vocabCount": 112,
+      "sentenceCount": 62,
+      "grammarCount": 10,
+      "file": "./data/packs/english-travelers-v1.json"
+    },
+    {
+      "id": "french-travelers-v1",
+      "targetLang": "fr",
+      "titleFr": "Le français en voyage",
+      "titleEn": "French for travelers",
+      "lessonCount": 10,
+      "vocabCount": 111,
+      "sentenceCount": 62,
+      "grammarCount": 20,
+      "file": "./data/packs/french-travelers-v1.json"
+    },
+    {
+      "id": "italian-travelers-v1",
+      "targetLang": "it",
+      "titleFr": "L'italien en voyage",
+      "titleEn": "Italian for travelers",
+      "lessonCount": 10,
+      "vocabCount": 114,
+      "sentenceCount": 62,
+      "grammarCount": 20,
+      "file": "./data/packs/italian-travelers-v1.json"
+    },
+    {
+      "id": "chinese-travelers-v1",
+      "targetLang": "zh",
+      "titleFr": "Le chinois (simplifié) en voyage",
+      "titleEn": "Chinese (Simplified) for travelers",
+      "lessonCount": 10,
+      "vocabCount": 110,
+      "sentenceCount": 62,
+      "grammarCount": 10,
+      "file": "./data/packs/chinese-travelers-v1.json"
+    },
+    {
+      "id": "korean-travelers-v1",
+      "targetLang": "ko",
+      "titleFr": "Le coréen en voyage",
+      "titleEn": "Korean for travelers",
+      "lessonCount": 10,
+      "vocabCount": 108,
+      "sentenceCount": 62,
+      "grammarCount": 10,
+      "file": "./data/packs/korean-travelers-v1.json"
+    },
+    {
+      "id": "japanese-travelers-v1",
+      "targetLang": "ja",
+      "titleFr": "Le japonais en voyage",
+      "titleEn": "Japanese for travelers",
+      "lessonCount": 10,
+      "vocabCount": 107,
+      "sentenceCount": 62,
+      "grammarCount": 10,
+      "file": "./data/packs/japanese-travelers-v1.json"
+    }
+  ]
+}
