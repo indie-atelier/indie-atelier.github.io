@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>SingNote — Démo Web</title>
+  <link rel="icon" type="image/png" href="assets/singnote.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="demo.css" />
+</head>
+<body class="">
+  <div id="sidebarBackdrop" class="sidebar-backdrop" onclick="toggleSidebar(false)"></div>
+
+  <!-- Left Sidebar (matches SingNote PC) -->
+  <aside id="sidebar">
+    <div class="brand-bar">
+      <span class="brand-logo" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="6" y="2.5" width="7" height="11.5" rx="3.5" stroke="var(--terracotta)" stroke-width="2"/>
+          <path d="M3.5 10.5a6 6 0 0 0 12 0M9.5 16.5v4.5M6.5 21h6" stroke="var(--terracotta)" stroke-width="2"/>
+          <path d="M19.2 3v7" stroke="var(--ochre)" stroke-width="2"/>
+          <path d="M19.2 3l2.3 1.1" stroke="var(--ochre)" stroke-width="2"/>
+          <circle cx="17.6" cy="10.2" r="1.9" fill="var(--ochre)"/>
+        </svg>
+      </span>
+      <span class="brand-name">SingNote</span>
+      <span class="demo-badge" data-i18n="demoBadge">Démo</span>
+      <button class="sidebar-close modal-close" onclick="toggleSidebar(false)" aria-label="Close" style="margin-left:auto;">&#x2715;</button>
+    </div>
+
+    <div class="seg-tabs">
+      <button id="tabSongs" class="seg-tab active" onclick="switchTab('songs')" data-i18n="songsTab">Chansons</button>
+      <button id="tabTakes" class="seg-tab" onclick="switchTab('takes')" data-i18n="takesTab">Prises</button>
+    </div>
+
+    <div id="libraryList" class="list-scroll"></div>
+    <div id="takesList" class="list-scroll" style="display:none;"></div>
+
+    <div class="sidebar-footer">
+      <div class="demo-cta-note" data-i18n="ctaNote">
+        Importez vos propres chansons, séparez la voix et sauvegardez vos prises dans l'app.
+      </div>
+      <a class="demo-cta-link" href="../singnote.html" id="ctaAppLink">
+        <span>SingNote PC / Android</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <div class="demo-credit" data-i18n="creditText">
+        Audio : Arirang — Yoon Do-hyun (2021), CC BY Gongu Madang
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <div class="top-bar">
+      <div style="display:flex; align-items:center; gap:10px; min-width:min(220px, 100%); flex:1;">
+        <button id="btnSidebarToggle" class="sidebar-toggle" onclick="toggleSidebar()" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="header-meta">
+          <div id="headerTitle" class="header-title">아리랑 (Arirang)</div>
+          <div id="headerSub" class="header-sub">윤도현 (Yoon Do-hyun) • 2021</div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="btnSpeedPill" class="icon-pill" onclick="cycleSpeed()" data-i18n-title="speedTooltip">
+          <span id="speedPillText">1.0×</span>
+        </button>
+        <button id="btnLoopPill" class="icon-pill" onclick="cycleLoopAB()" data-i18n-title="loopTooltip">
+          <span>&#x21BB;</span>
+          <span id="loopPillText" style="display:none; font-size:11px; margin-left:3px;"></span>
+        </button>
+        <button id="btnRomaPill" class="icon-pill" onclick="toggleRoma()" data-i18n-title="romaTooltip">
+          <span id="romaPillText" data-i18n="romaBtn">Romanisation</span>
+        </button>
+        <button id="btnTransPill" class="icon-pill" onclick="toggleTranslation()" data-i18n-title="transTooltip">
+          <span data-i18n="transPillBtn">Traduction</span>
+        </button>
+        <button id="btnTranslatePill" class="icon-pill" onclick="openTranslationModal()" data-i18n-title="allLyricsTooltip">
+          <span data-i18n="translateBtn">Toutes les paroles</span>
+        </button>
+        <button id="btnSyncVariant" class="icon-pill" onclick="toggleSyncMode()" data-i18n-title="syncTooltip">
+          <span id="syncVariantText" data-i18n="syncSyll">Syll.</span>
+        </button>
+        <div class="offset-wrap">
+          <button id="btnOffsetPill" class="icon-pill" onclick="toggleOffsetPopover()" data-i18n-title="lyricsOffset">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span id="offsetPillText">0.0s</span>
+          </button>
+          <div id="offsetPopover" class="offset-popover">
+            <div class="offset-pop-head">
+              <span data-i18n="lyricsOffset">Décalage paroles</span>
+              <button class="modal-close" onclick="closeOffsetPopover()">&#x2715;</button>
+            </div>
+            <div class="offset-row">
+              <div class="offset-side">
+                <div class="offset-side-lbl" data-i18n="offsetEarlier">Plus tôt</div>
+                <div class="offset-pair">
+                  <button class="offset-btn" onclick="nudgeOffset(0.5)">+0.5</button>
+                  <button class="offset-btn" onclick="nudgeOffset(0.1)">+0.1</button>
+                </div>
+              </div>
+              <div id="offsetValDisplay" class="offset-val zero">0.0s</div>
+              <div class="offset-side">
+                <div class="offset-side-lbl" data-i18n="offsetLater">Plus tard</div>
+                <div class="offset-pair">
+                  <button class="offset-btn" onclick="nudgeOffset(-0.1)">-0.1</button>
+                  <button class="offset-btn" onclick="nudgeOffset(-0.5)">-0.5</button>
+                </div>
+              </div>
+            </div>
+            <button id="offsetResetBtn" class="offset-reset" onclick="resetOffset()" data-i18n="offsetReset" disabled>Réinitialiser</button>
+          </div>
+        </div>
+        <button class="icon-pill" onclick="openModal('modal-help')" data-i18n-title="helpTooltip" aria-label="Aide">
+          <span style="font-weight:800;">?</span>
+        </button>
+        <button class="icon-pill" onclick="openModal('modal-options')" data-i18n-title="options">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span class="mx-long" data-i18n="options">Options</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="main-split">
+      <div class="center-col">
+        <div class="stage">
+          <div class="lyrics-card">
+            <div id="lyricsStage" class="lyrics-stack"></div>
+          </div>
+        </div>
+
+        <div id="takePlayerBar" class="take-player-bar">
+          <span id="takePlayerName" class="take-player-name"></span>
+          <audio id="takeAudioPlayer" controls preload="metadata"></audio>
+          <button class="modal-close" onclick="closeTakePlayer()" aria-label="Close">&#x2715;</button>
+        </div>
+
+        <div class="dock-wrap">
+          <div class="dock">
+            <div class="seek-row">
+              <span id="timeCurrent">00:00</span>
+              <div class="seek-wrap">
+                <div id="loopRegion" class="loop-region"></div>
+                <input id="seekBar" type="range" min="0" max="1000" value="0" class="sn-range" oninput="onSeekInput(this.value)" />
+              </div>
+              <span id="timeTotal">00:00</span>
+            </div>
+
+            <div class="controls-row transport-row">
+              <div class="transport">
+                <button class="btn-step" onclick="jumpLyric(-1)" data-i18n-title="prevLine">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+                </button>
+                <button id="playBtn" class="btn-play" onclick="togglePlay()" aria-label="Play / Pause">
+                  <svg id="playIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+                <button class="btn-step" onclick="jumpLyric(1)" data-i18n-title="nextLine">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div id="dockMixerSlot"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Mixer Panel (matches SingNote PC) -->
+      <div id="mixerPanel" class="mixer-panel">
+        <div class="mx-sec">
+          <div class="mx-title" data-i18n="panelMode">Mode</div>
+          <div class="mode-group">
+            <button id="mode-karaoke" class="mode-btn active" onclick="setAudioMode('karaoke')" data-i18n="modeKaraoke">Karaoké</button>
+            <button id="mode-guide" class="mode-btn" onclick="setAudioMode('guide')" data-i18n="modeGuide">Guide</button>
+            <button id="mode-full" class="mode-btn" onclick="setAudioMode('full')" data-i18n="modeFull">Complet</button>
+            <button id="mode-vocals" class="mode-btn" onclick="setAudioMode('vocals')" data-i18n="modeVocals">Voix</button>
+          </div>
+        </div>
+
+        <div class="mx-sec">
+          <div class="mx-title" data-i18n="panelMix">Mix</div>
+          <label class="mx-vol">
+            <div class="mx-vol-head">
+              <span>
+                <svg class="mx-ico-inst" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+                <span class="mx-long" data-i18n="mixMusic">Musique</span>
+                <span class="mx-short" data-i18n="instShort">Mus.</span>
+              </span>
+              <b id="volInstVal">100%</b>
+            </div>
+            <input id="volInst" type="range" min="0" max="100" value="100" class="sn-range" oninput="onVolumeInput()" />
+          </label>
+          <label class="mx-vol">
+            <div class="mx-vol-head">
+              <span>
+                <svg class="mx-ico-vox" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+                <span class="mx-long" data-i18n="vocalsLabel">Voix</span>
+                <span class="mx-short" data-i18n="voxShort">Voix</span>
+              </span>
+              <b id="volVoxVal">0%</b>
+            </div>
+            <input id="volVox" type="range" min="0" max="100" value="0" class="sn-range ochre" oninput="onVolumeInput()" />
+          </label>
+        </div>
+
+        <div class="mx-sec">
+          <div class="mx-title" data-i18n="panelRecording">Enregistrement</div>
+          <button id="recBtn" class="btn-rec" onclick="toggleRecording()">
+            <span class="rec-dot"></span>
+            <span id="recLabel" data-i18n="recordBtn">Enregistrer</span>
+            <span id="recTimer" class="rec-timer" style="display:none;">00:00</span>
+          </button>
+          <div id="takesCount" class="mx-note"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal Backdrop -->
+  <div id="backdrop" class="backdrop" onclick="onBackdropClick(event)">
+    <!-- Full Lyrics / Translation Booklet Modal (exact match to SingNote PC) -->
+    <div id="modal-translation" class="modal" style="width:min(1060px, 94vw); max-width:min(1060px, 94vw); max-height:90vh;">
+      <div class="modal-head">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <h2 data-i18n="translationTitle">Toutes les paroles</h2>
+          <button id="transPlayBtn" class="btn-primary" style="padding:4px 12px; font-size:12.5px;" onclick="togglePlay()">&#x25B6;</button>
+        </div>
+        <button class="modal-close" onclick="closeModals()">&#x2715;</button>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <select id="transTargetLang" onchange="changeTransLang(this.value)" style="max-width:170px;">
+            <option value="fr">Français</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;">
+          <button id="transShowBtn" class="btn-secondary" onclick="toggleTranslation()" data-i18n="transPillBtn">Traduction</button>
+          <button id="transRomaBtn" class="btn-secondary" onclick="toggleRoma()" data-i18n="romaBtn">Romanisation</button>
+        </div>
+      </div>
+      <div id="transBooklet" class="trans-booklet two-cols"></div>
+    </div>
+
+    <!-- Help Modal -->
+    <div id="modal-help" class="modal">
+      <div class="modal-head">
+        <h2 data-i18n="helpTitle">Guide rapide</h2>
+        <button class="modal-close" onclick="closeModals()">&#x2715;</button>
+      </div>
+      <div class="modal-body help-grid">
+        <div class="help-item" data-i18n-html="helpPlay">
+          <b>Lecture &amp; paroles :</b> cliquez sur une ligne ou utilisez <b>⏮ / ⏭</b> pour sauter d'une phrase à l'autre. Activez <b>Syll. / Lignes</b> pour changer l'affichage.
+        </div>
+        <div class="help-item" data-i18n-html="helpAudio">
+          <b>Modes audio :</b> basculez entre <b>Karaoké</b>, <b>Guide</b>, <b>Complet</b> et <b>Voix</b> ou ajustez librement les curseurs Musique et Voix.
+        </div>
+        <div class="help-item" data-i18n-html="helpLoop">
+          <b>Vitesse &amp; boucle :</b> changez le tempo (0.75×–1.25×) sans déformer la voix. Le bouton <b>↻</b> pose un point <b>A</b>, puis un point <b>B</b> pour boucler un passage.
+        </div>
+        <div class="help-item" data-i18n-html="helpMic">
+          <b>Enregistrement micro :</b> cliquez sur <b>Enregistrer</b> (casque recommandé pour éviter l'écho). Vos prises restent <b>100 % locales</b> dans la mémoire du navigateur (onglet <b>Prises</b>).
+        </div>
+        <div class="help-privacy" data-i18n="helpPrivacy">
+          Cette démo contient 1 chanson (Arirang, CC BY) sans serveur ni clé API. Aucun audio n'est envoyé en ligne.
+        </div>
+        <a class="demo-cta-link" href="../singnote.html" style="margin-top:4px;">
+          <span data-i18n="helpCta">Découvrir SingNote PC / Android</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Options Modal -->
+    <div id="modal-options" class="modal">
+      <div class="modal-head">
+        <h2 data-i18n="options">Options</h2>
+        <button class="modal-close" onclick="closeModals()">&#x2715;</button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:16px;">
+        <div class="opt-row" style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+          <span style="font-weight:600; font-size:14px;" data-i18n="themeLabel">Thème</span>
+          <div class="sort-pills">
+            <button id="themeDarkBtn" class="sort-pill" onclick="setTheme('dark')" data-i18n="themeDark">Sombre</button>
+            <button id="themeLightBtn" class="sort-pill active" onclick="setTheme('light')" data-i18n="themeLight">Clair</button>
+          </div>
+        </div>
+        <div class="opt-row" style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+          <span style="font-weight:600; font-size:14px;" data-i18n="langLabel">Langue</span>
+          <div class="sort-pills">
+            <button id="langFrBtn" class="sort-pill active" onclick="setLanguage('fr')">FR</button>
+            <button id="langEnBtn" class="sort-pill" onclick="setLanguage('en')">EN</button>
+            <button id="langKoBtn" class="sort-pill" onclick="setLanguage('ko')">한국어</button>
+          </div>
+        </div>
+        <div style="font-size:12px; color:var(--muted); border-top:1px solid var(--border); padding-top:12px; line-height:1.45;">
+          <span data-i18n="optFooter">Démo web statique •</span>
+          <a href="../singnote.html" style="color:var(--terracotta); font-weight:700; text-decoration:none;">SingNote PC / Android ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="demoToast" class="demo-toast" role="status" aria-live="polite"></div>
+
+  <!-- Hidden synced dual audio tracks -->
+  <audio id="instAudio" src="assets/audio/arirang_inst.mp3" preload="auto"></audio>
+  <audio id="voxAudio" src="assets/audio/arirang_vox.mp3" preload="auto"></audio>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
