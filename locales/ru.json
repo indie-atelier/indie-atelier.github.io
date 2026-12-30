@@ -49,5 +49,6 @@
   "availWinLinuxMac": "Доступно для Windows, Linux и Mac",
   "availWinMac": "Доступно для Windows и Mac",
   "webDemo": "▶ Веб-демо",
-  "webDemoPc": "▶ Веб-демо (ПК)"
+  "webDemoPc": "▶ Веб-демо (ПК)",
+  "macSoon": "⏳ macOS · Скоро"
 }

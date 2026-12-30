@@ -689,7 +689,7 @@
     <img id="lightboxImg" src="" alt="" />
   </div>
 
-  <script src="locales/index-i18n.js?v=20261230a"></script>
+  <script src="locales/index-i18n.js?v=20261230b"></script>
   <script>
     const DOWNLOADS = {
       aji: {
@@ -777,6 +777,7 @@
         "comingSoon": "⏳ Coming soon (PC & Android)",
         "comingSoonPc": "⏳ Coming soon (Windows PC)",
         "androidSoon": "⏳ Android · Coming soon",
+        "macSoon": "⏳ macOS · Coming soon",
         "availWinLinuxMac": "Available on Windows & Linux (macOS coming soon)",
         "availWinMac": "Available on Windows & Mac",
         "dlPrimary": "Download {os} ({ext} · {size} MB)",
@@ -818,6 +819,7 @@
       "comingSoon": "⏳ Bientôt disponible (PC & Android)",
       "comingSoonPc": "⏳ Bientôt disponible (Windows PC)",
       "androidSoon": "⏳ Android · Bientôt disponible",
+      "macSoon": "⏳ macOS · Bientôt disponible",
       "availWinLinuxMac": "Disponible sur Windows et Linux (macOS bientôt disponible)",
       "availWinMac": "Disponible sur Windows et Mac",
       "macX64Alt": "Mac Intel (.dmg · {size} Mo)",
@@ -891,7 +893,8 @@
           return;
         }
 
-        const primaryOs = cfg[visitorDesktopOs] ? visitorDesktopOs : "win";
+        const macComingSoon = visitorDesktopOs === "mac" && !cfg.mac;
+        const primaryOs = macComingSoon ? "mac" : (cfg[visitorDesktopOs] ? visitorDesktopOs : "win");
         const primary = cfg[primaryOs];
 
         if (storeBtn && cfg.winStore && primaryOs === "win") {
@@ -909,11 +912,27 @@
           }
         }
 
-        if (btn && primary) {
-          btn.style.display = "";
-          btn.href = primary.url;
-          const span = btn.querySelector("span");
-          if (span) span.textContent = formatDlLabel(dict.dlPrimary, primaryOs, primary);
+        let macSoonEl = document.getElementById("macsoon-" + app);
+        if (macComingSoon) {
+          if (btn) btn.style.display = "none";
+          if (!macSoonEl && btn) {
+            macSoonEl = document.createElement("span");
+            macSoonEl.id = "macsoon-" + app;
+            macSoonEl.className = "btn btn-soon";
+            btn.insertAdjacentElement("beforebegin", macSoonEl);
+          }
+          if (macSoonEl) {
+            macSoonEl.textContent = dict.macSoon || "⏳ macOS · Coming soon";
+            macSoonEl.style.display = "inline-flex";
+          }
+        } else {
+          if (macSoonEl) macSoonEl.style.display = "none";
+          if (btn && primary) {
+            btn.style.display = "";
+            btn.href = primary.url;
+            const span = btn.querySelector("span");
+            if (span) span.textContent = formatDlLabel(dict.dlPrimary, primaryOs, primary);
+          }
         }
 
         if (sNote) {

@@ -49,5 +49,6 @@
   "availWinLinuxMac": "Windows, Linux, Mac에서 사용 가능",
   "availWinMac": "Windows, Mac에서 사용 가능",
   "webDemo": "▶ 웹 데모",
-  "webDemoPc": "▶ 웹 데모 (PC)"
+  "webDemoPc": "▶ 웹 데모 (PC)",
+  "macSoon": "⏳ macOS · 출시 예정"
 }

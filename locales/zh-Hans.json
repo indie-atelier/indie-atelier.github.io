@@ -49,5 +49,6 @@
   "availWinLinuxMac": "支持 Windows、Linux 和 Mac",
   "availWinMac": "支持 Windows 和 Mac",
   "webDemo": "▶ 网页演示",
-  "webDemoPc": "▶ 网页演示 (PC)"
+  "webDemoPc": "▶ 网页演示 (PC)",
+  "macSoon": "⏳ macOS · 即将推出"
 }

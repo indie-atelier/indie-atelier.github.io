@@ -49,5 +49,6 @@
   "availWinLinuxMac": "Available on Windows, Linux & Mac",
   "availWinMac": "Available on Windows & Mac",
   "webDemo": "▶ Web demo",
-  "webDemoPc": "▶ Web demo (PC)"
+  "webDemoPc": "▶ Web demo (PC)",
+  "macSoon": "⏳ macOS · Coming soon"
 }
