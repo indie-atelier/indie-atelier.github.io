@@ -564,7 +564,7 @@
         <div class="feature-box">
           <div class="feature-icon">📸</div>
           <h3 data-i18n="f1Title">Multi-Format Import (Full Book or Single Lesson)</h3>
-          <p data-i18n="f1Desc">Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF (with smart chapter/appendix mapping &amp; pause/resume), page photos (local OCR or Gemini Vision ignoring handwritten notes), or pasted text.</p>
+          <p data-i18n="f1Desc">Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF (with smart chapter/appendix mapping &amp; pause/resume), page photos (local OCR), or pasted text.</p>
         </div>
         <div class="feature-box">
           <div class="feature-icon">🌐</div>
@@ -573,8 +573,8 @@
         </div>
         <div class="feature-box">
           <div class="feature-icon">🔊</div>
-          <h3 data-i18n="f3Title">Built-in Voices, Dialogues &amp; Chirp 3 HD</h3>
-          <p data-i18n="f3Desc">Listen to words, sentences, and multi-speaker dialogues at normal (1.0×) or slow (0.85×) speed—or hands-free repeat loops—with built-in VITS or Google Cloud Chirp 3 HD voices (female &amp; male).</p>
+          <h3 data-i18n="f3Title">Audio, Dialogues &amp; Speed Control</h3>
+          <p data-i18n="f3Desc">Listen to words, sentences, and multi-speaker dialogues at normal (1.0×) or slow (0.85×) speed—or hands-free repeat loops—with pre-recorded HD audio on the 6 built-in courses (female &amp; male) and your device voices on your own textbooks.</p>
         </div>
         <div class="feature-box">
           <div class="feature-icon">🧠</div>
@@ -620,9 +620,6 @@
         <button class="modal-close" type="button" aria-label="Close" onclick="closeSampleModal()">✕</button>
       </div>
       <div class="sample-list" id="sampleModalList"></div>
-      <div class="course-actions" style="justify-content:flex-end;">
-        <a id="sampleModalDownload" class="course-btn primary" href="#" target="_blank" rel="noopener"></a>
-      </div>
     </div>
   </div>
 
@@ -661,11 +658,11 @@
         zoomDark: "🔍 Dark",
         featuresTitle: "Key Features",
         f1Title: "Multi-Format Import (Full Book or Single Lesson)",
-        f1Desc: "Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF (with smart chapter/appendix mapping & pause/resume), page photos (local OCR or Gemini Vision ignoring handwritten notes), or pasted text.",
+        f1Desc: "Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF (with smart chapter/appendix mapping & pause/resume), page photos (local OCR), or pasted text.",
         f2Title: "20 Languages & On-Demand Translation",
         f2Desc: "Interface in 20 languages (auto-detected + Arabic RTL). Study any textbook in your own language: add a translation language in one click (words, sentences, lesson titles & grammar) with automatic UI sync.",
-        f3Title: "Built-in Voices, Dialogues & Chirp 3 HD",
-        f3Desc: "Listen to words, sentences, and multi-speaker dialogues at normal (1.0×) or slow (0.85×) speed—or hands-free repeat loops—with built-in VITS or Google Cloud Chirp 3 HD voices (female & male).",
+        f3Title: "Audio, Dialogues & Speed Control",
+        f3Desc: "Listen to words, sentences, and multi-speaker dialogues at normal (1.0×) or slow (0.85×) speed—or hands-free repeat loops—with pre-recorded HD audio on the 6 built-in courses (female & male) and your device voices on your own textbooks.",
         f4Title: "Quizzes, Dictation & Word Tap",
         f4Desc: "Flashcards, multiple-choice, matching pairs, fill-in-the-blank, sentence builder tiles, Next Reply dialogues, character-level dictation, and instant word-tap translation inside any sentence.",
         f5Title: "Grammar, Quizzes & Study Strategies",
@@ -673,7 +670,7 @@
         f6Title: "Light/Dark Themes, Guides & Export",
         f6Desc: "Light and Dark themes, built-in guide and contextual (?) tooltips in 20 languages, and full manual/card export (JSON / CSV).",
         coursesTitle: "Starter Courses",
-        coursesLead: "Try Linguae with 10-lesson travel guides featuring real Google Voices audio (female &amp; male) and local cultural tips. Download any <code>.zip</code> and import it in Linguae (<strong>Library → Import</strong>).",
+        coursesLead: "6 complete 10-lesson travel guides with offline HD audio (female &amp; male) and local cultural tips — already built into Linguae.",
         listenSamplesBtn: "🔊 Listen (3 phrases)",
         downloadZipBtn: "⬇ Download (.zip)",
         downloadFullCourseBtn: "⬇ Download full course (.zip)",
@@ -706,11 +703,11 @@
         zoomDark: "🔍 Sombre",
         featuresTitle: "Fonctionnalités principales",
         f1Title: "Import multi-formats (Manuel ou Leçon)",
-        f1Desc: "Importez à la carte depuis APKG (Anki), CSV / TSV / Quizlet, JSON, PDF (détection des chapitres, annexes et reprise sur pause), photos (OCR local ou Gemini Vision ignorant vos notes manuscrites) ou texte.",
+        f1Desc: "Importez à la carte depuis APKG (Anki), CSV / TSV / Quizlet, JSON, PDF (détection des chapitres, annexes et reprise sur pause), photos (OCR local) ou texte.",
         f2Title: "20 langues & Traduction à la carte",
         f2Desc: "Interface en 20 langues (détection auto + arabe RTL). Étudiez n'importe quel manuel dans votre langue : ajoutez une langue de traduction en un clic (mots, phrases, titres et grammaire) avec bascule automatique de l'interface.",
-        f3Title: "Voix intégrées, Dialogues & Chirp 3 HD",
-        f3Desc: "Écoutez mots, phrases et dialogues en vitesse normale (1.0×) ou lente (0.85×), ou en boucle mains libres, avec les voix VITS intégrées ou Google Cloud Chirp 3 HD (femme et homme).",
+        f3Title: "Audio, Dialogues & Vitesse réglable",
+        f3Desc: "Écoutez mots, phrases et dialogues en vitesse normale (1.0×) ou lente (0.85×), ou en boucle mains libres : audio HD pré-enregistré sur les 6 cours inclus (femme et homme) et voix de votre appareil sur vos propres manuels.",
         f4Title: "Quiz, Dictée & Mots cliquables",
         f4Desc: "Cartes mémoire, QCM, paires, texte à trous, construction de phrases par tuiles, Réplique suivante, dictée caractère par caractère et traduction au clic sur chaque mot d'une phrase.",
         f5Title: "Grammaire, Contrôles & Stratégies",
@@ -718,7 +715,7 @@
         f6Title: "Thèmes Clair/Sombre, Guides & Export",
         f6Desc: "Thèmes Clair et Sombre, guide complet et infobulles d'aide intégrés en 20 langues, et export de vos manuels et fiches (JSON / CSV).",
         coursesTitle: "Cours de démarrage",
-        coursesLead: "Testez Linguae avec ces guides de voyage en 10 leçons, audio Google Voices (voix femme &amp; homme) et repères culturels locaux. Téléchargez un fichier <code>.zip</code> et importez-le dans Linguae (<strong>Biblio → Importer</strong>).",
+        coursesLead: "6 guides de voyage complets en 10 leçons avec audio HD hors ligne (voix femme &amp; homme) et repères culturels locaux — déjà inclus dans Linguae.",
         listenSamplesBtn: "🔊 Écouter (3 phrases)",
         downloadZipBtn: "⬇ Télécharger (.zip)",
         downloadFullCourseBtn: "⬇ Télécharger le cours complet (.zip)",
@@ -912,9 +909,6 @@
         </div>
       `;
       }).join("");
-      const dl = document.getElementById("sampleModalDownload");
-      dl.href = `${COURSE_BASE}${c.id}.zip`;
-      dl.textContent = `${dict.downloadFullCourseBtn} (${isFr ? c.sizeFr : c.sizeEn})`;
       document.getElementById("courseSampleModal").classList.add("open");
     }
 
@@ -941,7 +935,6 @@
           </div>
           <div class="course-actions">
             <button class="course-btn" type="button" onclick="openSampleModal('${c.id}')">${dict.listenSamplesBtn}</button>
-            <a class="course-btn primary" href="${COURSE_BASE}${c.id}.zip" target="_blank" rel="noopener">${dict.downloadZipBtn}</a>
           </div>
         </div>
       `;
