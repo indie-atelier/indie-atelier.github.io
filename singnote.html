@@ -424,11 +424,11 @@
           <a id="btn-mac-x64" class="btn btn-outline" data-i18n="btnMacX64" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/singnote-installers/SingNote-macos-x64.dmg">
             macOS · Intel (.dmg · 575 MB)
           </a>
-          <a id="btn-web-demo" class="btn btn-outline" href="singnote-demo/">
+          <a id="btn-web-demo" class="btn btn-outline" data-i18n="btnWebDemo" href="singnote-demo/" target="_blank" rel="noopener">
             ▶ Try the web demo
           </a>
         </div>
-        <p id="webDemoNote" class="other-formats" style="margin-bottom:10px;">
+        <p id="webDemoNote" class="other-formats" data-i18n="webDemoNote" style="margin-bottom:10px;">
           Preview SingNote directly in your browser with one prepared song (synced lyrics, vocal guide, romanization, translation &amp; local mic recorder).
         </p>
 
@@ -501,7 +501,7 @@
     <img id="lightboxImg" src="" alt="" />
   </div>
 
-  <script src="locales/singnote-i18n.js"></script>
+  <script src="locales/singnote-i18n.js?v=20261230a"></script>
   <script src="assets/platform-downloads.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
@@ -541,25 +541,6 @@
         const k = el.getAttribute("data-i18n-html");
         if (dict[k]) el.innerHTML = dict[k];
       });
-      const btnDemo = document.getElementById("btn-web-demo");
-      const demoNote = document.getElementById("webDemoNote");
-      const demoStrings = {
-        en: {
-          btn: "▶ Try the web demo",
-          note: "Preview SingNote directly in your browser with one prepared song (synced lyrics, vocal guide, romanization, translation & local mic recorder)."
-        },
-        fr: {
-          btn: "▶ Essayer la démo web",
-          note: "Testez SingNote directement dans votre navigateur avec 1 chanson préparée (paroles synchronisées, guide vocal, romanisation, traduction et enregistrement micro local)."
-        },
-        ko: {
-          btn: "▶ 웹 데모 체험하기",
-          note: "브라우저에서 준비된 노래 1곡으로 SingNote를 바로 체험하세요 (싱크 가사, 가이드 보컬, 로마자 표기, 번역 및 로컬 마이크 녹음)."
-        }
-      };
-      const ds = demoStrings[code] || demoStrings.en;
-      if (btnDemo) btnDemo.textContent = ds.btn;
-      if (demoNote) demoNote.textContent = ds.note;
 
       IAPlatformDownloads.renderAppPage({ accentClass: "btn-terracotta", secondaryClass: "btn-outline", allowAndroid: true, dict, code });
       const btnAnd = document.getElementById("btn-android");
