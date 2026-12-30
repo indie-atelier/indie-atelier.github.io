@@ -47,5 +47,7 @@
   "footerFree": "Бесплатное ПО без рекламы.",
   "androidSoon": "⏳ Android · Скоро",
   "availWinLinuxMac": "Доступно для Windows, Linux и Mac",
-  "availWinMac": "Доступно для Windows и Mac"
+  "availWinMac": "Доступно для Windows и Mac",
+  "webDemo": "▶ Веб-демо",
+  "webDemoPc": "▶ Веб-демо (ПК)"
 }

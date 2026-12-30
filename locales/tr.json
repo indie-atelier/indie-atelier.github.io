@@ -47,5 +47,7 @@
   "footerFree": "Ücretsiz ve reklamsız yazılım.",
   "androidSoon": "⏳ Android · Yakında",
   "availWinLinuxMac": "Windows, Linux ve Mac için mevcut",
-  "availWinMac": "Windows ve Mac için mevcut"
+  "availWinMac": "Windows ve Mac için mevcut",
+  "webDemo": "▶ Web demosu",
+  "webDemoPc": "▶ Web demosu (PC)"
 }

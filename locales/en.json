@@ -47,5 +47,7 @@
   "footerFree": "Free & ad-free software.",
   "androidSoon": "⏳ Android · Coming soon",
   "availWinLinuxMac": "Available on Windows, Linux & Mac",
-  "availWinMac": "Available on Windows & Mac"
+  "availWinMac": "Available on Windows & Mac",
+  "webDemo": "▶ Web demo",
+  "webDemoPc": "▶ Web demo (PC)"
 }
