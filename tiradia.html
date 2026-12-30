@@ -159,6 +159,13 @@
       color: var(--text);
       border-color: var(--border-strong);
     }
+    .btn-soon {
+      background: var(--elevated);
+      color: var(--text);
+      border: 1px dashed #B84A27;
+      cursor: default;
+    }
+    .btn-soon:hover { transform: none; opacity: 1; }
 
     .other-formats { font-size: 12.5px; color: var(--muted); margin: 0 0 8px; }
     .other-formats a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
@@ -409,7 +416,7 @@
           <a id="btn-linux-tar" class="btn btn-outline" data-i18n="btnLinuxTar" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/tiradia-installers/Tiradia-linux-x64.tar.gz">
             Linux (.tar.gz · 773 MB)
           </a>
-          <span id="btn-mac-soon" class="btn btn-outline" style="opacity:0.65; cursor:default; pointer-events:none;">
+          <span id="btn-mac-soon" class="btn btn-soon" data-i18n="btnMacSoon" style="display:none;">
             ⏳ macOS · Coming soon
           </span>
         </div>
@@ -491,7 +498,7 @@
     <img id="lightboxImg" src="" alt="" />
   </div>
 
-  <script src="locales/tiradia-i18n.js?v=20261230a"></script>
+  <script src="locales/tiradia-i18n.js?v=20261230b"></script>
   <script src="assets/platform-downloads.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();

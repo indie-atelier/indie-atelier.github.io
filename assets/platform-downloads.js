@@ -64,11 +64,11 @@
 
     const plat = getPlatform(allowAndroid);
     const hasWinStore = !!document.getElementById("btn-win-store");
-    const allIds = ["btn-win-store", "btn-win", "btn-linux-deb", "btn-linux-tar", "btn-mac-arm64", "btn-mac-x64", "btn-android", "btn-android-soon"];
+    const allIds = ["btn-win-store", "btn-win", "btn-linux-deb", "btn-linux-tar", "btn-mac-arm64", "btn-mac-x64", "btn-mac-soon", "btn-android", "btn-android-soon"];
     const visibleIds =
       plat === "android" ? ["btn-android", "btn-android-soon"] :
       plat === "linux" ? ["btn-linux-deb", "btn-linux-tar"] :
-      plat === "mac" ? (macArch === "x64" ? ["btn-mac-x64", "btn-mac-arm64"] : ["btn-mac-arm64", "btn-mac-x64"]) :
+      plat === "mac" ? (macArch === "x64" ? ["btn-mac-x64", "btn-mac-arm64", "btn-mac-soon"] : ["btn-mac-arm64", "btn-mac-x64", "btn-mac-soon"]) :
       (hasWinStore ? ["btn-win-store", "btn-win"] : ["btn-win"]);
 
     allIds.forEach(id => {
@@ -83,8 +83,9 @@
           el.style.fontWeight = "700";
           el.style.borderRadius = "12px";
           el.style.background = "var(--elevated)";
-          el.style.border = "1.5px solid var(--border-strong)";
+          el.style.border = "1px dashed #B84A27";
           el.style.color = "var(--text)";
+          el.style.opacity = "1";
         } else {
           const isFirst = visibleIds.indexOf(id) === 0;
           el.classList.remove(accentClass, secondaryClass);
@@ -127,14 +128,14 @@
         if (matchLinePlatform(p) === plat) activeLines.push(p);
         else otherLines.push(p);
       });
-      const showingAndroidSoon = plat === "android" && visibleIds.some(id => {
+      const showingSoon = (plat === "android" || plat === "mac") && visibleIds.some(id => {
         const el = document.getElementById(id);
         return el && el.classList.contains("btn-soon");
       });
-      if (!showingAndroidSoon && !activeLines.length && parts.length) activeLines.push(parts[0]);
+      if (!showingSoon && !activeLines.length && parts.length) activeLines.push(parts[0]);
       const summaryText = OTHER_SUMMARY[code] || OTHER_SUMMARY.en;
       const hasMore = links.length > 0 || otherLines.length > 0;
-      const activeHtml = (!showingAndroidSoon && activeLines.length)
+      const activeHtml = (!showingSoon && activeLines.length)
         ? `<p class="os-note-line">${activeLines.join("<br />")}</p>`
         : "";
       noteWrap.innerHTML =
