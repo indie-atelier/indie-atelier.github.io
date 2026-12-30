@@ -299,6 +299,18 @@
       border: 1px solid var(--border-strong);
     }
     .btn-outline:hover { border-color: var(--terracotta); }
+    .btn-demo {
+      background: #EEF2FA;
+      color: #254070;
+      border: 1.5px solid #2D4A7C;
+    }
+    .btn-demo:hover {
+      background: #2D4A7C;
+      color: #FFFFFF;
+      border-color: #2D4A7C;
+      box-shadow: 0 4px 12px rgba(45, 74, 124, 0.22);
+      opacity: 1;
+    }
 
     .meta-links {
       display: flex;
@@ -511,7 +523,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span data-i18n="esDl">Télécharger Windows (.exe · v1.0.0)</span>
           </a>
-          <a class="btn btn-outline" href="easystrings-demo/" target="_blank" rel="noopener" data-i18n="webDemoPc">▶ Démo web (PC)</a>
+          <a class="btn btn-demo" href="easystrings-demo/" target="_blank" rel="noopener" data-i18n="webDemoPc">▶ Démo web (PC)</a>
           <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="easystrings.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
@@ -553,7 +565,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 209 Mo)</span>
           </a>
-          <a class="btn btn-outline" href="linguae-demo/" target="_blank" rel="noopener" data-i18n="webDemo">▶ Démo web</a>
+          <a class="btn btn-demo" href="linguae-demo/" target="_blank" rel="noopener" data-i18n="webDemo">▶ Démo web</a>
           <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="linguae.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
@@ -603,7 +615,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 1049 Mo)</span>
           </a>
-          <a class="btn btn-outline" href="singnote-demo/" target="_blank" rel="noopener" data-i18n="webDemo">▶ Démo web</a>
+          <a class="btn btn-demo" href="singnote-demo/" target="_blank" rel="noopener" data-i18n="webDemo">▶ Démo web</a>
           <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="singnote.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
@@ -650,7 +662,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 699 Mo)</span>
           </a>
-          <a class="btn btn-outline" href="tiradia-demo/" target="_blank" rel="noopener" data-i18n="webDemo">▶ Démo web</a>
+          <a class="btn btn-demo" href="tiradia-demo/" target="_blank" rel="noopener" data-i18n="webDemo">▶ Démo web</a>
           <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
           <a class="btn btn-outline" href="tiradia.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
@@ -1108,11 +1120,6 @@
       document.querySelectorAll('.app-card .actions').forEach(row => {
         const soon = row.querySelector('.btn-soon');
         if (soon) {
-          soon.style.fontWeight = '700';
-          soon.style.fontSize = '13.5px';
-          soon.style.padding = '9px 15px';
-          soon.style.border = '1.5px solid var(--border-strong)';
-          soon.style.color = 'var(--text)';
           row.insertBefore(soon, row.firstChild);
         }
       });

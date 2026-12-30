@@ -78,10 +78,6 @@
       el.style.display = show ? "inline-flex" : "none";
       if (show) {
         if (el.classList.contains("btn-soon")) {
-          el.style.padding = "12px 20px";
-          el.style.fontSize = "15px";
-          el.style.fontWeight = "700";
-          el.style.borderRadius = "12px";
           el.style.background = "var(--elevated)";
           el.style.border = "1px dashed #B84A27";
           el.style.color = "var(--text)";
