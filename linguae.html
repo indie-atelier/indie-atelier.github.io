@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Linguae · Indie Atelier</title>
-  <meta name="description" content="Linguae — Learn a foreign language from your textbooks (PDF or photos), with built-in glossary, natural voices (built-in or Google Cloud Chirp 3 HD), quizzes, dictation, and spaced repetition." />
+  <meta name="description" content="Linguae — Learn a foreign language from your textbooks (PDF, EPUB, Anki, text), with built-in glossary, natural voices, quizzes, dictation, and spaced repetition." />
   <link rel="icon" type="image/png" href="assets/icons/linguae.png" />
   <style>
     :root {
@@ -518,7 +518,7 @@
   <main class="container">
     <section class="card hero" id="download">
       <div>
-        <span class="badge" data-i18n="badge">Android · Linux · Mac · Windows</span>
+        <span class="badge" data-i18n="badge">Android · Linux · Windows</span>
         <div class="hero-brand">
           <img src="assets/icons/linguae.png" alt="Linguae" />
           <h1>Linguae</h1>
@@ -531,15 +531,13 @@
           <a id="btn-win" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-0.1.0.exe" data-i18n="btnWin">⬇ Download for Windows (.exe · 91 MB)</a>
           <a id="btn-linux-deb" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae_0.1.0-1_amd64.deb" data-i18n="btnLinuxDeb" style="display:none;">⬇ Download for Linux (.deb · 76 MB)</a>
           <a id="btn-linux-tar" class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" data-i18n="btnLinuxTar" style="display:none;">⬇ Linux (.tar.gz · 87 MB)</a>
-          <a id="btn-mac-arm64" class="btn-download" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-arm64.dmg" data-i18n="btnMacArm" style="display:none;">⬇ Download for macOS · Apple Silicon (.dmg · 215 MB)</a>
-          <a id="btn-mac-x64" class="btn-download secondary" href="https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-x64.dmg" data-i18n="btnMacX64" style="display:none;">⬇ macOS · Intel (.dmg · 216 MB)</a>
           <span id="btn-android-soon" class="btn-soon" data-i18n="btnAndroidSoon" style="display:none;">⏳ Android · Coming soon</span>
         </div>
         <p class="other-formats" id="otherFormats"></p>
         <div class="cta-row" style="margin-top: 10px;">
           <a id="btn-web-demo" class="btn-download btn-demo" data-i18n="btnWebDemo" href="linguae-demo/" target="_blank" rel="noopener">▶ Try the web demo</a>
         </div>
-        <div id="osNoteWrap" data-default-note="&lt;strong&gt;Windows:&lt;/strong&gt; If SmartScreen appears, click &lt;em&gt;More info&lt;/em&gt; → &lt;em&gt;Run anyway&lt;/em&gt;.&lt;br /&gt;&lt;strong&gt;Linux:&lt;/strong&gt; Install the &lt;code&gt;.deb&lt;/code&gt; with &lt;code&gt;sudo apt install ./linguae_0.1.0-1_amd64.deb&lt;/code&gt;, or extract the &lt;code&gt;.tar.gz&lt;/code&gt; archive and run the executable.&lt;br /&gt;&lt;strong&gt;macOS:&lt;/strong&gt; Open the &lt;code&gt;.dmg&lt;/code&gt;, drag to Applications, and double-click the app once (a security warning will appear — click &lt;em&gt;Done&lt;/em&gt;). Then open &lt;em&gt;System Settings → Privacy &amp;amp; Security → Open Anyway&lt;/em&gt;."></div>
+        <div id="osNoteWrap" data-default-note="&lt;strong&gt;Windows:&lt;/strong&gt; If SmartScreen appears, click &lt;em&gt;More info&lt;/em&gt; → &lt;em&gt;Run anyway&lt;/em&gt;.&lt;br /&gt;&lt;strong&gt;Linux:&lt;/strong&gt; Install the &lt;code&gt;.deb&lt;/code&gt; with &lt;code&gt;sudo apt install ./linguae_0.1.0-1_amd64.deb&lt;/code&gt;, or extract the &lt;code&gt;.tar.gz&lt;/code&gt; archive and run the executable."></div>
       </div>
 
       <div class="screenshots-trio">
@@ -562,9 +560,9 @@
       <h2 data-i18n="featuresTitle">Key Features</h2>
       <div class="features-grid">
         <div class="feature-box">
-          <div class="feature-icon">📸</div>
+          <div class="feature-icon">📄</div>
           <h3 data-i18n="f1Title">Multi-Format Import (Full Book or Single Lesson)</h3>
-          <p data-i18n="f1Desc">Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF (with smart chapter/appendix mapping &amp; pause/resume), page photos (local OCR), or pasted text.</p>
+          <p data-i18n="f1Desc">Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, EPUB, PDF (with smart chapter/appendix mapping &amp; pause/resume), or pasted text.</p>
         </div>
         <div class="feature-box">
           <div class="feature-icon">🌐</div>
@@ -604,7 +602,7 @@
       <div>
         <h3 data-i18n="fbTitle">Feedback</h3>
         <p data-i18n="fbBody">
-          Did importing your textbook or lessons (PDF, photos, Anki) go smoothly? How did the voices and exercises feel? Email me directly.
+          Did importing your textbook or lessons (PDF, EPUB, Anki) go smoothly? How did the voices and exercises feel? Email me directly.
         </p>
       </div>
       <div>
@@ -631,7 +629,7 @@
     <img id="lightboxImg" src="" alt="Linguae screenshot" />
   </div>
 
-  <script src="locales/linguae-i18n.js?v=20261230a"></script>
+  <script src="locales/linguae-i18n.js?v=20261230b"></script>
   <script src="assets/platform-downloads.js"></script>
   <script>
     const I18N = {
@@ -642,23 +640,21 @@
         navCourses: "Courses",
         navFeedback: "Feedback",
         navPrivacy: "Privacy Policy",
-        badge: "Android · Linux · Mac · Windows",
+        badge: "Android · Linux · Windows",
         lead: "Learn a language directly from your own materials—whether a single lesson or a full textbook. Listen to every word and sentence with natural pronunciation, and practice with flashcards, quizzes, pairs, dictation, dialogues, and grammar drills.",
         btnWin: "⬇ Download for Windows (.exe · 202 MB)",
         btnLinuxDeb: "⬇ Download for Linux (.deb · 192 MB)",
         btnLinuxTar: "⬇ Linux (.tar.gz · 203 MB)",
-          btnMacArm: "⬇ Download for macOS · Apple Silicon (.dmg · 215 MB)",
-          btnMacX64: "⬇ macOS · Intel (.dmg · 216 MB)",
         btnAndroidSoon: "⏳ Android · Coming soon",
         btnWebDemo: "▶ Try the web demo",
         otherPrefix: "Other formats:",
         androidSoonShort: "Android (soon)",
-        stepNote: "<strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Linguae-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.<br /><strong>macOS:</strong> Open the <code>.dmg</code>, drag to Applications, and double-click the app once (a security warning will appear — click <em>Done</em>). Then open <em>System Settings → Privacy &amp; Security → Open Anyway</em>.",
+        stepNote: "<strong>Windows:</strong> If SmartScreen appears, click <em>More info</em> → <em>Run anyway</em>.<br /><strong>Linux:</strong> Install the <code>.deb</code> with <code>sudo apt install ./Linguae-linux-x64.deb</code>, or extract the <code>.tar.gz</code> archive and run the executable.",
         zoomLight: "🔍 Light",
         zoomDark: "🔍 Dark",
         featuresTitle: "Key Features",
         f1Title: "Multi-Format Import (Full Book or Single Lesson)",
-        f1Desc: "Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, PDF (with smart chapter/appendix mapping & pause/resume), page photos (local OCR), or pasted text.",
+        f1Desc: "Import flexibly from Anki (.apkg), CSV / TSV / Quizlet, JSON, EPUB, PDF (with smart chapter/appendix mapping & pause/resume), or pasted text.",
         f2Title: "20 Languages & On-Demand Translation",
         f2Desc: "Interface in 20 languages (auto-detected + Arabic RTL). Study any textbook in your own language: add a translation language in one click (words, sentences, lesson titles & grammar) with automatic UI sync.",
         f3Title: "Audio, Dialogues & Speed Control",
@@ -675,7 +671,7 @@
         downloadZipBtn: "⬇ Download (.zip)",
         downloadFullCourseBtn: "⬇ Download full course (.zip)",
         fbTitle: "Feedback",
-        fbBody: "Did importing your textbook or lessons (PDF, photos, Anki) go smoothly? Any feature idea or bug to report? Email me directly.",
+        fbBody: "Did importing your textbook or lessons (PDF, EPUB, Anki) go smoothly? Any feature idea or bug to report? Email me directly.",
         fbBtn: "Email Feedback",
         fbMailSub: "Feedback on Linguae",
         footerPrefix: "Linguae • Created by "
@@ -687,23 +683,21 @@
         navCourses: "Cours",
         navFeedback: "Retours",
         navPrivacy: "Confidentialité",
-        badge: "Android · Linux · Mac · Windows",
+        badge: "Android · Linux · Windows",
         lead: "Apprenez une langue directement à partir de vos propres supports — une simple leçon ou un manuel entier. Écoutez chaque mot et chaque phrase avec une voix naturelle, et entraînez-vous avec fiches, quiz, paires, dictée, dialogues et grammaire.",
         btnWin: "⬇ Télécharger pour Windows (.exe · 202 Mo)",
         btnLinuxDeb: "⬇ Télécharger pour Linux (.deb · 192 Mo)",
         btnLinuxTar: "⬇ Linux (.tar.gz · 203 Mo)",
-          btnMacArm: "⬇ Télécharger pour macOS · Apple Silicon (.dmg · 215 Mo)",
-          btnMacX64: "⬇ macOS · Intel (.dmg · 216 Mo)",
         btnAndroidSoon: "⏳ Android · Bientôt disponible",
         btnWebDemo: "▶ Essayer la démo web",
         otherPrefix: "Autres formats :",
         androidSoonShort: "Android (bientôt)",
-        stepNote: "<strong>Windows :</strong> si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>.<br /><strong>Linux :</strong> installez le <code>.deb</code> avec <code>sudo apt install ./Linguae-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable.<br /><strong>macOS :</strong> ouvrez le <code>.dmg</code>, glissez dans Applications, puis double-cliquez une fois sur l'app (un avertissement de sécurité s'affiche — cliquez sur <em>OK</em>). Allez ensuite dans <em>Réglages Système → Confidentialité et sécurité → Ouvrir quand même</em>.",
+        stepNote: "<strong>Windows :</strong> si SmartScreen apparaît, cliquez sur <em>Informations complémentaires</em> → <em>Exécuter quand même</em>.<br /><strong>Linux :</strong> installez le <code>.deb</code> avec <code>sudo apt install ./Linguae-linux-x64.deb</code>, ou extrayez l'archive <code>.tar.gz</code> et lancez l'exécutable.",
         zoomLight: "🔍 Clair",
         zoomDark: "🔍 Sombre",
         featuresTitle: "Fonctionnalités principales",
         f1Title: "Import multi-formats (Manuel ou Leçon)",
-        f1Desc: "Importez à la carte depuis APKG (Anki), CSV / TSV / Quizlet, JSON, PDF (détection des chapitres, annexes et reprise sur pause), photos (OCR local) ou texte.",
+        f1Desc: "Importez à la carte depuis APKG (Anki), CSV / TSV / Quizlet, JSON, EPUB, PDF (détection des chapitres, annexes et reprise sur pause) ou texte.",
         f2Title: "20 langues & Traduction à la carte",
         f2Desc: "Interface en 20 langues (détection auto + arabe RTL). Étudiez n'importe quel manuel dans votre langue : ajoutez une langue de traduction en un clic (mots, phrases, titres et grammaire) avec bascule automatique de l'interface.",
         f3Title: "Audio, Dialogues & Vitesse réglable",
@@ -720,7 +714,7 @@
         downloadZipBtn: "⬇ Télécharger (.zip)",
         downloadFullCourseBtn: "⬇ Télécharger le cours complet (.zip)",
         fbTitle: "Vos retours",
-        fbBody: "L'import de votre manuel ou de vos leçons (PDF, photos, Anki) s'est-il bien passé ? Une idée d'amélioration ou un bug à signaler ? Écrivez-moi directement.",
+        fbBody: "L'import de votre manuel ou de vos leçons (PDF, EPUB, Anki) s'est-il bien passé ? Une idée d'amélioration ou un bug à signaler ? Écrivez-moi directement.",
         fbBtn: "Envoyer un retour",
         fbMailSub: "Retour sur Linguae",
         footerPrefix: "Linguae • Créé par "
@@ -731,15 +725,12 @@
     const _osParam = new URLSearchParams(window.location.search).get("os");
     const _isAndroid = _osParam ? _osParam === "android" : _ua.includes("android");
     const _isLinux = _osParam ? _osParam === "linux" : (!_isAndroid && _ua.includes("linux"));
-    const _isMac = _osParam ? _osParam === "mac" : (!_isAndroid && !_isLinux && (_ua.includes("mac") || _ua.includes("darwin")));
-    const _platform = _isAndroid ? "android" : _isLinux ? "linux" : _isMac ? "mac" : "win";
+    const _platform = _isAndroid ? "android" : _isLinux ? "linux" : "win";
 
     const RELEASES = {
       win: { label: "Windows (.exe · 209 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-0.1.0.exe" },
       deb: { label: "Linux (.deb · 193 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae_0.1.0-1_amd64.deb" },
-      tar: { label: "Linux (.tar.gz · 204 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" },
-      macArm: { label: "macOS Apple Silicon (.dmg · 215 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-arm64.dmg" },
-      macX64: { label: "macOS Intel (.dmg · 216 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/Linguae-macos-x64.dmg" }
+      tar: { label: "Linux (.tar.gz · 204 MB)", url: "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-installers/linguae-0.1.0-linux-x64.tar.gz" }
     };
 
     const COURSE_BASE = "https://github.com/indie-atelier/indie-atelier.github.io/releases/download/linguae-courses/";
@@ -949,14 +940,10 @@
       const btnWin = document.getElementById("btn-win");
       const btnDeb = document.getElementById("btn-linux-deb");
       const btnTar = document.getElementById("btn-linux-tar");
-      const btnMacArm = document.getElementById("btn-mac-arm64");
-      const btnMacX64 = document.getElementById("btn-mac-x64");
       const btnAnd = document.getElementById("btn-android-soon");
       if (btnWin) btnWin.style.display = _platform === "win" ? "inline-flex" : "none";
       if (btnDeb) btnDeb.style.display = _platform === "linux" ? "inline-flex" : "none";
       if (btnTar) btnTar.style.display = _platform === "linux" ? "inline-flex" : "none";
-      if (btnMacArm) btnMacArm.style.display = _platform === "mac" ? "inline-flex" : "none";
-      if (btnMacX64) btnMacX64.style.display = _platform === "mac" ? "inline-flex" : "none";
       if (btnAnd) btnAnd.style.display = _platform === "android" ? "inline-flex" : "none";
 
       const otherEl = document.getElementById("otherFormats");
@@ -966,10 +953,6 @@
       if (_platform !== "linux") {
         links.push(`<a href="${RELEASES.deb.url}">${RELEASES.deb.label}</a>`);
         links.push(`<a href="${RELEASES.tar.url}">${RELEASES.tar.label}</a>`);
-      }
-      if (_platform !== "mac") {
-        links.push(`<a href="${RELEASES.macArm.url}">${RELEASES.macArm.label}</a>`);
-        links.push(`<a href="${RELEASES.macX64.url}">${RELEASES.macX64.label}</a>`);
       }
       if (_platform !== "android") links.push(`<span>${dict.androidSoonShort}</span>`);
       otherEl.innerHTML = `${dict.otherPrefix} ${links.join(" · ")}`;
