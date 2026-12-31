@@ -125,8 +125,9 @@
       const activeLines = [];
       const otherLines = [];
       parts.forEach(p => {
-        if (matchLinePlatform(p) === plat) activeLines.push(p);
-        else otherLines.push(p);
+        const linePlat = matchLinePlatform(p);
+        if (linePlat === plat) activeLines.push(p);
+        else if (!(hasLiveAndroid && linePlat === "android")) otherLines.push(p);
       });
       const showingSoon = (plat === "android" || plat === "mac") && visibleIds.some(id => {
         const el = document.getElementById(id);
