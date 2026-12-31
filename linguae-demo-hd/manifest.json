@@ -1,0 +1,10 @@
+{
+  "name": "Linguae Web",
+  "short_name": "Linguae",
+  "description": "Apprendre et réviser du vocabulaire et des dialogues directement dans le navigateur.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ECEBE8",
+  "theme_color": "#BF5C21",
+  "lang": "fr"
+}

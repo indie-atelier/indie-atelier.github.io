@@ -64,12 +64,15 @@
 
     const plat = getPlatform(allowAndroid);
     const hasWinStore = !!document.getElementById("btn-win-store");
+    const androidEl = document.getElementById("btn-android");
+    const hasLiveAndroid = !!(androidEl && androidEl.tagName === "A" && /^https?:/i.test(androidEl.getAttribute("href") || ""));
     const allIds = ["btn-win-store", "btn-win", "btn-linux-deb", "btn-linux-tar", "btn-mac-arm64", "btn-mac-x64", "btn-mac-soon", "btn-android", "btn-android-soon"];
     const visibleIds =
       plat === "android" ? ["btn-android", "btn-android-soon"] :
       plat === "linux" ? ["btn-linux-deb", "btn-linux-tar"] :
       plat === "mac" ? (macArch === "x64" ? ["btn-mac-x64", "btn-mac-arm64", "btn-mac-soon"] : ["btn-mac-arm64", "btn-mac-x64", "btn-mac-soon"]) :
       (hasWinStore ? ["btn-win-store", "btn-win"] : ["btn-win"]);
+    if (plat !== "android" && hasLiveAndroid) visibleIds.push("btn-android");
 
     allIds.forEach(id => {
       const el = document.getElementById(id);
@@ -82,7 +85,7 @@
           el.style.border = "1px dashed #B84A27";
           el.style.color = "var(--text)";
           el.style.opacity = "1";
-        } else {
+        } else if (!el.classList.contains("btn-play")) {
           const isFirst = visibleIds.indexOf(id) === 0;
           el.classList.remove(accentClass, secondaryClass);
           el.classList.add(isFirst ? accentClass : secondaryClass);
@@ -100,12 +103,13 @@
 
     const links = [];
     allIds.forEach(id => {
-      if (visibleIds.includes(id) || id === "btn-android" || id === "btn-android-soon") return;
+      if (visibleIds.includes(id) || id === "btn-android-soon") return;
       const el = document.getElementById(id);
       if (!el) return;
       const label = (el.textContent || "").replace(/^[⬇⏳]\s*/, "").trim();
       if (!label || el.tagName !== "A" || !el.getAttribute("href")) return;
-      links.push(`<a href="${el.getAttribute("href")}">${label}</a>`);
+      const ext = el.getAttribute("target") === "_blank" ? ' target="_blank" rel="noopener"' : "";
+      links.push(`<a href="${el.getAttribute("href")}"${ext}>${label}</a>`);
     });
 
     const otherEl = document.getElementById("otherFormats");

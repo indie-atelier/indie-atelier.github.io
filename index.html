@@ -286,6 +286,7 @@
     .btn-terracotta { background: var(--terracotta); color: #FFFFFF; }
     .btn-ochre { background: var(--ochre); color: #FFFFFF; }
     .btn-teal { background: var(--teal); color: #FFFFFF; }
+    .btn-play { background: #1B7A46; color: #FFFFFF; }
     .btn-soon {
       background: var(--elevated);
       color: var(--text);
@@ -478,7 +479,10 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Télécharger Windows (.exe · 324 Mo)</span>
           </a>
-          <span class="btn btn-soon" data-i18n="androidSoon">⏳ Android · Bientôt disponible</span>
+          <a id="dl-android-aji" class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.aji.go" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/></svg>
+            <span>Google Play (Android)</span>
+          </a>
           <a class="btn btn-outline" href="aji.html" data-i18n="discoverApp">Découvrir →</a>
         </div>
         <p class="smartscreen-note" data-i18n="smartscreenNote" style="font-size:11.5px; color:var(--muted);">Windows SmartScreen : cliquez sur « Informations complémentaires » → « Exécuter quand même ».</p>
@@ -864,6 +868,16 @@
           if (metaWrap) metaWrap.style.display = "none";
           const soon = card ? card.querySelector(".btn-soon") : null;
           if (soon && visitorPlatform === "ios") soon.style.display = "none";
+          const androidBtn = document.getElementById("dl-android-" + app);
+          if (androidBtn) {
+            if (visitorPlatform === "ios") {
+              androidBtn.style.display = "none";
+            } else {
+              androidBtn.style.display = "";
+              androidBtn.classList.remove("btn-outline");
+              androidBtn.classList.add("btn-play");
+            }
+          }
 
           if (card) {
             let det = document.getElementById("mobiledl-" + app);
@@ -1113,7 +1127,7 @@
 
     if (visitorPlatform === "android") {
       document.querySelectorAll('.app-card .actions').forEach(row => {
-        const soon = row.querySelector('.btn-soon');
+        const soon = row.querySelector('.btn-soon') || row.querySelector('[id^="dl-android-"]');
         if (soon) {
           row.insertBefore(soon, row.firstChild);
         }

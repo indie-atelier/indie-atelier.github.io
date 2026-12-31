@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#BF5C21" />
+  <title>Linguae</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%23FAF2E4'/%3E%3Cg transform='rotate(11 58 52)'%3E%3Crect x='35' y='24' width='44' height='56' rx='9' fill='%23C87D1A'/%3E%3C/g%3E%3Cg transform='rotate(-7 46 54)'%3E%3Crect x='22' y='24' width='49' height='60' rx='11' fill='%23FAF2E4'/%3E%3Crect x='24' y='26' width='45' height='56' rx='9' fill='%23B84A27'/%3E%3Crect x='33' y='42' width='27' height='4.5' rx='2.25' fill='%23FAF2E4'/%3E%3Crect x='33' y='52' width='19' height='4.5' rx='2.25' fill='%23FAF2E4'/%3E%3Crect x='33' y='62' width='23' height='4.5' rx='2.25' fill='%23FAF2E4'/%3E%3C/g%3E%3Ccircle cx='73' cy='72' r='16' fill='%23FAF2E4'/%3E%3Ccircle cx='73' cy='72' r='13' fill='%23C87D1A'/%3E%3Cpath d='M69.5 66.5l10 5.5-10 5.5z' fill='%23FAF2E4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="glyph-backdrop" id="glyph-backdrop" aria-hidden="true"></div>
+
+  <div class="app-root">
+    <!-- Top Demo Banner (modeled on tiradia-demo) -->
+    <div class="demo-banner" id="demo-banner">
+      <span id="demo-banner-text">Ceci est une démo. Pour importer vos propres manuels (PDF, EPUB, texte) et étudier hors ligne :</span>
+      <a href="../linguae.html" id="demo-banner-link">Linguae PC / Android →</a>
+    </div>
+
+    <!-- Desktop / Tablet Centered Top Pill Navigation (matches LinguaeApp.kt) -->
+    <header class="topnav-wrap">
+      <nav class="pill-nav" id="desktop-nav" aria-label="Navigation"></nav>
+    </header>
+
+    <!-- Main Centered Content Column (900px wide views / 680px single-column views) -->
+    <main class="content-shell">
+      <div class="view-inner" id="view-root" tabindex="-1"></div>
+    </main>
+
+    <!-- Mobile Bottom Navigation (3 tabs: Bibliothèque, Pratique, Réglages) -->
+    <nav class="bottom-nav" id="mobile-nav" aria-label="Navigation mobile"></nav>
+  </div>
+
+  <!-- Contextual Help / Generic Modal -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button class="icon-btn" id="modal-close" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot" id="modal-foot"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
